@@ -1,6 +1,6 @@
 # Submission: Visual Task Factory
 
-Innodata AI Hackathon, Visual Task Factory track. Submitted 2026-12-01.
+Innodata AI Hackathon, Visual Task Factory track. Prepared 2026-12-01.
 
 ## Problem
 
@@ -28,9 +28,10 @@ The current build has 9 task families and 3 difficulty levels, with a 405-item m
 |---|---|
 | Source code | `src/vtf/`: `generate.py`, `families/` (9 families), `verify.py`, `check.py`, `run.py`, `report.py`, `validate.py`, `sweep.py` |
 | Setup | `README.md` (Setup and Docker sections), `pyproject.toml`, `uv.lock`, `Dockerfile` |
+| Docker | `Dockerfile`, `docs/DOCKER-EVIDENCE.md` (real build and test run) |
 | Sample outputs | `samples/main/` and `samples/sweep/`: `items.jsonl`, `images/`, `preds/`, `graded/`, `report/REPORT.md`, `report/index.html` |
 | Run output layout | `runs/` is created by the commands and is not committed; each run holds `items.jsonl`, `generation.json`, `images/`, `preds/`, `graded/` and `report/` |
-| Validation evidence | `docs/RESULTS.md` (full tables), `docs/WRITEUP.md` (what was checked) |
+| Validation evidence | `docs/RESULTS.md` (full tables), `docs/VERIFY-REPORT.md` (independent re-check), `docs/WRITEUP.md` (what was checked) |
 | Technical explanation | `docs/WRITEUP.md` |
 | Demo video | `docs/media/vtf-demo-v2.mp4`, with poster at `docs/img/video-poster.png` |
 
@@ -64,7 +65,7 @@ The first command installs the locked environment. The second builds 81 items, v
 
 ## Repository hygiene
 
-Checked on 2026-12-01 before submission. Four scans over every tracked text file returned no matches:
+Checked on 2026-12-01 before hand-off. Four scans over every tracked text file returned no matches:
 
 - Unicode dashes: no en dash or em dash character.
 - Absolute paths: no home directory path.
