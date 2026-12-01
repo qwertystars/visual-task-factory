@@ -4,7 +4,7 @@ Make synthetic pictures with questions whose answers are known by construction, 
 
 [![Demo video: the pipeline run end to end](docs/img/video-poster.png)](docs/media/vtf-demo-v2.mp4)
 
-[Watch the 84 s demo (1080p, silent)](docs/media/vtf-demo-v2.mp4). It generates one dataset twice from the same seed, validates both copies item by item, has a model answer, and grades the replies. The benchmark figures shown inside the video come from the v1 renderers, as the video states on screen; the current v2 numbers are in the results section below.
+[Watch the 84 s demo (1080p, silent)](docs/media/vtf-demo-v2.mp4). It generates one dataset twice from the same seed, validates both copies item by item, has a model answer, and grades the replies. The benchmark figures shown inside the video were measured on v1 renderers, as the video states on screen; the current v2 numbers are in the results section below.
 
 ![one item per task family and difficulty](docs/img/samples.png)
 
@@ -53,7 +53,7 @@ scripts/demo.sh http://127.0.0.1:8090 qwen2.5-vl-3b
 
 ## Docker
 
-The image pins its base images by digest and installs from the lock file.
+The image pins its base images by digest and installs from the lock file. It was built and the full test suite passed inside it on this machine; the real build and run output is in [docs/DOCKER-EVIDENCE.md](docs/DOCKER-EVIDENCE.md).
 
 ```bash
 docker build -t vtf .
@@ -93,7 +93,7 @@ Then add the matching rule to `src/vtf/verify.py`. `vtf validate` and the tests 
 
 These are the current v2 numbers, measured with llama.cpp on CPU on this box. Every figure is in [docs/RESULTS.md](docs/RESULTS.md); the technical write-up is in [docs/WRITEUP.md](docs/WRITEUP.md).
 
-Main set: 405 items, 9 families x 3 difficulties, seed 7, 15 items per cell. Every validation check passes 405/405: answer re-derivation, render probes, byte-identical regeneration, grader accepts the true answer, grader rejects a corrupted one.
+Main set: 405 items, 9 families x 3 difficulties, seed 7, 15 items per cell. Every validation check passes 405/405 (six checks): answer re-derivation, byte-identical spec and images, render probes, grader accepts the true answer, and grader rejects a corrupted one.
 
 | model | overall | easy | medium | hard | unparseable | median latency |
 |---|---|---|---|---|---|---|
@@ -103,11 +103,13 @@ Main set: 405 items, 9 families x 3 difficulties, seed 7, 15 items per cell. Eve
 | gemma3-4b | 45% | 56% | 46% | 35% | 14 | 35.41s |
 | smolvlm2-2.2b | 36% | 52% | 32% | 24% | 21 | 12.96s |
 
-Sweep set: 195 items across 6 families, seed 99, the same content with one visual knob changed at a time. Every check passes 195/195. Overall accuracy: qwen2.5-vl-3b 48%, gemma3-4b 35%, smolvlm2-2.2b 31%. Oracle 100%, random 6%.
+Sweep set: 195 items across 6 families, seed 99, the same content with one visual knob changed at a time. Every check passes 195/195 (five checks; the sweep has no identical-spec check). Overall accuracy: qwen2.5-vl-3b 48%, gemma3-4b 35%, smolvlm2-2.2b 31%. Oracle 100%, random 6%.
 
 ![Main set accuracy heatmap](docs/img/heatmap-v2-main.png)
 
 ![Sweep set accuracy heatmap](docs/img/heatmap-v2-sweep.png)
+
+An independent re-check of these claims, with its own commands and output, is in [docs/VERIFY-REPORT.md](docs/VERIFY-REPORT.md).
 
 What the numbers show:
 
