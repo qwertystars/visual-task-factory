@@ -103,7 +103,7 @@ Main set: 405 items, 9 families x 3 difficulties, seed 7, 15 items per cell. Eve
 | gemma3-4b | 45% | 56% | 46% | 35% | 14 | 35.41s |
 | smolvlm2-2.2b | 36% | 52% | 32% | 24% | 21 | 12.96s |
 
-Sweep set: 195 items, seed 99, the same content with one visual knob changed at a time. Every check passes 195/195. Overall accuracy: qwen2.5-vl-3b 48%, gemma3-4b 35%, smolvlm2-2.2b 31%. Oracle 100%, random 6%.
+Sweep set: 195 items across 6 families, seed 99, the same content with one visual knob changed at a time. Every check passes 195/195. Overall accuracy: qwen2.5-vl-3b 48%, gemma3-4b 35%, smolvlm2-2.2b 31%. Oracle 100%, random 6%.
 
 ![Main set accuracy heatmap](docs/img/heatmap-v2-main.png)
 

@@ -10,7 +10,7 @@ Vision-language models read charts, clocks, tables and receipts, but a hand-buil
 
 Visual Task Factory generates synthetic images from a seeded spec and computes the answer from that same spec. No model writes an answer. Each item passes three checks before it enters a dataset: an independent re-derivation, pixel probes on the saved PNG, and ambiguity guards. The bench then runs any OpenAI-compatible vision endpoint, grades typed answers (label, number, time, order, yes or no), and reports accuracy by family, difficulty, question type and visual knob.
 
-The current build has 9 task families and 3 difficulty levels, with a 405-item main set and a 195-item controlled sweep set. All numbers are in `docs/RESULTS.md`.
+The current build has 9 task families and 3 difficulty levels, with a 405-item main set and a 195-item controlled sweep set over 6 families. All numbers are in `docs/RESULTS.md`.
 
 ## How it works in one pass
 
