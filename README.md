@@ -4,7 +4,7 @@ Make synthetic pictures with questions whose answers are known by construction, 
 
 [![Demo video: the pipeline run end to end](docs/img/video-poster.png)](docs/media/vtf-demo-v2.mp4)
 
-[Watch the 84 s demo (1080p, silent)](docs/media/vtf-demo-v2.mp4). It generates one dataset twice from the same seed, validates both copies item by item, has a model answer, and grades the replies.
+[Watch the 84 s demo (1080p, silent)](docs/media/vtf-demo-v2.mp4). It generates one dataset twice from the same seed, validates both copies item by item, has a model answer, and grades the replies. The benchmark figures shown inside the video come from the v1 renderers, as the video states on screen; the current v2 numbers are in the results section below.
 
 ![one item per task family and difficulty](docs/img/samples.png)
 
