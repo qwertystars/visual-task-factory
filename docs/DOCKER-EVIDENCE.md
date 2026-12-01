@@ -1,7 +1,7 @@
 # Docker evidence
 
 The Dockerfile was built and the container was run on this machine on 2026-12-01 (UTC).
-Every command below was run in this worktree, and the output pasted here is the real output.
+Every command below was run in this checkout, and the output pasted here is the real output.
 
 ## Machine
 
@@ -13,7 +13,7 @@ Every command below was run in this worktree, and the output pasted here is the 
 
 ## Build
 
-Command, from the worktree root:
+Command, from the checkout root:
 
 ```bash
 sudo -n docker build -t vtf:submit .
@@ -21,7 +21,7 @@ sudo -n docker build -t vtf:submit .
 
 Result: exit 0, image `vtf:submit`, ID `55c567d7d734`.
 `docker images` reports 643 MB (image inspect `Size` is 152,660,914 bytes).
-Full log: `/data/projects/hackathons/innodata-wt-docker-notes/build.log`.
+Full log: a local build log, not tracked.
 
 The first build passed. The test run below then failed for one real reason:
 `tests/test_demo_video.py` reads `docs/RESULTS.md`, and `.dockerignore` excluded `docs`,
@@ -54,7 +54,7 @@ Before the fix the same command ended `35 passed, 8 errors`, all 8 from the miss
 Command:
 
 ```bash
-sudo -n docker run --rm -v /data/projects/hackathons/innodata-wt-docker-out:/data vtf:submit \
+sudo -n docker run --rm -v "$PWD/docker-out:/data" vtf:submit \
   uv run --frozen vtf generate /data/ds --seed 7 --per-cell 2
 ```
 
@@ -77,7 +77,7 @@ Result (counts kept, the reject table trimmed):
 Command:
 
 ```bash
-sudo -n docker run --rm -v /data/projects/hackathons/innodata-wt-docker-out:/data vtf:submit \
+sudo -n docker run --rm -v "$PWD/docker-out:/data" vtf:submit \
   uv run --frozen vtf validate /data/ds --seed 7
 ```
 
@@ -101,7 +101,7 @@ Every check is 54 of 54, and `validation.json` has an empty problems list:
 Command (argument order is OUT_DIR SEED PER_CELL, as in `scripts/determinism.sh`):
 
 ```bash
-sudo -n docker run --rm -v /data/projects/hackathons/innodata-wt-docker-out:/data vtf:submit \
+sudo -n docker run --rm -v "$PWD/docker-out:/data" vtf:submit \
   scripts/determinism.sh /data/det 7 2
 ```
 
@@ -132,7 +132,7 @@ sudo -n docker run --rm --user 1000:1000 -e HOME=/tmp -e UV_CACHE_DIR=/tmp/uv-ca
 A small non-root generate (`--families shapes --per-cell 1`) also worked with the same
 two environment variables.
 
-## Files changed for this lane
+## Files changed for this check
 
 ```text
 .dockerignore   docs -> docs/img

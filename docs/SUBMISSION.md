@@ -69,7 +69,7 @@ Checked on 2026-12-01 before hand-off. Four scans over every tracked text file r
 
 - Unicode dashes: no en dash or em dash character.
 - Absolute paths: no home directory path.
-- Internal working words: none from the development workflow (no status notes, brief files or agent tooling names).
+- Internal working words: none from the development process (no planning notes, process files or internal tooling names).
 - Secrets: no environment, secret, credential, token or key files are tracked, and no token values are present.
 
-The scans skip binary files, so PNG and MP4 bytes are not read as text. `runs/` and local run state are in `.gitignore`. No status notes, briefs, agent logs or worktree state are tracked. The only binary assets added for submission are the demo video and its poster.
+The scans skip binary files, so PNG and MP4 bytes are not read as text. `runs/` and local run state are in `.gitignore`. No planning notes, process files, tool logs or checkout state are tracked. The only binary assets added for submission are the demo video and its poster.

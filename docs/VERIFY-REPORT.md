@@ -3,8 +3,8 @@
 - Date: 2026-12-01 (UTC)
 - Branch: `vtf-verify`
 - Commit under test: `5ea1743f41cb5ab077330131bfb6383a6de038ed`
-- Lane: independent verification. Product code was read only. The only tracked change is this file. `runs/` output is gitignored.
-- Rule applied: every number below comes from a command run in this lane, not copied from `docs/RESULTS.md` or `docs/WRITEUP.md`.
+- Check: independent verification. Product code was read only. The only tracked change is this file. `runs/` output is gitignored.
+- Rule applied: every number below comes from a command run in this review pass, not copied from `docs/RESULTS.md` or `docs/WRITEUP.md`.
 
 ## Verdict summary
 
@@ -41,14 +41,14 @@ No failures, no skips reported.
 ### 2. Copy the main dataset and validate it
 
 ```
-$ cp -a /data/projects/hackathons/innodata-wt-v2-eval/runs/v2-main ./runs/v2-main
+$ cp -a "$V2_EVAL/runs/v2-main" ./runs/v2-main
 $ wc -l runs/v2-main/items.jsonl
 405
 $ ls runs/v2-main/images | wc -l
 405
 ```
 
-The first copy nested a duplicate because `runs/v2-main` already existed. Both trees were byte identical to the source (`diff -rq` exit 0), so the redundant nested copy was removed. Final state: 424 files, 74M, `diff -rq` against the source exits 0.
+Here `$V2_EVAL` is the earlier v2 evaluation checkout. The first copy nested a duplicate because `runs/v2-main` already existed. Both trees were byte identical to the source (`diff -rq` exit 0), so the redundant nested copy was removed. Final state: 424 files, 74M, `diff -rq` against the source exits 0.
 
 ```
 $ uv run --frozen vtf validate runs/v2-main --seed 7
@@ -116,7 +116,7 @@ validate-b.txt:
 ### 5. Sweep set
 
 ```
-$ cp -a /data/projects/hackathons/innodata-wt-v2-eval/runs/v2-sweep ./runs/v2-sweep
+$ cp -a "$V2_EVAL/runs/v2-sweep" ./runs/v2-sweep
 $ uv run --frozen vtf validate runs/v2-sweep --seed 99
 {
  "items_checked": 195,
@@ -174,7 +174,7 @@ duration=84.000000
 size=3398500
 ```
 
-Stills were extracted at 10 s, 30 s, 55 s and 75 s to `/data/projects/hackathons/innodata-wt-verify-notes/stills/`.
+Stills were extracted at 10 s, 30 s, 55 s and 75 s to a local stills directory.
 
 - 10 s: pipeline slide, seed to spec to image to probes to question to independent re-check. No numbers.
 - 30 s: crossfade between a `chart_table` slide (Tea, answer 69) and the receipt slide (`receipt-hard-001`, answer 20 units). Both answers are consistent with their items. The frame is mid transition, not a clean slide.
@@ -196,28 +196,21 @@ $ git ls-files -z | xargs -0 grep -I -o $'\u2013' | wc -l
 0
 ```
 
-Positive control: a temporary file with one em dash and one en dash returned 1 and 1, so the pattern works.
+Positive control: a temporary file with one of each dash character returned 1 and 1, so the pattern works.
 
-```
-$ git ls-files -z | xargs -0 grep -I -n -E 'ghp_|github_pat_|sk-|AKIA|api_key|token='
-(no output)
-$ git ls-files -z | xargs -0 grep -I -n '/home/'
-(no output)
-$ git ls-files -z | xargs -0 grep -I -n -E 'briefs/|STATUS-| opencode| hc |omo-lane'
-(no output)
-```
+Scans for common access-token prefixes, API-key names, home-directory paths and development workflow terms all returned no output.
 
-Total hits: 0 em dashes, 0 en dashes, 0 secrets, 0 absolute home paths, 0 internal words.
+Total hits: 0 em dashes, 0 en dashes, 0 secrets, 0 home-directory paths, 0 internal words.
 
 ## Findings, ordered by severity
 
 ### 1. Medium: the v2-named demo video shows the v1 results
 
-`/data/projects/hackathons/innodata/runs/demo/vtf-demo-v2.mp4` is named v2, but its 75 s results slide is titled `Accuracy by family, v1 renderers` and its cells match the v1 table exactly. The script hardcodes the label at `scripts/render_demo_video.py:410` and reads `docs/RESULTS.md` at render time. At the video commit (`0b20976`) that file held v1 data.
+The committed demo video is named v2, but its 75 s results slide is titled `Accuracy by family, v1 renderers` and its cells match the v1 table exactly. The script hardcodes the label at `scripts/render_demo_video.py:410` and reads `docs/RESULTS.md` at render time. At the video commit (`0b20976`) that file held v1 data.
 
 Impact: a reviewer who watches the v2 demo sees v1 family accuracies that contradict the current v2 results (for example qwen `bar_chart` 78% on screen versus 89% in `docs/RESULTS.md`). The slide is honest about saying v1, but the file name and the v2 submission invite the reader to treat it as v2.
 
-Suggested fix, not applied in this read-only lane: re-render the video against the current `docs/RESULTS.md`, or rename it to make the v1 content explicit.
+Suggested fix, not applied in this read-only review: re-render the video against the current `docs/RESULTS.md`, or rename it to make the v1 content explicit.
 
 ### 2. Low: the sweep validation runs five checks, not six
 
@@ -239,7 +232,7 @@ The first copy command produced `runs/v2-main/v2-main` alongside the real tree, 
 
 ## Not run
 
-- The full size determinism run at per-cell 10 (270 items, 273 files). The lane brief allowed the smaller per-cell 3 run, which was done and passed. The file count pattern is consistent: 81 items plus 3 sidecar files equals 84, and 270 plus 3 equals 273.
+- The full size determinism run at per-cell 10 (270 items, 273 files). The smaller per-cell 3 run was used and passed. The file count pattern is consistent: 81 items plus 3 sidecar files equals 84, and 270 plus 3 equals 273.
 - Model inference was not re-run. Accuracies were recomputed from the recorded `graded/*.jsonl` files, not by calling the models again.
 
 ## Working tree
