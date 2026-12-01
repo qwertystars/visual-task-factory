@@ -419,7 +419,7 @@ def build_scenes(data: dict) -> list[Scene]:
     s1 = ops
     fr = res["by_family"]
     ops = _head(f"Accuracy by family, {version} renderers", res["dataset_line"])
-    ops.append(Text((W - 100, 1040), "Same run. Cells under 30% in red.", 24, color=MUTED, anchor="ra"))
+    ops.append(Text((W - 100, 1040), "Same run. Low scores are red.", 24, color=MUTED, anchor="ra"))
     colw = (W - 200 - 340) // (len(fr[0]) - 1)
     for k, cell in enumerate(fr[0]):
         x = 100 if k == 0 else 440 + (k - 1) * colw + colw // 2
