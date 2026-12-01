@@ -46,8 +46,40 @@ Result:
 43 passed in 164.60s (0:02:44)
 ```
 
+This record is from commit `91efcb4`. The final tree adds one test, described below.
+
 Before the fix the same command ended `35 passed, 8 errors`, all 8 from the missing
 `docs/RESULTS.md`.
+
+## Final tree re-run
+
+The record above is from commit `91efcb4`. The final tree replaces the demo video test
+and adds one test, so the suite has 44. Both commands were re-run on the final tree on
+2026-12-01 (UTC).
+
+Build, from the checkout root:
+
+```bash
+sudo -n docker build -t vtf:final .
+```
+
+Result: exit 0, image `vtf:final`, ID `2bb01c25a539`.
+`docker images` reports 643 MB (image inspect `Size` is 152,661,473 bytes).
+
+Test run:
+
+```bash
+sudo -n docker run --rm vtf:final
+```
+
+Result:
+
+```text
+44 passed in 143.77s (0:02:23)
+```
+
+Wall time for the run: 168 s. The full logs are `08-docker-build-final.log` and
+`09-docker-run-final.log` in the local evidence output directory, not tracked.
 
 ## Generate
 

@@ -283,36 +283,36 @@ Log: `evidence/04-validate.log` (local, not tracked)
 $ sudo -n docker build -t vtf:final .
 Step 13/13 : CMD ["uv", "run", "--frozen", "pytest", "-q"]
  ---> Using cache
- ---> 55c567d7d734
-Successfully built 55c567d7d734
+ ---> 2bb01c25a539
+Successfully built 2bb01c25a539
 Successfully tagged vtf:final
-WALL=3.91s
+WALL=17s
 EXIT=0
 
 $ sudo -n docker images vtf:final --format '{{.Repository}}:{{.Tag}} {{.ID}} {{.Size}}'
-vtf:final 55c567d7d734 643MB
+vtf:final 2bb01c25a539 643MB
 
 $ sudo -n docker image inspect vtf:final --format 'SizeBytes={{.Size}}'
-SizeBytes=152660914
+SizeBytes=152661473
 ```
 
-The build reused cached layers from the earlier Docker check, so it reproduced the same image ID `55c567d7d734` and the same size. Image size: 643 MB (152,660,914 bytes).
+The build reused cached layers from the earlier Docker check. Image ID `2bb01c25a539`, size 643 MB (152,661,473 bytes).
 
-Log: `evidence/05-docker-build.log` (local, not tracked)
+Log: `evidence/08-docker-build-final.log` (local, not tracked)
 
 ### 6. Docker run
 
 ```
 $ sudo -n docker run --rm vtf:final
-...........................................                              [100%]
-43 passed in 167.77s (0:02:47)
-WALL=189.08s
+............................................                             [100%]
+44 passed in 143.77s (0:02:23)
+WALL=168s
 EXIT=0
 ```
 
-The full suite in that image, 43 tests at the time of the run, passes inside the image. The video re-render adds one test, so the current suite has 44.
+The full suite in that image, 44 tests, passes inside the image.
 
-Log: `evidence/06-docker-run.log` (local, not tracked)
+Log: `evidence/09-docker-run-final.log` (local, not tracked)
 
 ## Demo video
 
@@ -364,4 +364,4 @@ The render change finds the `<version> main set` section by heading instead of s
 ## What remains for the maintainer
 
 - Decide whether to push `vtf-final` and open the PR before the deadline, Sun 6 Dec 2026 23:59 IST.
-- The Docker evidence block was captured before the video re-render. Product code is unchanged, but the suite now has 44 tests, so a fresh Docker run would print 44 passed instead of 43.
+- The Docker evidence now includes a final tree re-run: 44 passed in 143.77s (0:02:23) in image `2bb01c25a539`.
