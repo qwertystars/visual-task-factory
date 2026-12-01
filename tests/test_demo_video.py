@@ -52,9 +52,28 @@ def test_no_dash_characters(data):
         assert not any(c in t for c in "\u2010\u2011\u2012\u2013\u2014\u2015\u2212"), t
 
 
-def test_benchmark_labelled_v1(data):
+def _benchmark_step(data, index):
+    return next(s for s in rdv.build_scenes(data) if s.name == "benchmark").steps[index]
+
+
+def test_benchmark_labels_v2_source(data):
     texts = rdv.all_text(rdv.build_scenes(data))
-    assert any("measured on v1 renderers" in t for t in texts)
+    version = data["results"]["version"]
+    assert version == "v2"
+    assert f"Accuracy by family, {version} renderers" in texts
+    assert f"Benchmark results, measured on {version} renderers" in texts
+    assert not any("v1 renderers" in t for t in texts)
+
+
+def test_benchmark_family_table_matches_results(data):
+    # Rebuild the table from the text drawn on the results step: one row per y, cells left to right.
+    step = _benchmark_step(data, 1)
+    rows = {}
+    for op in step.ops:
+        if isinstance(op, rdv.Text) and 250 <= op.xy[1] <= 1000:
+            rows.setdefault(op.xy[1], []).append((op.xy[0], op.s))
+    drawn = [[s for _, s in sorted(cells)] for _, cells in sorted(rows.items())]
+    assert drawn == data["results"]["by_family"]
 
 
 def test_two_builds_give_identical_png_bytes(data):

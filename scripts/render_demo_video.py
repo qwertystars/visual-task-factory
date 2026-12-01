@@ -79,11 +79,22 @@ def _table_after(md: str, heading: str) -> list[list[str]]:
 
 
 def read_results(path: Path) -> dict:
+    """Read the current main set: its version, dataset line, validation line and tables.
+
+    The section is found by its heading (for example ``## v2 main set``) and cut at the next
+    level two heading, so the historical v1 tables later in the file never leak in.
+    """
     md = path.read_text()
-    main = md.split("## Sweep set")[0]
+    head = re.search(r"^## (v\d+) main set\s*$", md, re.M)
+    if head is None:
+        raise SystemExit("RESULTS.md has no '<version> main set' section")
+    rest = md[head.end():]
+    nxt = re.search(r"^## ", rest, re.M)
+    main = rest[:nxt.start()] if nxt else rest
     return {
+        "version": head.group(1),
         "dataset_line": re.search(r"^Dataset: .*$", main, re.M).group(0),
-        "validation_line": re.search(r"^Validation: .*$", main, re.M).group(0),
+        "validation_line": re.search(r"^Validation\b.*$", main, re.M).group(0),
         "by_model": _table_after(main, "Accuracy by model"),
         "by_family": _table_after(main, "Accuracy by family"),
     }
@@ -386,13 +397,13 @@ def build_scenes(data: dict) -> list[Scene]:
         y += 370
     scenes.append(Scene("verifier", [Step(7, s1), Step(7, ops)]))
 
-    # 7. benchmark (committed results, v1 renderers)
+    # 7. benchmark (committed results for the current main set)
     res = data["results"]
+    version = res["version"]
     rows = res["by_model"]
     hdr = rows[0]
-    ops = _head("Benchmark results, measured on v1 renderers",
-                "Before chart_table existed. " + res["dataset_line"])
-    ops.append(Text((100, 240), res["validation_line"], 26, color=MUTED))
+    ops = _head(f"Benchmark results, measured on {version} renderers", res["dataset_line"])
+    ops += _para(100, 232, res["validation_line"], 26, W - 200, color=MUTED)
     cols = [hdr.index(c) for c in ("overall", "easy", "medium", "hard")]
     bx, bwid = 480, 620
     for k, row in enumerate(rows[1:]):
@@ -407,7 +418,8 @@ def build_scenes(data: dict) -> list[Scene]:
                         "   ".join(f"{hdr[c]} {row[c]}" for c in cols[1:]), 28, color=MUTED, anchor="lm"))
     s1 = ops
     fr = res["by_family"]
-    ops = _head("Accuracy by family, v1 renderers", "Same run. Cells under 30% in red.")
+    ops = _head(f"Accuracy by family, {version} renderers", res["dataset_line"])
+    ops.append(Text((W - 100, 1040), "Same run. Cells under 30% in red.", 24, color=MUTED, anchor="ra"))
     colw = (W - 200 - 340) // (len(fr[0]) - 1)
     for k, cell in enumerate(fr[0]):
         x = 100 if k == 0 else 440 + (k - 1) * colw + colw // 2
