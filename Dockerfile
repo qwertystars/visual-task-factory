@@ -17,5 +17,6 @@ RUN uv sync --frozen --no-install-project
 COPY src ./src
 COPY tests ./tests
 COPY scripts ./scripts
+COPY docs/RESULTS.md ./docs/RESULTS.md
 RUN uv sync --frozen
 CMD ["uv", "run", "--frozen", "pytest", "-q"]
