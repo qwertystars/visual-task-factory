@@ -2,6 +2,10 @@
 
 Make synthetic pictures with questions whose answers are known by construction, check that each picture really shows what its answer claims, then grade any vision model and see where it breaks.
 
+[![Demo video: the pipeline run end to end](docs/img/video-poster.png)](docs/media/vtf-demo-v2.mp4)
+
+[Watch the 84 s demo (1080p, silent)](docs/media/vtf-demo-v2.mp4). It generates one dataset twice from the same seed, validates both copies item by item, has a model answer, and grades the replies. The benchmark figures shown inside the video are the v2 numbers from the results section below.
+
 ![one item per task family and difficulty](docs/img/samples.png)
 
 ## What it does
@@ -49,7 +53,7 @@ scripts/demo.sh http://127.0.0.1:8090 qwen2.5-vl-3b
 
 ## Docker
 
-The image pins its base images by digest and installs from the lock file.
+The image pins its base images by digest and installs from the lock file. It was built and the full test suite passed inside it on this machine; the real build and run output is in [docs/DOCKER-EVIDENCE.md](docs/DOCKER-EVIDENCE.md).
 
 ```bash
 docker build -t vtf .
@@ -87,14 +91,31 @@ Then add the matching rule to `src/vtf/verify.py`. `vtf validate` and the tests 
 
 ## Results and write-up
 
-These numbers were measured on the first version of the renderers, before the realism upgrade and before chart_table existed.
+These are the current v2 numbers, measured with llama.cpp on CPU on this box. Every figure is in [docs/RESULTS.md](docs/RESULTS.md); the technical write-up is in [docs/WRITEUP.md](docs/WRITEUP.md).
 
-Main set (360 items, every validation check 360/360): Qwen2.5-VL-3B 61% (71%/57%/55% easy to hard), Gemma 3 4B 47% (57%/44%/41%), SmolVLM2 2.2B 45% (58%/43%/32%). Oracle 100%, random 10%.
+Main set: 405 items, 9 families x 3 difficulties, seed 7, 15 items per cell. Every validation check passes 405/405 (six checks): answer re-derivation, byte-identical spec and images, render probes, grader accepts the true answer, and grader rejects a corrupted one.
 
-Sweep set (184 items, every check 184/184): 55%, 40% and 28%. Oracle 100%, random 7%. All three models score 0% on table/col_sum (0/18) and 0% on clock/time (0/42) in the sweep.
+| model | overall | easy | medium | hard | unparseable | median latency |
+|---|---|---|---|---|---|---|
+| oracle | 100% | 100% | 100% | 100% | 0 | 0.0s |
+| random | 10% | 10% | 10% | 11% | 0 | 0.0s |
+| qwen2.5-vl-3b | 58% | 66% | 58% | 50% | 6 | 17.54s |
+| gemma3-4b | 45% | 56% | 46% | 35% | 14 | 35.41s |
+| smolvlm2-2.2b | 36% | 52% | 32% | 24% | 21 | 12.96s |
 
-The technical write-up is in [docs/WRITEUP.md](docs/WRITEUP.md). Full tables are in [docs/RESULTS.md](docs/RESULTS.md). Sample images, model replies, validation evidence and HTML reports are in [samples/](samples/).
+Sweep set: 195 items across 6 families, seed 99, the same content with one visual knob changed at a time. Every check passes 195/195 (five checks; the sweep has no identical-spec check). Overall accuracy: qwen2.5-vl-3b 48%, gemma3-4b 35%, smolvlm2-2.2b 31%. Oracle 100%, random 6%.
 
-![Main set accuracy heatmap](docs/img/heatmap-main.png)
+![Main set accuracy heatmap](docs/img/heatmap-v2-main.png)
 
-![Sweep set accuracy heatmap](docs/img/heatmap-sweep.png)
+![Sweep set accuracy heatmap](docs/img/heatmap-v2-sweep.png)
+
+An independent re-check of these claims, with its own commands and output, is in [docs/VERIFY-REPORT.md](docs/VERIFY-REPORT.md).
+
+What the numbers show:
+
+- Clocks are the weak spot: the clock family scores 2% for all three models, and clock/time scores 4%, 0% and 0% on 28 items.
+- Tables are the other weak spot: the table family scores 64%, 58% and 29%, and table/col_sum scores 0% for all three.
+- Reading a chart and a table together is hard: chart_table scores 24%, 33% and 7%.
+- These are small vision models only (2.2B to 4B) run locally on CPU. No cloud model was used.
+
+Sample images, model replies, validation evidence and HTML reports are in [samples/](samples/).

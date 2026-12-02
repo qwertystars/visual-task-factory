@@ -2,6 +2,6 @@
 .venv
 runs
 samples
-docs
+docs/img
 **/__pycache__
 .pytest_cache
