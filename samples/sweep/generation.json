@@ -1,7 +1,7 @@
 {
- "items": 184,
+ "items": 195,
  "bases_per_family": 6,
- "dropped_bases": 4,
+ "dropped_bases": 6,
  "families": [
   "bar_chart",
   "pie_chart",

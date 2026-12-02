@@ -271,54 +271,6 @@ Accuracy for each knob value; *flips* = groups where changing only this knob tur
 | table / rules | false: 17%, true: 17% | 0/6 |
 | table / zebra | false: 17%, true: 17% | 0/6 |
 
-## v1 historical results (8 families, pre-realism images)
+## Earlier results
 
-These numbers are from the earlier v1 build, before the realism upgrades (photographed receipts and tables, realistic watch dials, press-style charts) and before the chart_table family. They are kept for comparison only; the v2 tables above are the current results.
-
-### v1 main set
-
-Dataset: 360 items, 8 families x 3 difficulties, master seed 7.
-Validation: 360 items re-checked; answer re-derivation 360/360 agree; render probes 360/360 pass; byte-identical regeneration 360/360.
-
-| model | overall | easy | medium | hard | unparseable | median latency |
-|---|---|---|---|---|---|---|
-| oracle | 100% | 100% | 100% | 100% | 0 | 0.0s |
-| random | 10% | 11% | 10% | 8% | 0 | 0.0s |
-| qwen2.5-vl-3b | 61% | 71% | 57% | 55% | 0 | 8.97s |
-| gemma3-4b | 47% | 57% | 44% | 41% | 1 | 18.49s |
-| smolvlm2-2.2b | 45% | 58% | 43% | 32% | 2 | 6.14s |
-
-| family | oracle | random | qwen2.5-vl-3b | gemma3-4b | smolvlm2-2.2b |
-|---|---|---|---|---|---|
-| bar_chart | 100% | 9% | 78% | 62% | 56% |
-| clock | 100% | 0% | 7% | 0% | 7% |
-| grid_path | 100% | 13% | 27% | 22% | 38% |
-| line_chart | 100% | 18% | 91% | 49% | 47% |
-| pie_chart | 100% | 27% | 87% | 64% | 62% |
-| receipt | 100% | 2% | 84% | 80% | 60% |
-| shapes | 100% | 2% | 64% | 49% | 56% |
-| table | 100% | 7% | 51% | 51% | 33% |
-
-### v1 sweep set
-
-Dataset: 184 items, 6 families x 3 difficulties, master seed 99.
-Validation: 184 items re-checked; answer re-derivation 184/184 agree; render probes 184/184 pass; byte-identical regeneration 184/184.
-
-| model | overall | unparseable | median latency |
-|---|---|---|---|
-| oracle | 100% | 0 | 0.0s |
-| random | 7% | 0 | 0.0s |
-| qwen2.5-vl-3b | 55% | 0 | 9.71s |
-| gemma3-4b | 40% | 0 | 21.47s |
-| smolvlm2-2.2b | 28% | 3 | 6.83s |
-
-| family | oracle | random | qwen2.5-vl-3b | gemma3-4b | smolvlm2-2.2b |
-|---|---|---|---|---|---|
-| bar_chart | 100% | 15% | 90% | 60% | 45% |
-| clock | 100% | 0% | 0% | 0% | 0% |
-| pie_chart | 100% | 33% | 78% | 61% | 44% |
-| receipt | 100% | 0% | 81% | 69% | 53% |
-| shapes | 100% | 0% | 42% | 0% | 8% |
-| table | 100% | 0% | 50% | 39% | 14% |
-
-The v1 per-question, per-knob and controlled-sweep tables are in the repository history (commit before the v2 results update) and in the HTML reports shipped with the v1 sample outputs.
+The v1 numbers are in the repository history. This document covers only the shipped v2 sets.

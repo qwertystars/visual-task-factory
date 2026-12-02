@@ -114,4 +114,4 @@ A flip is a group where changing only one knob turned a right answer wrong or th
 - Tolerances for estimated values (unlabelled axes) are set by hand per question type.
 - Next: more families (maps, flowcharts, floor plans), multi-image questions, and per-model difficulty calibration so each set sits near a target accuracy.
 
-The v1 results (8 families, 360 items, flat renders) are kept in a labelled historical section of the results document for comparison.
+The v1 results are in the repository history; the results document covers only the shipped v2 sets.

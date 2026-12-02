@@ -1,10 +1,14 @@
 {
  "models": {
   "oracle": {
-   "n": 360,
+   "n": 405,
    "acc": 1.0,
    "by_family": {
     "bar_chart": {
+     "n": 45,
+     "acc": 1.0
+    },
+    "chart_table": {
      "n": 45,
      "acc": 1.0
     },
@@ -39,15 +43,15 @@
    },
    "by_difficulty": {
     "easy": {
-     "n": 120,
+     "n": 135,
      "acc": 1.0
     },
     "hard": {
-     "n": 120,
+     "n": 135,
      "acc": 1.0
     },
     "medium": {
-     "n": 120,
+     "n": 135,
      "acc": 1.0
     }
    },
@@ -69,19 +73,43 @@
      "acc": 1.0
     },
     "bar_chart/top3": {
-     "n": 4,
+     "n": 6,
      "acc": 1.0
     },
     "bar_chart/value_of": {
+     "n": 8,
+     "acc": 1.0
+    },
+    "chart_table/category_units": {
+     "n": 1,
+     "acc": 1.0
+    },
+    "chart_table/name_of_max": {
+     "n": 7,
+     "acc": 1.0
+    },
+    "chart_table/name_of_min": {
+     "n": 9,
+     "acc": 1.0
+    },
+    "chart_table/price_of_max": {
+     "n": 10,
+     "acc": 1.0
+    },
+    "chart_table/revenue_argmax": {
+     "n": 8,
+     "acc": 1.0
+    },
+    "chart_table/units_of_name": {
      "n": 10,
      "acc": 1.0
     },
     "clock/minutes_to_hour": {
-     "n": 9,
+     "n": 17,
      "acc": 1.0
     },
     "clock/time": {
-     "n": 36,
+     "n": 28,
      "acc": 1.0
     },
     "grid_path/path_len": {
@@ -97,47 +125,47 @@
      "acc": 1.0
     },
     "line_chart/crossings": {
-     "n": 7,
-     "acc": 1.0
-    },
-    "line_chart/highest_at": {
-     "n": 13,
-     "acc": 1.0
-    },
-    "line_chart/peak_month": {
-     "n": 9,
-     "acc": 1.0
-    },
-    "line_chart/value_at": {
-     "n": 16,
-     "acc": 1.0
-    },
-    "pie_chart/largest": {
-     "n": 17,
-     "acc": 1.0
-    },
-    "pie_chart/share_of": {
-     "n": 19,
-     "acc": 1.0
-    },
-    "pie_chart/smallest": {
-     "n": 9,
-     "acc": 1.0
-    },
-    "receipt/line_total": {
-     "n": 17,
-     "acc": 1.0
-    },
-    "receipt/priciest": {
-     "n": 8,
-     "acc": 1.0
-    },
-    "receipt/total": {
      "n": 11,
      "acc": 1.0
     },
+    "line_chart/highest_at": {
+     "n": 8,
+     "acc": 1.0
+    },
+    "line_chart/peak_month": {
+     "n": 12,
+     "acc": 1.0
+    },
+    "line_chart/value_at": {
+     "n": 14,
+     "acc": 1.0
+    },
+    "pie_chart/largest": {
+     "n": 12,
+     "acc": 1.0
+    },
+    "pie_chart/share_of": {
+     "n": 21,
+     "acc": 1.0
+    },
+    "pie_chart/smallest": {
+     "n": 12,
+     "acc": 1.0
+    },
+    "receipt/line_total": {
+     "n": 13,
+     "acc": 1.0
+    },
+    "receipt/priciest": {
+     "n": 7,
+     "acc": 1.0
+    },
+    "receipt/total": {
+     "n": 17,
+     "acc": 1.0
+    },
     "receipt/units": {
-     "n": 9,
+     "n": 8,
      "acc": 1.0
     },
     "shapes/count_color": {
@@ -165,19 +193,19 @@
      "acc": 1.0
     },
     "table/col_sum": {
-     "n": 10,
+     "n": 6,
      "acc": 1.0
     },
     "table/count_gt": {
-     "n": 12,
+     "n": 10,
      "acc": 1.0
     },
     "table/lookup": {
-     "n": 13,
+     "n": 24,
      "acc": 1.0
     },
     "table/row_max": {
-     "n": 10,
+     "n": 5,
      "acc": 1.0
     }
    },
@@ -191,6 +219,18 @@
      "acc": 1.0
     },
     "bar_chart|medium": {
+     "n": 15,
+     "acc": 1.0
+    },
+    "chart_table|easy": {
+     "n": 15,
+     "acc": 1.0
+    },
+    "chart_table|hard": {
+     "n": 15,
+     "acc": 1.0
+    },
+    "chart_table|medium": {
      "n": 15,
      "acc": 1.0
     },
@@ -280,21 +320,25 @@
     }
    },
    "modes": {
-    "correct": 360
+    "correct": 405
    },
    "median_latency_s": 0.0
   },
   "random": {
-   "n": 360,
-   "acc": 0.09722222222222222,
+   "n": 405,
+   "acc": 0.1037037037037037,
    "by_family": {
     "bar_chart": {
      "n": 45,
-     "acc": 0.08888888888888889
+     "acc": 0.13333333333333333
+    },
+    "chart_table": {
+     "n": 45,
+     "acc": 0.13333333333333333
     },
     "clock": {
      "n": 45,
-     "acc": 0.0
+     "acc": 0.022222222222222223
     },
     "grid_path": {
      "n": 45,
@@ -302,15 +346,15 @@
     },
     "line_chart": {
      "n": 45,
-     "acc": 0.17777777777777778
+     "acc": 0.15555555555555556
     },
     "pie_chart": {
      "n": 45,
-     "acc": 0.26666666666666666
+     "acc": 0.3111111111111111
     },
     "receipt": {
      "n": 45,
-     "acc": 0.022222222222222223
+     "acc": 0.0
     },
     "shapes": {
      "n": 45,
@@ -318,31 +362,31 @@
     },
     "table": {
      "n": 45,
-     "acc": 0.06666666666666667
+     "acc": 0.022222222222222223
     }
    },
    "by_difficulty": {
     "easy": {
-     "n": 120,
-     "acc": 0.10833333333333334
+     "n": 135,
+     "acc": 0.0962962962962963
     },
     "hard": {
-     "n": 120,
-     "acc": 0.08333333333333333
+     "n": 135,
+     "acc": 0.1111111111111111
     },
     "medium": {
-     "n": 120,
-     "acc": 0.1
+     "n": 135,
+     "acc": 0.1037037037037037
     }
    },
    "by_qtype": {
     "bar_chart/count_above": {
      "n": 9,
-     "acc": 0.0
+     "acc": 0.1111111111111111
     },
     "bar_chart/diff": {
      "n": 8,
-     "acc": 0.125
+     "acc": 0.25
     },
     "bar_chart/shortest": {
      "n": 7,
@@ -353,19 +397,43 @@
      "acc": 0.2857142857142857
     },
     "bar_chart/top3": {
-     "n": 4,
+     "n": 6,
      "acc": 0.0
     },
     "bar_chart/value_of": {
+     "n": 8,
+     "acc": 0.0
+    },
+    "chart_table/category_units": {
+     "n": 1,
+     "acc": 0.0
+    },
+    "chart_table/name_of_max": {
+     "n": 7,
+     "acc": 0.42857142857142855
+    },
+    "chart_table/name_of_min": {
+     "n": 9,
+     "acc": 0.1111111111111111
+    },
+    "chart_table/price_of_max": {
      "n": 10,
      "acc": 0.0
     },
+    "chart_table/revenue_argmax": {
+     "n": 8,
+     "acc": 0.125
+    },
+    "chart_table/units_of_name": {
+     "n": 10,
+     "acc": 0.1
+    },
     "clock/minutes_to_hour": {
-     "n": 9,
-     "acc": 0.0
+     "n": 17,
+     "acc": 0.058823529411764705
     },
     "clock/time": {
-     "n": 36,
+     "n": 28,
      "acc": 0.0
     },
     "grid_path/path_len": {
@@ -381,47 +449,47 @@
      "acc": 0.07692307692307693
     },
     "line_chart/crossings": {
-     "n": 7,
-     "acc": 0.0
+     "n": 11,
+     "acc": 0.18181818181818182
     },
     "line_chart/highest_at": {
-     "n": 13,
-     "acc": 0.3076923076923077
+     "n": 8,
+     "acc": 0.375
     },
     "line_chart/peak_month": {
-     "n": 9,
-     "acc": 0.1111111111111111
+     "n": 12,
+     "acc": 0.08333333333333333
     },
     "line_chart/value_at": {
-     "n": 16,
-     "acc": 0.1875
+     "n": 14,
+     "acc": 0.07142857142857142
     },
     "pie_chart/largest": {
-     "n": 17,
-     "acc": 0.4117647058823529
+     "n": 12,
+     "acc": 0.25
     },
     "pie_chart/share_of": {
-     "n": 19,
-     "acc": 0.2631578947368421
+     "n": 21,
+     "acc": 0.47619047619047616
     },
     "pie_chart/smallest": {
-     "n": 9,
-     "acc": 0.0
+     "n": 12,
+     "acc": 0.08333333333333333
     },
     "receipt/line_total": {
-     "n": 17,
+     "n": 13,
      "acc": 0.0
     },
     "receipt/priciest": {
-     "n": 8,
-     "acc": 0.125
+     "n": 7,
+     "acc": 0.0
     },
     "receipt/total": {
-     "n": 11,
+     "n": 17,
      "acc": 0.0
     },
     "receipt/units": {
-     "n": 9,
+     "n": 8,
      "acc": 0.0
     },
     "shapes/count_color": {
@@ -449,20 +517,20 @@
      "acc": 0.0
     },
     "table/col_sum": {
-     "n": 10,
+     "n": 6,
      "acc": 0.0
     },
     "table/count_gt": {
-     "n": 12,
-     "acc": 0.08333333333333333
-    },
-    "table/lookup": {
-     "n": 13,
-     "acc": 0.07692307692307693
-    },
-    "table/row_max": {
      "n": 10,
      "acc": 0.1
+    },
+    "table/lookup": {
+     "n": 24,
+     "acc": 0.0
+    },
+    "table/row_max": {
+     "n": 5,
+     "acc": 0.0
     }
    },
    "cells": {
@@ -476,7 +544,19 @@
     },
     "bar_chart|medium": {
      "n": 15,
+     "acc": 0.2
+    },
+    "chart_table|easy": {
+     "n": 15,
+     "acc": 0.13333333333333333
+    },
+    "chart_table|hard": {
+     "n": 15,
      "acc": 0.06666666666666667
+    },
+    "chart_table|medium": {
+     "n": 15,
+     "acc": 0.2
     },
     "clock|easy": {
      "n": 15,
@@ -484,7 +564,7 @@
     },
     "clock|hard": {
      "n": 15,
-     "acc": 0.0
+     "acc": 0.06666666666666667
     },
     "clock|medium": {
      "n": 15,
@@ -512,23 +592,23 @@
     },
     "line_chart|medium": {
      "n": 15,
-     "acc": 0.26666666666666666
+     "acc": 0.2
     },
     "pie_chart|easy": {
      "n": 15,
-     "acc": 0.2
+     "acc": 0.26666666666666666
     },
     "pie_chart|hard": {
      "n": 15,
-     "acc": 0.2
+     "acc": 0.3333333333333333
     },
     "pie_chart|medium": {
      "n": 15,
-     "acc": 0.4
+     "acc": 0.3333333333333333
     },
     "receipt|easy": {
      "n": 15,
-     "acc": 0.06666666666666667
+     "acc": 0.0
     },
     "receipt|hard": {
      "n": 15,
@@ -552,35 +632,39 @@
     },
     "table|easy": {
      "n": 15,
-     "acc": 0.13333333333333333
+     "acc": 0.0
     },
     "table|hard": {
      "n": 15,
-     "acc": 0.0
+     "acc": 0.06666666666666667
     },
     "table|medium": {
      "n": 15,
-     "acc": 0.06666666666666667
+     "acc": 0.0
     }
    },
    "modes": {
-    "near_miss": 32,
-    "wrong": 293,
-    "correct": 35
+    "wrong": 325,
+    "correct": 42,
+    "near_miss": 38
    },
    "median_latency_s": 0.0
   },
   "qwen2.5-vl-3b": {
-   "n": 360,
-   "acc": 0.6111111111111112,
+   "n": 405,
+   "acc": 0.5777777777777777,
    "by_family": {
     "bar_chart": {
      "n": 45,
-     "acc": 0.7777777777777778
+     "acc": 0.8888888888888888
+    },
+    "chart_table": {
+     "n": 45,
+     "acc": 0.24444444444444444
     },
     "clock": {
      "n": 45,
-     "acc": 0.06666666666666667
+     "acc": 0.022222222222222223
     },
     "grid_path": {
      "n": 45,
@@ -588,15 +672,15 @@
     },
     "line_chart": {
      "n": 45,
-     "acc": 0.9111111111111111
+     "acc": 0.7555555555555555
     },
     "pie_chart": {
      "n": 45,
-     "acc": 0.8666666666666667
+     "acc": 0.9555555555555556
     },
     "receipt": {
      "n": 45,
-     "acc": 0.8444444444444444
+     "acc": 0.7777777777777778
     },
     "shapes": {
      "n": 45,
@@ -604,21 +688,21 @@
     },
     "table": {
      "n": 45,
-     "acc": 0.5111111111111111
+     "acc": 0.6444444444444445
     }
    },
    "by_difficulty": {
     "easy": {
-     "n": 120,
-     "acc": 0.7083333333333334
+     "n": 135,
+     "acc": 0.6592592592592592
     },
     "hard": {
-     "n": 120,
-     "acc": 0.55
+     "n": 135,
+     "acc": 0.4962962962962963
     },
     "medium": {
-     "n": 120,
-     "acc": 0.575
+     "n": 135,
+     "acc": 0.5777777777777777
     }
    },
    "by_qtype": {
@@ -636,23 +720,47 @@
     },
     "bar_chart/tallest": {
      "n": 7,
-     "acc": 0.7142857142857143
+     "acc": 1.0
     },
     "bar_chart/top3": {
-     "n": 4,
-     "acc": 0.5
+     "n": 6,
+     "acc": 0.8333333333333334
     },
     "bar_chart/value_of": {
-     "n": 10,
-     "acc": 0.8
+     "n": 8,
+     "acc": 1.0
     },
-    "clock/minutes_to_hour": {
+    "chart_table/category_units": {
+     "n": 1,
+     "acc": 0.0
+    },
+    "chart_table/name_of_max": {
+     "n": 7,
+     "acc": 0.14285714285714285
+    },
+    "chart_table/name_of_min": {
      "n": 9,
      "acc": 0.2222222222222222
     },
+    "chart_table/price_of_max": {
+     "n": 10,
+     "acc": 0.3
+    },
+    "chart_table/revenue_argmax": {
+     "n": 8,
+     "acc": 0.25
+    },
+    "chart_table/units_of_name": {
+     "n": 10,
+     "acc": 0.3
+    },
+    "clock/minutes_to_hour": {
+     "n": 17,
+     "acc": 0.0
+    },
     "clock/time": {
-     "n": 36,
-     "acc": 0.027777777777777776
+     "n": 28,
+     "acc": 0.03571428571428571
     },
     "grid_path/path_len": {
      "n": 24,
@@ -667,48 +775,48 @@
      "acc": 0.15384615384615385
     },
     "line_chart/crossings": {
-     "n": 7,
-     "acc": 0.5714285714285714
+     "n": 11,
+     "acc": 0.5454545454545454
     },
     "line_chart/highest_at": {
+     "n": 8,
+     "acc": 0.875
+    },
+    "line_chart/peak_month": {
+     "n": 12,
+     "acc": 0.6666666666666666
+    },
+    "line_chart/value_at": {
+     "n": 14,
+     "acc": 0.9285714285714286
+    },
+    "pie_chart/largest": {
+     "n": 12,
+     "acc": 1.0
+    },
+    "pie_chart/share_of": {
+     "n": 21,
+     "acc": 0.9523809523809523
+    },
+    "pie_chart/smallest": {
+     "n": 12,
+     "acc": 0.9166666666666666
+    },
+    "receipt/line_total": {
      "n": 13,
      "acc": 1.0
     },
-    "line_chart/peak_month": {
-     "n": 9,
-     "acc": 1.0
-    },
-    "line_chart/value_at": {
-     "n": 16,
-     "acc": 0.9375
-    },
-    "pie_chart/largest": {
-     "n": 17,
-     "acc": 0.8235294117647058
-    },
-    "pie_chart/share_of": {
-     "n": 19,
-     "acc": 0.8947368421052632
-    },
-    "pie_chart/smallest": {
-     "n": 9,
-     "acc": 0.8888888888888888
-    },
-    "receipt/line_total": {
-     "n": 17,
-     "acc": 1.0
-    },
     "receipt/priciest": {
-     "n": 8,
-     "acc": 0.625
+     "n": 7,
+     "acc": 0.7142857142857143
     },
     "receipt/total": {
-     "n": 11,
-     "acc": 1.0
+     "n": 17,
+     "acc": 0.9411764705882353
     },
     "receipt/units": {
-     "n": 9,
-     "acc": 0.5555555555555556
+     "n": 8,
+     "acc": 0.125
     },
     "shapes/count_color": {
      "n": 3,
@@ -735,19 +843,19 @@
      "acc": 0.6666666666666666
     },
     "table/col_sum": {
-     "n": 10,
-     "acc": 0.2
+     "n": 6,
+     "acc": 0.0
     },
     "table/count_gt": {
-     "n": 12,
-     "acc": 0.16666666666666666
+     "n": 10,
+     "acc": 0.3
     },
     "table/lookup": {
-     "n": 13,
-     "acc": 1.0
+     "n": 24,
+     "acc": 0.9583333333333334
     },
     "table/row_max": {
-     "n": 10,
+     "n": 5,
      "acc": 0.6
     }
    },
@@ -758,15 +866,27 @@
     },
     "bar_chart|hard": {
      "n": 15,
-     "acc": 0.5333333333333333
+     "acc": 0.7333333333333333
     },
     "bar_chart|medium": {
      "n": 15,
-     "acc": 0.8666666666666667
+     "acc": 1.0
+    },
+    "chart_table|easy": {
+     "n": 15,
+     "acc": 0.3333333333333333
+    },
+    "chart_table|hard": {
+     "n": 15,
+     "acc": 0.2
+    },
+    "chart_table|medium": {
+     "n": 15,
+     "acc": 0.2
     },
     "clock|easy": {
      "n": 15,
-     "acc": 0.2
+     "acc": 0.06666666666666667
     },
     "clock|hard": {
      "n": 15,
@@ -794,11 +914,11 @@
     },
     "line_chart|hard": {
      "n": 15,
-     "acc": 0.8666666666666667
+     "acc": 0.5333333333333333
     },
     "line_chart|medium": {
      "n": 15,
-     "acc": 1.0
+     "acc": 0.8666666666666667
     },
     "pie_chart|easy": {
      "n": 15,
@@ -806,7 +926,7 @@
     },
     "pie_chart|hard": {
      "n": 15,
-     "acc": 0.6
+     "acc": 0.8666666666666667
     },
     "pie_chart|medium": {
      "n": 15,
@@ -818,11 +938,11 @@
     },
     "receipt|hard": {
      "n": 15,
-     "acc": 0.8666666666666667
+     "acc": 0.6
     },
     "receipt|medium": {
      "n": 15,
-     "acc": 0.6666666666666666
+     "acc": 0.7333333333333333
     },
     "shapes|easy": {
      "n": 15,
@@ -838,7 +958,7 @@
     },
     "table|easy": {
      "n": 15,
-     "acc": 0.6666666666666666
+     "acc": 0.7333333333333333
     },
     "table|hard": {
      "n": 15,
@@ -846,27 +966,32 @@
     },
     "table|medium": {
      "n": 15,
-     "acc": 0.3333333333333333
+     "acc": 0.6666666666666666
     }
    },
    "modes": {
-    "correct": 220,
-    "near_miss": 41,
-    "wrong": 99
+    "correct": 234,
+    "near_miss": 42,
+    "wrong": 123,
+    "unparseable": 6
    },
-   "median_latency_s": 8.97
+   "median_latency_s": 17.54
   },
   "gemma3-4b": {
-   "n": 360,
-   "acc": 0.4722222222222222,
+   "n": 405,
+   "acc": 0.454320987654321,
    "by_family": {
     "bar_chart": {
      "n": 45,
-     "acc": 0.6222222222222222
+     "acc": 0.5333333333333333
+    },
+    "chart_table": {
+     "n": 45,
+     "acc": 0.3333333333333333
     },
     "clock": {
      "n": 45,
-     "acc": 0.0
+     "acc": 0.022222222222222223
     },
     "grid_path": {
      "n": 45,
@@ -874,15 +999,15 @@
     },
     "line_chart": {
      "n": 45,
-     "acc": 0.4888888888888889
+     "acc": 0.4666666666666667
     },
     "pie_chart": {
      "n": 45,
-     "acc": 0.6444444444444445
+     "acc": 0.6888888888888889
     },
     "receipt": {
      "n": 45,
-     "acc": 0.8
+     "acc": 0.7555555555555555
     },
     "shapes": {
      "n": 45,
@@ -890,54 +1015,78 @@
     },
     "table": {
      "n": 45,
-     "acc": 0.5111111111111111
+     "acc": 0.5777777777777777
     }
    },
    "by_difficulty": {
     "easy": {
-     "n": 120,
-     "acc": 0.5666666666666667
+     "n": 135,
+     "acc": 0.5555555555555556
     },
     "hard": {
-     "n": 120,
-     "acc": 0.4083333333333333
+     "n": 135,
+     "acc": 0.34814814814814815
     },
     "medium": {
-     "n": 120,
-     "acc": 0.44166666666666665
+     "n": 135,
+     "acc": 0.45925925925925926
     }
    },
    "by_qtype": {
     "bar_chart/count_above": {
      "n": 9,
-     "acc": 0.6666666666666666
+     "acc": 0.3333333333333333
     },
     "bar_chart/diff": {
      "n": 8,
-     "acc": 0.25
+     "acc": 0.375
     },
     "bar_chart/shortest": {
      "n": 7,
-     "acc": 0.8571428571428571
+     "acc": 0.5714285714285714
     },
     "bar_chart/tallest": {
      "n": 7,
      "acc": 0.7142857142857143
     },
     "bar_chart/top3": {
-     "n": 4,
-     "acc": 0.0
+     "n": 6,
+     "acc": 0.3333333333333333
     },
     "bar_chart/value_of": {
-     "n": 10,
-     "acc": 0.9
+     "n": 8,
+     "acc": 0.875
     },
-    "clock/minutes_to_hour": {
-     "n": 9,
+    "chart_table/category_units": {
+     "n": 1,
      "acc": 0.0
     },
+    "chart_table/name_of_max": {
+     "n": 7,
+     "acc": 0.14285714285714285
+    },
+    "chart_table/name_of_min": {
+     "n": 9,
+     "acc": 0.5555555555555556
+    },
+    "chart_table/price_of_max": {
+     "n": 10,
+     "acc": 0.3
+    },
+    "chart_table/revenue_argmax": {
+     "n": 8,
+     "acc": 0.375
+    },
+    "chart_table/units_of_name": {
+     "n": 10,
+     "acc": 0.3
+    },
+    "clock/minutes_to_hour": {
+     "n": 17,
+     "acc": 0.058823529411764705
+    },
     "clock/time": {
-     "n": 36,
+     "n": 28,
      "acc": 0.0
     },
     "grid_path/path_len": {
@@ -953,48 +1102,48 @@
      "acc": 0.15384615384615385
     },
     "line_chart/crossings": {
-     "n": 7,
+     "n": 11,
      "acc": 0.0
     },
     "line_chart/highest_at": {
-     "n": 13,
-     "acc": 0.8461538461538461
+     "n": 8,
+     "acc": 0.875
     },
     "line_chart/peak_month": {
-     "n": 9,
-     "acc": 0.2222222222222222
+     "n": 12,
+     "acc": 0.4166666666666667
     },
     "line_chart/value_at": {
-     "n": 16,
-     "acc": 0.5625
+     "n": 14,
+     "acc": 0.6428571428571429
     },
     "pie_chart/largest": {
-     "n": 17,
-     "acc": 0.7058823529411765
+     "n": 12,
+     "acc": 0.8333333333333334
     },
     "pie_chart/share_of": {
-     "n": 19,
-     "acc": 0.5263157894736842
+     "n": 21,
+     "acc": 0.7142857142857143
     },
     "pie_chart/smallest": {
-     "n": 9,
-     "acc": 0.7777777777777778
+     "n": 12,
+     "acc": 0.5
     },
     "receipt/line_total": {
+     "n": 13,
+     "acc": 1.0
+    },
+    "receipt/priciest": {
+     "n": 7,
+     "acc": 0.5714285714285714
+    },
+    "receipt/total": {
      "n": 17,
      "acc": 0.8823529411764706
     },
-    "receipt/priciest": {
-     "n": 8,
-     "acc": 0.75
-    },
-    "receipt/total": {
-     "n": 11,
-     "acc": 1.0
-    },
     "receipt/units": {
-     "n": 9,
-     "acc": 0.4444444444444444
+     "n": 8,
+     "acc": 0.25
     },
     "shapes/count_color": {
      "n": 3,
@@ -1021,20 +1170,20 @@
      "acc": 0.3333333333333333
     },
     "table/col_sum": {
-     "n": 10,
+     "n": 6,
      "acc": 0.0
     },
     "table/count_gt": {
-     "n": 12,
-     "acc": 0.16666666666666666
+     "n": 10,
+     "acc": 0.1
     },
     "table/lookup": {
-     "n": 13,
+     "n": 24,
      "acc": 1.0
     },
     "table/row_max": {
-     "n": 10,
-     "acc": 0.8
+     "n": 5,
+     "acc": 0.2
     }
    },
    "cells": {
@@ -1044,11 +1193,23 @@
     },
     "bar_chart|hard": {
      "n": 15,
-     "acc": 0.5333333333333333
+     "acc": 0.26666666666666666
     },
     "bar_chart|medium": {
      "n": 15,
      "acc": 0.6666666666666666
+    },
+    "chart_table|easy": {
+     "n": 15,
+     "acc": 0.4
+    },
+    "chart_table|hard": {
+     "n": 15,
+     "acc": 0.26666666666666666
+    },
+    "chart_table|medium": {
+     "n": 15,
+     "acc": 0.3333333333333333
     },
     "clock|easy": {
      "n": 15,
@@ -1056,7 +1217,7 @@
     },
     "clock|hard": {
      "n": 15,
-     "acc": 0.0
+     "acc": 0.06666666666666667
     },
     "clock|medium": {
      "n": 15,
@@ -1080,7 +1241,7 @@
     },
     "line_chart|hard": {
      "n": 15,
-     "acc": 0.4
+     "acc": 0.3333333333333333
     },
     "line_chart|medium": {
      "n": 15,
@@ -1088,15 +1249,15 @@
     },
     "pie_chart|easy": {
      "n": 15,
-     "acc": 1.0
+     "acc": 0.9333333333333333
     },
     "pie_chart|hard": {
      "n": 15,
-     "acc": 0.3333333333333333
+     "acc": 0.4666666666666667
     },
     "pie_chart|medium": {
      "n": 15,
-     "acc": 0.6
+     "acc": 0.6666666666666666
     },
     "receipt|easy": {
      "n": 15,
@@ -1104,11 +1265,11 @@
     },
     "receipt|hard": {
      "n": 15,
-     "acc": 0.7333333333333333
+     "acc": 0.5333333333333333
     },
     "receipt|medium": {
      "n": 15,
-     "acc": 0.7333333333333333
+     "acc": 0.8
     },
     "shapes|easy": {
      "n": 15,
@@ -1124,36 +1285,40 @@
     },
     "table|easy": {
      "n": 15,
-     "acc": 0.4666666666666667
+     "acc": 0.6
     },
     "table|hard": {
      "n": 15,
-     "acc": 0.6666666666666666
+     "acc": 0.6
     },
     "table|medium": {
      "n": 15,
-     "acc": 0.4
+     "acc": 0.5333333333333333
     }
    },
    "modes": {
-    "correct": 170,
-    "wrong": 151,
-    "near_miss": 38,
-    "unparseable": 1
+    "correct": 184,
+    "near_miss": 42,
+    "wrong": 165,
+    "unparseable": 14
    },
-   "median_latency_s": 18.49
+   "median_latency_s": 35.41
   },
   "smolvlm2-2.2b": {
-   "n": 360,
-   "acc": 0.44722222222222224,
+   "n": 405,
+   "acc": 0.36049382716049383,
    "by_family": {
     "bar_chart": {
      "n": 45,
-     "acc": 0.5555555555555556
+     "acc": 0.5333333333333333
+    },
+    "chart_table": {
+     "n": 45,
+     "acc": 0.06666666666666667
     },
     "clock": {
      "n": 45,
-     "acc": 0.06666666666666667
+     "acc": 0.022222222222222223
     },
     "grid_path": {
      "n": 45,
@@ -1161,7 +1326,7 @@
     },
     "line_chart": {
      "n": 45,
-     "acc": 0.4666666666666667
+     "acc": 0.3111111111111111
     },
     "pie_chart": {
      "n": 45,
@@ -1169,7 +1334,7 @@
     },
     "receipt": {
      "n": 45,
-     "acc": 0.6
+     "acc": 0.4666666666666667
     },
     "shapes": {
      "n": 45,
@@ -1177,55 +1342,79 @@
     },
     "table": {
      "n": 45,
-     "acc": 0.3333333333333333
+     "acc": 0.28888888888888886
     }
    },
    "by_difficulty": {
     "easy": {
-     "n": 120,
-     "acc": 0.5833333333333334
+     "n": 135,
+     "acc": 0.5185185185185185
     },
     "hard": {
-     "n": 120,
-     "acc": 0.325
+     "n": 135,
+     "acc": 0.24444444444444444
     },
     "medium": {
-     "n": 120,
-     "acc": 0.43333333333333335
+     "n": 135,
+     "acc": 0.31851851851851853
     }
    },
    "by_qtype": {
     "bar_chart/count_above": {
      "n": 9,
-     "acc": 0.6666666666666666
+     "acc": 0.3333333333333333
     },
     "bar_chart/diff": {
      "n": 8,
-     "acc": 0.125
+     "acc": 0.25
     },
     "bar_chart/shortest": {
      "n": 7,
-     "acc": 0.7142857142857143
+     "acc": 0.8571428571428571
     },
     "bar_chart/tallest": {
      "n": 7,
-     "acc": 0.8571428571428571
+     "acc": 0.5714285714285714
     },
     "bar_chart/top3": {
-     "n": 4,
-     "acc": 0.0
+     "n": 6,
+     "acc": 0.16666666666666666
     },
     "bar_chart/value_of": {
-     "n": 10,
-     "acc": 0.7
+     "n": 8,
+     "acc": 1.0
     },
-    "clock/minutes_to_hour": {
+    "chart_table/category_units": {
+     "n": 1,
+     "acc": 0.0
+    },
+    "chart_table/name_of_max": {
+     "n": 7,
+     "acc": 0.14285714285714285
+    },
+    "chart_table/name_of_min": {
      "n": 9,
      "acc": 0.0
     },
+    "chart_table/price_of_max": {
+     "n": 10,
+     "acc": 0.2
+    },
+    "chart_table/revenue_argmax": {
+     "n": 8,
+     "acc": 0.0
+    },
+    "chart_table/units_of_name": {
+     "n": 10,
+     "acc": 0.0
+    },
+    "clock/minutes_to_hour": {
+     "n": 17,
+     "acc": 0.058823529411764705
+    },
     "clock/time": {
-     "n": 36,
-     "acc": 0.08333333333333333
+     "n": 28,
+     "acc": 0.0
     },
     "grid_path/path_len": {
      "n": 24,
@@ -1240,48 +1429,48 @@
      "acc": 0.46153846153846156
     },
     "line_chart/crossings": {
-     "n": 7,
+     "n": 11,
      "acc": 0.0
     },
     "line_chart/highest_at": {
-     "n": 13,
-     "acc": 0.8461538461538461
+     "n": 8,
+     "acc": 0.75
     },
     "line_chart/peak_month": {
-     "n": 9,
-     "acc": 0.4444444444444444
-    },
-    "line_chart/value_at": {
-     "n": 16,
-     "acc": 0.375
-    },
-    "pie_chart/largest": {
-     "n": 17,
-     "acc": 0.7058823529411765
-    },
-    "pie_chart/share_of": {
-     "n": 19,
-     "acc": 0.5263157894736842
-    },
-    "pie_chart/smallest": {
-     "n": 9,
-     "acc": 0.6666666666666666
-    },
-    "receipt/line_total": {
-     "n": 17,
-     "acc": 0.8235294117647058
-    },
-    "receipt/priciest": {
-     "n": 8,
+     "n": 12,
      "acc": 0.25
     },
+    "line_chart/value_at": {
+     "n": 14,
+     "acc": 0.35714285714285715
+    },
+    "pie_chart/largest": {
+     "n": 12,
+     "acc": 0.75
+    },
+    "pie_chart/share_of": {
+     "n": 21,
+     "acc": 0.6190476190476191
+    },
+    "pie_chart/smallest": {
+     "n": 12,
+     "acc": 0.5
+    },
+    "receipt/line_total": {
+     "n": 13,
+     "acc": 0.6923076923076923
+    },
+    "receipt/priciest": {
+     "n": 7,
+     "acc": 0.0
+    },
     "receipt/total": {
-     "n": 11,
-     "acc": 1.0
+     "n": 17,
+     "acc": 0.6470588235294118
     },
     "receipt/units": {
-     "n": 9,
-     "acc": 0.0
+     "n": 8,
+     "acc": 0.125
     },
     "shapes/count_color": {
      "n": 3,
@@ -1293,7 +1482,7 @@
     },
     "shapes/count_kind": {
      "n": 9,
-     "acc": 0.3333333333333333
+     "acc": 0.2222222222222222
     },
     "shapes/largest_color": {
      "n": 3,
@@ -1305,41 +1494,53 @@
     },
     "shapes/total": {
      "n": 6,
-     "acc": 0.16666666666666666
+     "acc": 0.3333333333333333
     },
     "table/col_sum": {
-     "n": 10,
+     "n": 6,
      "acc": 0.0
     },
     "table/count_gt": {
-     "n": 12,
-     "acc": 0.3333333333333333
-    },
-    "table/lookup": {
-     "n": 13,
-     "acc": 0.7692307692307693
-    },
-    "table/row_max": {
      "n": 10,
      "acc": 0.1
+    },
+    "table/lookup": {
+     "n": 24,
+     "acc": 0.5
+    },
+    "table/row_max": {
+     "n": 5,
+     "acc": 0.0
     }
    },
    "cells": {
     "bar_chart|easy": {
      "n": 15,
-     "acc": 0.6666666666666666
+     "acc": 0.6
     },
     "bar_chart|hard": {
      "n": 15,
-     "acc": 0.4666666666666667
+     "acc": 0.3333333333333333
     },
     "bar_chart|medium": {
      "n": 15,
-     "acc": 0.5333333333333333
+     "acc": 0.6666666666666666
+    },
+    "chart_table|easy": {
+     "n": 15,
+     "acc": 0.13333333333333333
+    },
+    "chart_table|hard": {
+     "n": 15,
+     "acc": 0.0
+    },
+    "chart_table|medium": {
+     "n": 15,
+     "acc": 0.06666666666666667
     },
     "clock|easy": {
      "n": 15,
-     "acc": 0.13333333333333333
+     "acc": 0.06666666666666667
     },
     "clock|hard": {
      "n": 15,
@@ -1347,7 +1548,7 @@
     },
     "clock|medium": {
      "n": 15,
-     "acc": 0.06666666666666667
+     "acc": 0.0
     },
     "grid_path|easy": {
      "n": 15,
@@ -1363,47 +1564,47 @@
     },
     "line_chart|easy": {
      "n": 15,
-     "acc": 0.6
+     "acc": 0.4666666666666667
     },
     "line_chart|hard": {
      "n": 15,
-     "acc": 0.26666666666666666
+     "acc": 0.2
     },
     "line_chart|medium": {
      "n": 15,
-     "acc": 0.5333333333333333
+     "acc": 0.26666666666666666
     },
     "pie_chart|easy": {
      "n": 15,
-     "acc": 0.9333333333333333
+     "acc": 0.8666666666666667
     },
     "pie_chart|hard": {
      "n": 15,
-     "acc": 0.2
+     "acc": 0.4
     },
     "pie_chart|medium": {
      "n": 15,
-     "acc": 0.7333333333333333
+     "acc": 0.6
     },
     "receipt|easy": {
      "n": 15,
-     "acc": 0.6
+     "acc": 0.8
     },
     "receipt|hard": {
      "n": 15,
-     "acc": 0.6
+     "acc": 0.4
     },
     "receipt|medium": {
      "n": 15,
-     "acc": 0.6
+     "acc": 0.2
     },
     "shapes|easy": {
      "n": 15,
-     "acc": 0.6
+     "acc": 0.6666666666666666
     },
     "shapes|hard": {
      "n": 15,
-     "acc": 0.5333333333333333
+     "acc": 0.4666666666666667
     },
     "shapes|medium": {
      "n": 15,
@@ -1411,42 +1612,72 @@
     },
     "table|easy": {
      "n": 15,
-     "acc": 0.4666666666666667
+     "acc": 0.4
     },
     "table|hard": {
      "n": 15,
-     "acc": 0.26666666666666666
+     "acc": 0.13333333333333333
     },
     "table|medium": {
      "n": 15,
-     "acc": 0.26666666666666666
+     "acc": 0.3333333333333333
     }
    },
    "modes": {
-    "correct": 161,
-    "wrong": 162,
-    "near_miss": 35,
-    "unparseable": 2
+    "correct": 146,
+    "wrong": 192,
+    "near_miss": 46,
+    "unparseable": 21
    },
-   "median_latency_s": 6.14
+   "median_latency_s": 12.96
   }
  },
  "knob_effects": {
   "oracle": [
    {
     "family": "bar_chart",
+    "knob": "callout",
+    "values": {
+     "false": {
+      "n": 26,
+      "acc": 1.0
+     },
+     "true": {
+      "n": 19,
+      "acc": 1.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "bar_chart",
     "knob": "colors",
     "values": {
      "\"distinct\"": {
-      "n": 23,
+      "n": 20,
       "acc": 1.0
      },
      "\"shades\"": {
-      "n": 7,
+      "n": 10,
       "acc": 1.0
      },
      "\"single\"": {
       "n": 15,
+      "acc": 1.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "bar_chart",
+    "knob": "dual_axis",
+    "values": {
+     "false": {
+      "n": 38,
+      "acc": 1.0
+     },
+     "true": {
+      "n": 7,
       "acc": 1.0
      }
     },
@@ -1495,7 +1726,7 @@
       "acc": 1.0
      },
      "45": {
-      "n": 3,
+      "n": 7,
       "acc": 1.0
      },
      "60": {
@@ -1503,7 +1734,7 @@
       "acc": 1.0
      },
      "90": {
-      "n": 7,
+      "n": 3,
       "acc": 1.0
      }
     },
@@ -1526,9 +1757,28 @@
    },
    {
     "family": "bar_chart",
+    "knob": "palette",
+    "values": {
+     "\"harbour\"": {
+      "n": 14,
+      "acc": 1.0
+     },
+     "\"ledger\"": {
+      "n": 16,
+      "acc": 1.0
+     },
+     "\"slate\"": {
+      "n": 15,
+      "acc": 1.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "bar_chart",
     "knob": "size",
     "values": {
-     "[5.6, 4.2]": {
+     "[6.0, 4.6]": {
       "n": 15,
       "acc": 1.0
      },
@@ -1541,6 +1791,162 @@
    },
    {
     "family": "bar_chart",
+    "knob": "theme",
+    "values": {
+     "\"cream\"": {
+      "n": 18,
+      "acc": 1.0
+     },
+     "\"mist\"": {
+      "n": 15,
+      "acc": 1.0
+     },
+     "\"white\"": {
+      "n": 12,
+      "acc": 1.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "bar_chart",
+    "knob": "value_labels",
+    "values": {
+     "false": {
+      "n": 24,
+      "acc": 1.0
+     },
+     "true": {
+      "n": 21,
+      "acc": 1.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "chart_table",
+    "knob": "currency",
+    "values": {
+     "\"$\"": {
+      "n": 19,
+      "acc": 1.0
+     },
+     "\"\\u00a3\"": {
+      "n": 16,
+      "acc": 1.0
+     },
+     "\"\\u20ac\"": {
+      "n": 10,
+      "acc": 1.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "chart_table",
+    "knob": "font_px",
+    "values": {
+     "14": {
+      "n": 15,
+      "acc": 1.0
+     },
+     "15": {
+      "n": 15,
+      "acc": 1.0
+     },
+     "17": {
+      "n": 15,
+      "acc": 1.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "chart_table",
+    "knob": "gridlines",
+    "values": {
+     "false": {
+      "n": 15,
+      "acc": 1.0
+     },
+     "true": {
+      "n": 30,
+      "acc": 1.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "chart_table",
+    "knob": "n_products",
+    "values": {
+     "4": {
+      "n": 4,
+      "acc": 1.0
+     },
+     "5": {
+      "n": 15,
+      "acc": 1.0
+     },
+     "6": {
+      "n": 7,
+      "acc": 1.0
+     },
+     "7": {
+      "n": 9,
+      "acc": 1.0
+     },
+     "8": {
+      "n": 5,
+      "acc": 1.0
+     },
+     "9": {
+      "n": 5,
+      "acc": 1.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "chart_table",
+    "knob": "palette",
+    "values": {
+     "\"harbour\"": {
+      "n": 15,
+      "acc": 1.0
+     },
+     "\"ledger\"": {
+      "n": 15,
+      "acc": 1.0
+     },
+     "\"slate\"": {
+      "n": 15,
+      "acc": 1.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "chart_table",
+    "knob": "theme",
+    "values": {
+     "\"cream\"": {
+      "n": 22,
+      "acc": 1.0
+     },
+     "\"mist\"": {
+      "n": 17,
+      "acc": 1.0
+     },
+     "\"white\"": {
+      "n": 6,
+      "acc": 1.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "chart_table",
     "knob": "value_labels",
     "values": {
      "false": {
@@ -1549,6 +1955,67 @@
      },
      "true": {
       "n": 22,
+      "acc": 1.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "clock",
+    "knob": "date_window",
+    "values": {
+     "false": {
+      "n": 39,
+      "acc": 1.0
+     },
+     "true": {
+      "n": 6,
+      "acc": 1.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "clock",
+    "knob": "dial",
+    "values": {
+     "\"classic\"": {
+      "n": 14,
+      "acc": 1.0
+     },
+     "\"dress\"": {
+      "n": 20,
+      "acc": 1.0
+     },
+     "\"sport\"": {
+      "n": 11,
+      "acc": 1.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "clock",
+    "knob": "dial_text",
+    "values": {
+     "\"AUTOMATIC\"": {
+      "n": 8,
+      "acc": 1.0
+     },
+     "\"CHRONOMETER\"": {
+      "n": 8,
+      "acc": 1.0
+     },
+     "\"QUARTZ\"": {
+      "n": 12,
+      "acc": 1.0
+     },
+     "\"SELF-WINDING\"": {
+      "n": 10,
+      "acc": 1.0
+     },
+     "\"SWISS MOVEMENT\"": {
+      "n": 7,
       "acc": 1.0
      }
     },
@@ -1582,11 +2049,11 @@
       "acc": 1.0
      },
      "\"quarters\"": {
-      "n": 9,
+      "n": 8,
       "acc": 1.0
      },
      "\"roman\"": {
-      "n": 6,
+      "n": 7,
       "acc": 1.0
      }
     },
@@ -1632,6 +2099,44 @@
      },
      "400": {
       "n": 30,
+      "acc": 1.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "clock",
+    "knob": "subdial",
+    "values": {
+     "false": {
+      "n": 26,
+      "acc": 1.0
+     },
+     "true": {
+      "n": 19,
+      "acc": 1.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "clock",
+    "knob": "surface",
+    "values": {
+     "\"desk\"": {
+      "n": 10,
+      "acc": 1.0
+     },
+     "\"linen\"": {
+      "n": 12,
+      "acc": 1.0
+     },
+     "\"slate\"": {
+      "n": 13,
+      "acc": 1.0
+     },
+     "\"wood\"": {
+      "n": 10,
       "acc": 1.0
      }
     },
@@ -1692,14 +2197,29 @@
    },
    {
     "family": "line_chart",
-    "knob": "gridlines",
+    "knob": "band",
     "values": {
      "false": {
-      "n": 21,
+      "n": 30,
       "acc": 1.0
      },
      "true": {
-      "n": 24,
+      "n": 15,
+      "acc": 1.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "line_chart",
+    "knob": "gridlines",
+    "values": {
+     "false": {
+      "n": 5,
+      "acc": 1.0
+     },
+     "true": {
+      "n": 40,
       "acc": 1.0
      }
     },
@@ -1725,11 +2245,11 @@
     "knob": "linestyles",
     "values": {
      "false": {
-      "n": 40,
+      "n": 36,
       "acc": 1.0
      },
      "true": {
-      "n": 5,
+      "n": 9,
       "acc": 1.0
      }
     },
@@ -1774,11 +2294,11 @@
     "knob": "n_series",
     "values": {
      "2": {
-      "n": 22,
+      "n": 26,
       "acc": 1.0
      },
      "3": {
-      "n": 15,
+      "n": 11,
       "acc": 1.0
      },
      "4": {
@@ -1789,15 +2309,68 @@
     "spread": 0.0
    },
    {
+    "family": "line_chart",
+    "knob": "palette",
+    "values": {
+     "\"harbour\"": {
+      "n": 12,
+      "acc": 1.0
+     },
+     "\"ledger\"": {
+      "n": 19,
+      "acc": 1.0
+     },
+     "\"slate\"": {
+      "n": 14,
+      "acc": 1.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "line_chart",
+    "knob": "theme",
+    "values": {
+     "\"cream\"": {
+      "n": 16,
+      "acc": 1.0
+     },
+     "\"mist\"": {
+      "n": 13,
+      "acc": 1.0
+     },
+     "\"white\"": {
+      "n": 16,
+      "acc": 1.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
     "family": "pie_chart",
     "knob": "colors",
     "values": {
      "\"distinct\"": {
-      "n": 35,
+      "n": 42,
       "acc": 1.0
      },
      "\"shades\"": {
-      "n": 10,
+      "n": 3,
+      "acc": 1.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "pie_chart",
+    "knob": "donut",
+    "values": {
+     "false": {
+      "n": 30,
+      "acc": 1.0
+     },
+     "true": {
+      "n": 15,
       "acc": 1.0
      }
     },
@@ -1835,19 +2408,38 @@
       "acc": 1.0
      },
      "5": {
-      "n": 4,
+      "n": 3,
       "acc": 1.0
      },
      "6": {
-      "n": 10,
+      "n": 13,
       "acc": 1.0
      },
      "7": {
-      "n": 8,
+      "n": 5,
       "acc": 1.0
      },
      "8": {
-      "n": 1,
+      "n": 2,
+      "acc": 1.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "pie_chart",
+    "knob": "palette",
+    "values": {
+     "\"harbour\"": {
+      "n": 16,
+      "acc": 1.0
+     },
+     "\"ledger\"": {
+      "n": 17,
+      "acc": 1.0
+     },
+     "\"slate\"": {
+      "n": 12,
       "acc": 1.0
      }
     },
@@ -1858,19 +2450,38 @@
     "knob": "start_angle",
     "values": {
      "0": {
-      "n": 8,
-      "acc": 1.0
-     },
-     "135": {
-      "n": 6,
-      "acc": 1.0
-     },
-     "45": {
       "n": 7,
       "acc": 1.0
      },
+     "135": {
+      "n": 5,
+      "acc": 1.0
+     },
+     "45": {
+      "n": 6,
+      "acc": 1.0
+     },
      "90": {
-      "n": 24,
+      "n": 27,
+      "acc": 1.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "pie_chart",
+    "knob": "theme",
+    "values": {
+     "\"cream\"": {
+      "n": 14,
+      "acc": 1.0
+     },
+     "\"mist\"": {
+      "n": 17,
+      "acc": 1.0
+     },
+     "\"white\"": {
+      "n": 14,
       "acc": 1.0
      }
     },
@@ -1881,7 +2492,11 @@
     "knob": "blur",
     "values": {
      "0.0": {
-      "n": 30,
+      "n": 15,
+      "acc": 1.0
+     },
+     "0.3": {
+      "n": 15,
       "acc": 1.0
      },
      "0.8": {
@@ -1908,9 +2523,43 @@
    },
    {
     "family": "receipt",
+    "knob": "dropout",
+    "values": {
+     "0.0": {
+      "n": 15,
+      "acc": 1.0
+     },
+     "0.015": {
+      "n": 15,
+      "acc": 1.0
+     },
+     "0.035": {
+      "n": 15,
+      "acc": 1.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "receipt",
+    "knob": "face",
+    "values": {
+     "\"courier\"": {
+      "n": 27,
+      "acc": 1.0
+     },
+     "\"mono\"": {
+      "n": 18,
+      "acc": 1.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "receipt",
     "knob": "font_px",
     "values": {
-     "14": {
+     "15": {
       "n": 15,
       "acc": 1.0
      },
@@ -1934,6 +2583,139 @@
       "acc": 1.0
      },
      "\"faded\"": {
+      "n": 15,
+      "acc": 1.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "receipt",
+    "knob": "layout",
+    "values": {
+     "\"inline\"": {
+      "n": 37,
+      "acc": 1.0
+     },
+     "\"twoline\"": {
+      "n": 8,
+      "acc": 1.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "receipt",
+    "knob": "light",
+    "values": {
+     "0.1": {
+      "n": 15,
+      "acc": 1.0
+     },
+     "0.2": {
+      "n": 15,
+      "acc": 1.0
+     },
+     "0.32": {
+      "n": 15,
+      "acc": 1.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "receipt",
+    "knob": "perspective",
+    "values": {
+     "0.0": {
+      "n": 15,
+      "acc": 1.0
+     },
+     "0.012": {
+      "n": 15,
+      "acc": 1.0
+     },
+     "0.028": {
+      "n": 15,
+      "acc": 1.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "receipt",
+    "knob": "sensor",
+    "values": {
+     "1.5": {
+      "n": 15,
+      "acc": 1.0
+     },
+     "2.5": {
+      "n": 15,
+      "acc": 1.0
+     },
+     "3.5": {
+      "n": 15,
+      "acc": 1.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "receipt",
+    "knob": "surface",
+    "values": {
+     "\"desk\"": {
+      "n": 9,
+      "acc": 1.0
+     },
+     "\"linen\"": {
+      "n": 6,
+      "acc": 1.0
+     },
+     "\"slate\"": {
+      "n": 19,
+      "acc": 1.0
+     },
+     "\"wood\"": {
+      "n": 11,
+      "acc": 1.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "receipt",
+    "knob": "thermal_fade",
+    "values": {
+     "0.15": {
+      "n": 15,
+      "acc": 1.0
+     },
+     "0.28": {
+      "n": 15,
+      "acc": 1.0
+     },
+     "0.38": {
+      "n": 15,
+      "acc": 1.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "receipt",
+    "knob": "vignette",
+    "values": {
+     "0.1": {
+      "n": 15,
+      "acc": 1.0
+     },
+     "0.2": {
+      "n": 15,
+      "acc": 1.0
+     },
+     "0.3": {
       "n": 15,
       "acc": 1.0
      }
@@ -2006,6 +2788,21 @@
    },
    {
     "family": "table",
+    "knob": "blur",
+    "values": {
+     "0.5": {
+      "n": 15,
+      "acc": 1.0
+     },
+     "null": {
+      "n": 30,
+      "acc": 1.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "table",
     "knob": "cols",
     "values": {
      "4": {
@@ -2040,6 +2837,29 @@
    },
    {
     "family": "table",
+    "knob": "face",
+    "values": {
+     "\"dejavu\"": {
+      "n": 18,
+      "acc": 1.0
+     },
+     "\"narrow\"": {
+      "n": 8,
+      "acc": 1.0
+     },
+     "\"sans\"": {
+      "n": 5,
+      "acc": 1.0
+     },
+     "\"serif\"": {
+      "n": 14,
+      "acc": 1.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "table",
     "knob": "font_px",
     "values": {
      "12": {
@@ -2059,6 +2879,44 @@
    },
    {
     "family": "table",
+    "knob": "light",
+    "values": {
+     "0.1": {
+      "n": 15,
+      "acc": 1.0
+     },
+     "0.2": {
+      "n": 15,
+      "acc": 1.0
+     },
+     "0.32": {
+      "n": 15,
+      "acc": 1.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "table",
+    "knob": "perspective",
+    "values": {
+     "0.0": {
+      "n": 15,
+      "acc": 1.0
+     },
+     "0.012": {
+      "n": 15,
+      "acc": 1.0
+     },
+     "0.028": {
+      "n": 15,
+      "acc": 1.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "table",
     "knob": "rules",
     "values": {
      "false": {
@@ -2067,6 +2925,82 @@
      },
      "true": {
       "n": 30,
+      "acc": 1.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "table",
+    "knob": "sensor",
+    "values": {
+     "1.5": {
+      "n": 15,
+      "acc": 1.0
+     },
+     "2.5": {
+      "n": 15,
+      "acc": 1.0
+     },
+     "3.5": {
+      "n": 15,
+      "acc": 1.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "table",
+    "knob": "surface",
+    "values": {
+     "\"desk\"": {
+      "n": 12,
+      "acc": 1.0
+     },
+     "\"linen\"": {
+      "n": 15,
+      "acc": 1.0
+     },
+     "\"slate\"": {
+      "n": 12,
+      "acc": 1.0
+     },
+     "\"wood\"": {
+      "n": 6,
+      "acc": 1.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "table",
+    "knob": "thousands",
+    "values": {
+     "false": {
+      "n": 30,
+      "acc": 1.0
+     },
+     "true": {
+      "n": 15,
+      "acc": 1.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "table",
+    "knob": "vignette",
+    "values": {
+     "0.1": {
+      "n": 15,
+      "acc": 1.0
+     },
+     "0.2": {
+      "n": 15,
+      "acc": 1.0
+     },
+     "0.3": {
+      "n": 15,
       "acc": 1.0
      }
     },
@@ -2091,57 +3025,18 @@
   "random": [
    {
     "family": "pie_chart",
-    "knob": "start_angle",
+    "knob": "colors",
     "values": {
-     "0": {
-      "n": 8,
-      "acc": 0.125
-     },
-     "135": {
-      "n": 6,
-      "acc": 0.5
-     },
-     "45": {
-      "n": 7,
+     "\"distinct\"": {
+      "n": 42,
       "acc": 0.2857142857142857
      },
-     "90": {
-      "n": 24,
-      "acc": 0.25
+     "\"shades\"": {
+      "n": 3,
+      "acc": 0.6666666666666666
      }
     },
-    "spread": 0.375
-   },
-   {
-    "family": "pie_chart",
-    "knob": "n_slices",
-    "values": {
-     "3": {
-      "n": 9,
-      "acc": 0.1111111111111111
-     },
-     "4": {
-      "n": 13,
-      "acc": 0.46153846153846156
-     },
-     "5": {
-      "n": 4,
-      "acc": 0.25
-     },
-     "6": {
-      "n": 10,
-      "acc": 0.2
-     },
-     "7": {
-      "n": 8,
-      "acc": 0.25
-     },
-     "8": {
-      "n": 1,
-      "acc": 0.0
-     }
-    },
-    "spread": 0.35042735042735046
+    "spread": 0.38095238095238093
    },
    {
     "family": "grid_path",
@@ -2197,49 +3092,153 @@
     "spread": 0.3
    },
    {
+    "family": "bar_chart",
+    "knob": "palette",
+    "values": {
+     "\"harbour\"": {
+      "n": 14,
+      "acc": 0.2857142857142857
+     },
+     "\"ledger\"": {
+      "n": 16,
+      "acc": 0.0
+     },
+     "\"slate\"": {
+      "n": 15,
+      "acc": 0.13333333333333333
+     }
+    },
+    "spread": 0.2857142857142857
+   },
+   {
+    "family": "pie_chart",
+    "knob": "start_angle",
+    "values": {
+     "0": {
+      "n": 7,
+      "acc": 0.42857142857142855
+     },
+     "135": {
+      "n": 5,
+      "acc": 0.4
+     },
+     "45": {
+      "n": 6,
+      "acc": 0.5
+     },
+     "90": {
+      "n": 27,
+      "acc": 0.2222222222222222
+     }
+    },
+    "spread": 0.2777777777777778
+   },
+   {
+    "family": "pie_chart",
+    "knob": "theme",
+    "values": {
+     "\"cream\"": {
+      "n": 14,
+      "acc": 0.35714285714285715
+     },
+     "\"mist\"": {
+      "n": 17,
+      "acc": 0.4117647058823529
+     },
+     "\"white\"": {
+      "n": 14,
+      "acc": 0.14285714285714285
+     }
+    },
+    "spread": 0.2689075630252101
+   },
+   {
+    "family": "bar_chart",
+    "knob": "label_rotation",
+    "values": {
+     "0": {
+      "n": 22,
+      "acc": 0.18181818181818182
+     },
+     "30": {
+      "n": 8,
+      "acc": 0.25
+     },
+     "45": {
+      "n": 7,
+      "acc": 0.0
+     },
+     "60": {
+      "n": 5,
+      "acc": 0.0
+     },
+     "90": {
+      "n": 3,
+      "acc": 0.0
+     }
+    },
+    "spread": 0.25
+   },
+   {
     "family": "line_chart",
     "knob": "n_series",
     "values": {
      "2": {
-      "n": 22,
-      "acc": 0.2727272727272727
+      "n": 26,
+      "acc": 0.23076923076923078
      },
      "3": {
-      "n": 15,
-      "acc": 0.13333333333333333
+      "n": 11,
+      "acc": 0.09090909090909091
      },
      "4": {
       "n": 8,
       "acc": 0.0
      }
     },
-    "spread": 0.2727272727272727
+    "spread": 0.23076923076923078
    },
    {
-    "family": "pie_chart",
-    "knob": "colors",
+    "family": "chart_table",
+    "knob": "n_products",
     "values": {
-     "\"distinct\"": {
-      "n": 35,
-      "acc": 0.3142857142857143
+     "4": {
+      "n": 4,
+      "acc": 0.0
      },
-     "\"shades\"": {
-      "n": 10,
-      "acc": 0.1
+     "5": {
+      "n": 15,
+      "acc": 0.13333333333333333
+     },
+     "6": {
+      "n": 7,
+      "acc": 0.14285714285714285
+     },
+     "7": {
+      "n": 9,
+      "acc": 0.2222222222222222
+     },
+     "8": {
+      "n": 5,
+      "acc": 0.0
+     },
+     "9": {
+      "n": 5,
+      "acc": 0.2
      }
     },
-    "spread": 0.21428571428571427
+    "spread": 0.2222222222222222
    },
    {
     "family": "bar_chart",
     "knob": "colors",
     "values": {
      "\"distinct\"": {
-      "n": 23,
-      "acc": 0.043478260869565216
+      "n": 20,
+      "acc": 0.15
      },
      "\"shades\"": {
-      "n": 7,
+      "n": 10,
       "acc": 0.0
      },
      "\"single\"": {
@@ -2250,19 +3249,276 @@
     "spread": 0.2
    },
    {
-    "family": "line_chart",
-    "knob": "linestyles",
+    "family": "bar_chart",
+    "knob": "gridlines",
     "values": {
      "false": {
-      "n": 40,
+      "n": 15,
+      "acc": 0.0
+     },
+     "true": {
+      "n": 30,
+      "acc": 0.2
+     }
+    },
+    "spread": 0.2
+   },
+   {
+    "family": "bar_chart",
+    "knob": "near_tie",
+    "values": {
+     "false": {
+      "n": 30,
       "acc": 0.2
      },
      "true": {
-      "n": 5,
+      "n": 15,
       "acc": 0.0
      }
     },
     "spread": 0.2
+   },
+   {
+    "family": "bar_chart",
+    "knob": "size",
+    "values": {
+     "[6.0, 4.6]": {
+      "n": 15,
+      "acc": 0.0
+     },
+     "[6.4, 4.8]": {
+      "n": 30,
+      "acc": 0.2
+     }
+    },
+    "spread": 0.2
+   },
+   {
+    "family": "chart_table",
+    "knob": "currency",
+    "values": {
+     "\"$\"": {
+      "n": 19,
+      "acc": 0.05263157894736842
+     },
+     "\"\\u00a3\"": {
+      "n": 16,
+      "acc": 0.25
+     },
+     "\"\\u20ac\"": {
+      "n": 10,
+      "acc": 0.1
+     }
+    },
+    "spread": 0.19736842105263158
+   },
+   {
+    "family": "pie_chart",
+    "knob": "n_slices",
+    "values": {
+     "3": {
+      "n": 9,
+      "acc": 0.3333333333333333
+     },
+     "4": {
+      "n": 13,
+      "acc": 0.3076923076923077
+     },
+     "5": {
+      "n": 3,
+      "acc": 0.3333333333333333
+     },
+     "6": {
+      "n": 13,
+      "acc": 0.38461538461538464
+     },
+     "7": {
+      "n": 5,
+      "acc": 0.2
+     },
+     "8": {
+      "n": 2,
+      "acc": 0.0
+     }
+    },
+    "spread": 0.18461538461538463
+   },
+   {
+    "family": "line_chart",
+    "knob": "gridlines",
+    "values": {
+     "false": {
+      "n": 5,
+      "acc": 0.0
+     },
+     "true": {
+      "n": 40,
+      "acc": 0.175
+     }
+    },
+    "spread": 0.175
+   },
+   {
+    "family": "clock",
+    "knob": "date_window",
+    "values": {
+     "false": {
+      "n": 39,
+      "acc": 0.0
+     },
+     "true": {
+      "n": 6,
+      "acc": 0.16666666666666666
+     }
+    },
+    "spread": 0.16666666666666666
+   },
+   {
+    "family": "bar_chart",
+    "knob": "horizontal",
+    "values": {
+     "false": {
+      "n": 37,
+      "acc": 0.16216216216216217
+     },
+     "true": {
+      "n": 8,
+      "acc": 0.0
+     }
+    },
+    "spread": 0.16216216216216217
+   },
+   {
+    "family": "bar_chart",
+    "knob": "dual_axis",
+    "values": {
+     "false": {
+      "n": 38,
+      "acc": 0.15789473684210525
+     },
+     "true": {
+      "n": 7,
+      "acc": 0.0
+     }
+    },
+    "spread": 0.15789473684210525
+   },
+   {
+    "family": "bar_chart",
+    "knob": "callout",
+    "values": {
+     "false": {
+      "n": 26,
+      "acc": 0.19230769230769232
+     },
+     "true": {
+      "n": 19,
+      "acc": 0.05263157894736842
+     }
+    },
+    "spread": 0.1396761133603239
+   },
+   {
+    "family": "line_chart",
+    "knob": "palette",
+    "values": {
+     "\"harbour\"": {
+      "n": 12,
+      "acc": 0.16666666666666666
+     },
+     "\"ledger\"": {
+      "n": 19,
+      "acc": 0.21052631578947367
+     },
+     "\"slate\"": {
+      "n": 14,
+      "acc": 0.07142857142857142
+     }
+    },
+    "spread": 0.13909774436090225
+   },
+   {
+    "family": "chart_table",
+    "knob": "font_px",
+    "values": {
+     "14": {
+      "n": 15,
+      "acc": 0.06666666666666667
+     },
+     "15": {
+      "n": 15,
+      "acc": 0.2
+     },
+     "17": {
+      "n": 15,
+      "acc": 0.13333333333333333
+     }
+    },
+    "spread": 0.13333333333333336
+   },
+   {
+    "family": "chart_table",
+    "knob": "palette",
+    "values": {
+     "\"harbour\"": {
+      "n": 15,
+      "acc": 0.13333333333333333
+     },
+     "\"ledger\"": {
+      "n": 15,
+      "acc": 0.2
+     },
+     "\"slate\"": {
+      "n": 15,
+      "acc": 0.06666666666666667
+     }
+    },
+    "spread": 0.13333333333333336
+   },
+   {
+    "family": "line_chart",
+    "knob": "band",
+    "values": {
+     "false": {
+      "n": 30,
+      "acc": 0.2
+     },
+     "true": {
+      "n": 15,
+      "acc": 0.06666666666666667
+     }
+    },
+    "spread": 0.13333333333333336
+   },
+   {
+    "family": "line_chart",
+    "knob": "legend",
+    "values": {
+     "\"inside\"": {
+      "n": 30,
+      "acc": 0.2
+     },
+     "\"outside\"": {
+      "n": 15,
+      "acc": 0.06666666666666667
+     }
+    },
+    "spread": 0.13333333333333336
+   },
+   {
+    "family": "line_chart",
+    "knob": "markers",
+    "values": {
+     "false": {
+      "n": 15,
+      "acc": 0.06666666666666667
+     },
+     "true": {
+      "n": 30,
+      "acc": 0.2
+     }
+    },
+    "spread": 0.13333333333333336
    },
    {
     "family": "line_chart",
@@ -2278,260 +3534,277 @@
      },
      "8": {
       "n": 15,
-      "acc": 0.26666666666666666
+      "acc": 0.2
      }
     },
-    "spread": 0.2
+    "spread": 0.13333333333333336
    },
    {
-    "family": "pie_chart",
-    "knob": "labels",
+    "family": "line_chart",
+    "knob": "theme",
     "values": {
-     "\"legend\"": {
-      "n": 15,
-      "acc": 0.2
+     "\"cream\"": {
+      "n": 16,
+      "acc": 0.1875
      },
-     "\"name\"": {
-      "n": 15,
-      "acc": 0.4
+     "\"mist\"": {
+      "n": 13,
+      "acc": 0.07692307692307693
      },
-     "\"pct\"": {
-      "n": 15,
-      "acc": 0.2
+     "\"white\"": {
+      "n": 16,
+      "acc": 0.1875
      }
     },
-    "spread": 0.2
+    "spread": 0.11057692307692307
    },
    {
     "family": "bar_chart",
     "knob": "value_labels",
     "values": {
      "false": {
-      "n": 23,
-      "acc": 0.0
+      "n": 24,
+      "acc": 0.08333333333333333
      },
      "true": {
-      "n": 22,
-      "acc": 0.18181818181818182
+      "n": 21,
+      "acc": 0.19047619047619047
      }
     },
-    "spread": 0.18181818181818182
+    "spread": 0.10714285714285714
    },
    {
-    "family": "line_chart",
-    "knob": "legend",
+    "family": "pie_chart",
+    "knob": "palette",
     "values": {
-     "\"inside\"": {
-      "n": 30,
-      "acc": 0.23333333333333334
+     "\"harbour\"": {
+      "n": 16,
+      "acc": 0.25
      },
-     "\"outside\"": {
-      "n": 15,
-      "acc": 0.06666666666666667
+     "\"ledger\"": {
+      "n": 17,
+      "acc": 0.35294117647058826
+     },
+     "\"slate\"": {
+      "n": 12,
+      "acc": 0.3333333333333333
      }
     },
-    "spread": 0.16666666666666669
+    "spread": 0.10294117647058826
    },
    {
-    "family": "line_chart",
-    "knob": "markers",
+    "family": "clock",
+    "knob": "dial_text",
     "values": {
-     "false": {
-      "n": 15,
-      "acc": 0.06666666666666667
-     },
-     "true": {
-      "n": 30,
-      "acc": 0.23333333333333334
-     }
-    },
-    "spread": 0.16666666666666669
-   },
-   {
-    "family": "bar_chart",
-    "knob": "label_rotation",
-    "values": {
-     "0": {
-      "n": 22,
-      "acc": 0.13636363636363635
-     },
-     "30": {
+     "\"AUTOMATIC\"": {
       "n": 8,
-      "acc": 0.125
-     },
-     "45": {
-      "n": 3,
       "acc": 0.0
      },
-     "60": {
-      "n": 5,
+     "\"CHRONOMETER\"": {
+      "n": 8,
       "acc": 0.0
      },
-     "90": {
+     "\"QUARTZ\"": {
+      "n": 12,
+      "acc": 0.0
+     },
+     "\"SELF-WINDING\"": {
+      "n": 10,
+      "acc": 0.1
+     },
+     "\"SWISS MOVEMENT\"": {
       "n": 7,
       "acc": 0.0
      }
     },
-    "spread": 0.13636363636363635
+    "spread": 0.1
+   },
+   {
+    "family": "clock",
+    "knob": "surface",
+    "values": {
+     "\"desk\"": {
+      "n": 10,
+      "acc": 0.1
+     },
+     "\"linen\"": {
+      "n": 12,
+      "acc": 0.0
+     },
+     "\"slate\"": {
+      "n": 13,
+      "acc": 0.0
+     },
+     "\"wood\"": {
+      "n": 10,
+      "acc": 0.0
+     }
+    },
+    "spread": 0.1
    },
    {
     "family": "bar_chart",
+    "knob": "theme",
+    "values": {
+     "\"cream\"": {
+      "n": 18,
+      "acc": 0.16666666666666666
+     },
+     "\"mist\"": {
+      "n": 15,
+      "acc": 0.06666666666666667
+     },
+     "\"white\"": {
+      "n": 12,
+      "acc": 0.16666666666666666
+     }
+    },
+    "spread": 0.09999999999999999
+   },
+   {
+    "family": "chart_table",
     "knob": "gridlines",
     "values": {
      "false": {
       "n": 15,
-      "acc": 0.0
+      "acc": 0.06666666666666667
      },
      "true": {
       "n": 30,
-      "acc": 0.13333333333333333
+      "acc": 0.16666666666666666
      }
     },
-    "spread": 0.13333333333333333
+    "spread": 0.09999999999999999
    },
    {
-    "family": "bar_chart",
-    "knob": "near_tie",
+    "family": "chart_table",
+    "knob": "theme",
     "values": {
-     "false": {
-      "n": 30,
-      "acc": 0.13333333333333333
+     "\"cream\"": {
+      "n": 22,
+      "acc": 0.09090909090909091
      },
-     "true": {
-      "n": 15,
-      "acc": 0.0
+     "\"mist\"": {
+      "n": 17,
+      "acc": 0.17647058823529413
+     },
+     "\"white\"": {
+      "n": 6,
+      "acc": 0.16666666666666666
      }
     },
-    "spread": 0.13333333333333333
-   },
-   {
-    "family": "bar_chart",
-    "knob": "size",
-    "values": {
-     "[5.6, 4.2]": {
-      "n": 15,
-      "acc": 0.0
-     },
-     "[6.4, 4.8]": {
-      "n": 30,
-      "acc": 0.13333333333333333
-     }
-    },
-    "spread": 0.13333333333333333
+    "spread": 0.08556149732620322
    },
    {
     "family": "table",
-    "knob": "cols",
+    "knob": "surface",
     "values": {
-     "4": {
-      "n": 15,
-      "acc": 0.13333333333333333
+     "\"desk\"": {
+      "n": 12,
+      "acc": 0.0
      },
-     "5": {
+     "\"linen\"": {
       "n": 15,
-      "acc": 0.06666666666666667
+      "acc": 0.0
      },
-     "6": {
-      "n": 15,
+     "\"slate\"": {
+      "n": 12,
+      "acc": 0.08333333333333333
+     },
+     "\"wood\"": {
+      "n": 6,
       "acc": 0.0
      }
     },
-    "spread": 0.13333333333333333
+    "spread": 0.08333333333333333
    },
    {
     "family": "table",
-    "knob": "font_px",
+    "knob": "face",
     "values": {
-     "12": {
-      "n": 15,
+     "\"dejavu\"": {
+      "n": 18,
       "acc": 0.0
      },
-     "15": {
-      "n": 15,
-      "acc": 0.06666666666666667
-     },
-     "20": {
-      "n": 15,
-      "acc": 0.13333333333333333
-     }
-    },
-    "spread": 0.13333333333333333
-   },
-   {
-    "family": "bar_chart",
-    "knob": "horizontal",
-    "values": {
-     "false": {
-      "n": 37,
-      "acc": 0.10810810810810811
-     },
-     "true": {
+     "\"narrow\"": {
       "n": 8,
       "acc": 0.0
-     }
-    },
-    "spread": 0.10810810810810811
-   },
-   {
-    "family": "table",
-    "knob": "dense",
-    "values": {
-     "false": {
-      "n": 30,
-      "acc": 0.1
      },
-     "true": {
-      "n": 15,
+     "\"sans\"": {
+      "n": 5,
       "acc": 0.0
+     },
+     "\"serif\"": {
+      "n": 14,
+      "acc": 0.07142857142857142
      }
     },
-    "spread": 0.1
+    "spread": 0.07142857142857142
    },
    {
-    "family": "table",
-    "knob": "rules",
+    "family": "clock",
+    "knob": "numerals",
     "values": {
-     "false": {
+     "\"all\"": {
       "n": 15,
       "acc": 0.0
      },
-     "true": {
-      "n": 30,
-      "acc": 0.1
-     }
-    },
-    "spread": 0.1
-   },
-   {
-    "family": "receipt",
-    "knob": "discount",
-    "values": {
-     "false": {
+     "\"none\"": {
       "n": 15,
       "acc": 0.06666666666666667
      },
-     "true": {
-      "n": 30,
+     "\"quarters\"": {
+      "n": 8,
+      "acc": 0.0
+     },
+     "\"roman\"": {
+      "n": 7,
       "acc": 0.0
      }
     },
     "spread": 0.06666666666666667
    },
    {
-    "family": "receipt",
-    "knob": "font_px",
+    "family": "clock",
+    "knob": "second_hand",
     "values": {
-     "14": {
-      "n": 15,
+     "false": {
+      "n": 30,
       "acc": 0.0
      },
-     "16": {
-      "n": 15,
-      "acc": 0.0
-     },
-     "18": {
+     "true": {
       "n": 15,
       "acc": 0.06666666666666667
+     }
+    },
+    "spread": 0.06666666666666667
+   },
+   {
+    "family": "clock",
+    "knob": "similar_hands",
+    "values": {
+     "false": {
+      "n": 30,
+      "acc": 0.0
+     },
+     "true": {
+      "n": 15,
+      "acc": 0.06666666666666667
+     }
+    },
+    "spread": 0.06666666666666667
+   },
+   {
+    "family": "clock",
+    "knob": "size",
+    "values": {
+     "320": {
+      "n": 15,
+      "acc": 0.06666666666666667
+     },
+     "400": {
+      "n": 30,
+      "acc": 0.0
      }
     },
     "spread": 0.06666666666666667
@@ -2586,46 +3859,258 @@
     "spread": 0.06666666666666667
    },
    {
-    "family": "line_chart",
-    "knob": "gridlines",
-    "values": {
-     "false": {
-      "n": 21,
-      "acc": 0.14285714285714285
-     },
-     "true": {
-      "n": 24,
-      "acc": 0.20833333333333334
-     }
-    },
-    "spread": 0.0654761904761905
-   },
-   {
-    "family": "receipt",
+    "family": "table",
     "knob": "blur",
     "values": {
-     "0.0": {
-      "n": 30,
-      "acc": 0.03333333333333333
+     "0.5": {
+      "n": 15,
+      "acc": 0.06666666666666667
      },
-     "0.8": {
+     "null": {
+      "n": 30,
+      "acc": 0.0
+     }
+    },
+    "spread": 0.06666666666666667
+   },
+   {
+    "family": "table",
+    "knob": "cols",
+    "values": {
+     "4": {
+      "n": 15,
+      "acc": 0.0
+     },
+     "5": {
+      "n": 15,
+      "acc": 0.0
+     },
+     "6": {
+      "n": 15,
+      "acc": 0.06666666666666667
+     }
+    },
+    "spread": 0.06666666666666667
+   },
+   {
+    "family": "table",
+    "knob": "dense",
+    "values": {
+     "false": {
+      "n": 30,
+      "acc": 0.0
+     },
+     "true": {
+      "n": 15,
+      "acc": 0.06666666666666667
+     }
+    },
+    "spread": 0.06666666666666667
+   },
+   {
+    "family": "table",
+    "knob": "font_px",
+    "values": {
+     "12": {
+      "n": 15,
+      "acc": 0.06666666666666667
+     },
+     "15": {
+      "n": 15,
+      "acc": 0.0
+     },
+     "20": {
       "n": 15,
       "acc": 0.0
      }
     },
-    "spread": 0.03333333333333333
+    "spread": 0.06666666666666667
    },
    {
-    "family": "receipt",
-    "knob": "ink",
+    "family": "table",
+    "knob": "light",
     "values": {
-     "\"dark\"": {
-      "n": 30,
-      "acc": 0.03333333333333333
-     },
-     "\"faded\"": {
+     "0.1": {
       "n": 15,
       "acc": 0.0
+     },
+     "0.2": {
+      "n": 15,
+      "acc": 0.0
+     },
+     "0.32": {
+      "n": 15,
+      "acc": 0.06666666666666667
+     }
+    },
+    "spread": 0.06666666666666667
+   },
+   {
+    "family": "table",
+    "knob": "perspective",
+    "values": {
+     "0.0": {
+      "n": 15,
+      "acc": 0.0
+     },
+     "0.012": {
+      "n": 15,
+      "acc": 0.0
+     },
+     "0.028": {
+      "n": 15,
+      "acc": 0.06666666666666667
+     }
+    },
+    "spread": 0.06666666666666667
+   },
+   {
+    "family": "table",
+    "knob": "rules",
+    "values": {
+     "false": {
+      "n": 15,
+      "acc": 0.06666666666666667
+     },
+     "true": {
+      "n": 30,
+      "acc": 0.0
+     }
+    },
+    "spread": 0.06666666666666667
+   },
+   {
+    "family": "table",
+    "knob": "sensor",
+    "values": {
+     "1.5": {
+      "n": 15,
+      "acc": 0.0
+     },
+     "2.5": {
+      "n": 15,
+      "acc": 0.0
+     },
+     "3.5": {
+      "n": 15,
+      "acc": 0.06666666666666667
+     }
+    },
+    "spread": 0.06666666666666667
+   },
+   {
+    "family": "table",
+    "knob": "thousands",
+    "values": {
+     "false": {
+      "n": 30,
+      "acc": 0.0
+     },
+     "true": {
+      "n": 15,
+      "acc": 0.06666666666666667
+     }
+    },
+    "spread": 0.06666666666666667
+   },
+   {
+    "family": "table",
+    "knob": "vignette",
+    "values": {
+     "0.1": {
+      "n": 15,
+      "acc": 0.0
+     },
+     "0.2": {
+      "n": 15,
+      "acc": 0.0
+     },
+     "0.3": {
+      "n": 15,
+      "acc": 0.06666666666666667
+     }
+    },
+    "spread": 0.06666666666666667
+   },
+   {
+    "family": "pie_chart",
+    "knob": "labels",
+    "values": {
+     "\"legend\"": {
+      "n": 15,
+      "acc": 0.3333333333333333
+     },
+     "\"name\"": {
+      "n": 15,
+      "acc": 0.3333333333333333
+     },
+     "\"pct\"": {
+      "n": 15,
+      "acc": 0.26666666666666666
+     }
+    },
+    "spread": 0.06666666666666665
+   },
+   {
+    "family": "line_chart",
+    "knob": "linestyles",
+    "values": {
+     "false": {
+      "n": 36,
+      "acc": 0.16666666666666666
+     },
+     "true": {
+      "n": 9,
+      "acc": 0.1111111111111111
+     }
+    },
+    "spread": 0.05555555555555555
+   },
+   {
+    "family": "clock",
+    "knob": "dial",
+    "values": {
+     "\"classic\"": {
+      "n": 14,
+      "acc": 0.0
+     },
+     "\"dress\"": {
+      "n": 20,
+      "acc": 0.05
+     },
+     "\"sport\"": {
+      "n": 11,
+      "acc": 0.0
+     }
+    },
+    "spread": 0.05
+   },
+   {
+    "family": "clock",
+    "knob": "subdial",
+    "values": {
+     "false": {
+      "n": 26,
+      "acc": 0.038461538461538464
+     },
+     "true": {
+      "n": 19,
+      "acc": 0.0
+     }
+    },
+    "spread": 0.038461538461538464
+   },
+   {
+    "family": "clock",
+    "knob": "minute_ticks",
+    "values": {
+     "false": {
+      "n": 15,
+      "acc": 0.0
+     },
+     "true": {
+      "n": 30,
+      "acc": 0.03333333333333333
      }
     },
     "spread": 0.03333333333333333
@@ -2646,99 +4131,281 @@
     "spread": 0.03333333333333333
    },
    {
-    "family": "clock",
-    "knob": "minute_ticks",
-    "values": {
-     "false": {
-      "n": 15,
-      "acc": 0.0
-     },
-     "true": {
-      "n": 30,
-      "acc": 0.0
-     }
-    },
-    "spread": 0.0
-   },
-   {
-    "family": "clock",
-    "knob": "numerals",
-    "values": {
-     "\"all\"": {
-      "n": 15,
-      "acc": 0.0
-     },
-     "\"none\"": {
-      "n": 15,
-      "acc": 0.0
-     },
-     "\"quarters\"": {
-      "n": 9,
-      "acc": 0.0
-     },
-     "\"roman\"": {
-      "n": 6,
-      "acc": 0.0
-     }
-    },
-    "spread": 0.0
-   },
-   {
-    "family": "clock",
-    "knob": "second_hand",
-    "values": {
-     "false": {
-      "n": 30,
-      "acc": 0.0
-     },
-     "true": {
-      "n": 15,
-      "acc": 0.0
-     }
-    },
-    "spread": 0.0
-   },
-   {
-    "family": "clock",
-    "knob": "similar_hands",
-    "values": {
-     "false": {
-      "n": 30,
-      "acc": 0.0
-     },
-     "true": {
-      "n": 15,
-      "acc": 0.0
-     }
-    },
-    "spread": 0.0
-   },
-   {
-    "family": "clock",
-    "knob": "size",
-    "values": {
-     "320": {
-      "n": 15,
-      "acc": 0.0
-     },
-     "400": {
-      "n": 30,
-      "acc": 0.0
-     }
-    },
-    "spread": 0.0
-   },
-   {
     "family": "table",
     "knob": "zebra",
     "values": {
      "false": {
       "n": 30,
-      "acc": 0.06666666666666667
+      "acc": 0.03333333333333333
      },
      "true": {
       "n": 15,
-      "acc": 0.06666666666666667
+      "acc": 0.0
+     }
+    },
+    "spread": 0.03333333333333333
+   },
+   {
+    "family": "pie_chart",
+    "knob": "donut",
+    "values": {
+     "false": {
+      "n": 30,
+      "acc": 0.3
+     },
+     "true": {
+      "n": 15,
+      "acc": 0.3333333333333333
+     }
+    },
+    "spread": 0.033333333333333326
+   },
+   {
+    "family": "chart_table",
+    "knob": "value_labels",
+    "values": {
+     "false": {
+      "n": 23,
+      "acc": 0.13043478260869565
+     },
+     "true": {
+      "n": 22,
+      "acc": 0.13636363636363635
+     }
+    },
+    "spread": 0.005928853754940705
+   },
+   {
+    "family": "receipt",
+    "knob": "blur",
+    "values": {
+     "0.0": {
+      "n": 15,
+      "acc": 0.0
+     },
+     "0.3": {
+      "n": 15,
+      "acc": 0.0
+     },
+     "0.8": {
+      "n": 15,
+      "acc": 0.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "receipt",
+    "knob": "discount",
+    "values": {
+     "false": {
+      "n": 15,
+      "acc": 0.0
+     },
+     "true": {
+      "n": 30,
+      "acc": 0.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "receipt",
+    "knob": "dropout",
+    "values": {
+     "0.0": {
+      "n": 15,
+      "acc": 0.0
+     },
+     "0.015": {
+      "n": 15,
+      "acc": 0.0
+     },
+     "0.035": {
+      "n": 15,
+      "acc": 0.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "receipt",
+    "knob": "face",
+    "values": {
+     "\"courier\"": {
+      "n": 27,
+      "acc": 0.0
+     },
+     "\"mono\"": {
+      "n": 18,
+      "acc": 0.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "receipt",
+    "knob": "font_px",
+    "values": {
+     "15": {
+      "n": 15,
+      "acc": 0.0
+     },
+     "16": {
+      "n": 15,
+      "acc": 0.0
+     },
+     "18": {
+      "n": 15,
+      "acc": 0.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "receipt",
+    "knob": "ink",
+    "values": {
+     "\"dark\"": {
+      "n": 30,
+      "acc": 0.0
+     },
+     "\"faded\"": {
+      "n": 15,
+      "acc": 0.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "receipt",
+    "knob": "layout",
+    "values": {
+     "\"inline\"": {
+      "n": 37,
+      "acc": 0.0
+     },
+     "\"twoline\"": {
+      "n": 8,
+      "acc": 0.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "receipt",
+    "knob": "light",
+    "values": {
+     "0.1": {
+      "n": 15,
+      "acc": 0.0
+     },
+     "0.2": {
+      "n": 15,
+      "acc": 0.0
+     },
+     "0.32": {
+      "n": 15,
+      "acc": 0.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "receipt",
+    "knob": "perspective",
+    "values": {
+     "0.0": {
+      "n": 15,
+      "acc": 0.0
+     },
+     "0.012": {
+      "n": 15,
+      "acc": 0.0
+     },
+     "0.028": {
+      "n": 15,
+      "acc": 0.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "receipt",
+    "knob": "sensor",
+    "values": {
+     "1.5": {
+      "n": 15,
+      "acc": 0.0
+     },
+     "2.5": {
+      "n": 15,
+      "acc": 0.0
+     },
+     "3.5": {
+      "n": 15,
+      "acc": 0.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "receipt",
+    "knob": "surface",
+    "values": {
+     "\"desk\"": {
+      "n": 9,
+      "acc": 0.0
+     },
+     "\"linen\"": {
+      "n": 6,
+      "acc": 0.0
+     },
+     "\"slate\"": {
+      "n": 19,
+      "acc": 0.0
+     },
+     "\"wood\"": {
+      "n": 11,
+      "acc": 0.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "receipt",
+    "knob": "thermal_fade",
+    "values": {
+     "0.15": {
+      "n": 15,
+      "acc": 0.0
+     },
+     "0.28": {
+      "n": 15,
+      "acc": 0.0
+     },
+     "0.38": {
+      "n": 15,
+      "acc": 0.0
+     }
+    },
+    "spread": 0.0
+   },
+   {
+    "family": "receipt",
+    "knob": "vignette",
+    "values": {
+     "0.1": {
+      "n": 15,
+      "acc": 0.0
+     },
+     "0.2": {
+      "n": 15,
+      "acc": 0.0
+     },
+     "0.3": {
+      "n": 15,
+      "acc": 0.0
      }
     },
     "spread": 0.0
@@ -2746,91 +4413,98 @@
   ],
   "qwen2.5-vl-3b": [
    {
-    "family": "bar_chart",
-    "knob": "label_rotation",
+    "family": "table",
+    "knob": "face",
     "values": {
-     "0": {
-      "n": 22,
-      "acc": 0.8636363636363636
+     "\"dejavu\"": {
+      "n": 18,
+      "acc": 0.6111111111111112
      },
-     "30": {
-      "n": 8,
-      "acc": 1.0
-     },
-     "45": {
-      "n": 3,
-      "acc": 1.0
-     },
-     "60": {
-      "n": 5,
-      "acc": 0.4
-     },
-     "90": {
-      "n": 7,
-      "acc": 0.42857142857142855
-     }
-    },
-    "spread": 0.6
-   },
-   {
-    "family": "pie_chart",
-    "knob": "n_slices",
-    "values": {
-     "3": {
-      "n": 9,
-      "acc": 1.0
-     },
-     "4": {
-      "n": 13,
-      "acc": 1.0
-     },
-     "5": {
-      "n": 4,
-      "acc": 1.0
-     },
-     "6": {
-      "n": 10,
-      "acc": 0.8
-     },
-     "7": {
+     "\"narrow\"": {
       "n": 8,
       "acc": 0.5
      },
-     "8": {
-      "n": 1,
+     "\"sans\"": {
+      "n": 5,
       "acc": 1.0
+     },
+     "\"serif\"": {
+      "n": 14,
+      "acc": 0.6428571428571429
      }
     },
     "spread": 0.5
    },
    {
-    "family": "pie_chart",
-    "knob": "colors",
+    "family": "line_chart",
+    "knob": "n_series",
     "values": {
-     "\"distinct\"": {
-      "n": 35,
-      "acc": 0.9714285714285714
+     "2": {
+      "n": 26,
+      "acc": 0.8846153846153846
      },
-     "\"shades\"": {
-      "n": 10,
-      "acc": 0.5
+     "3": {
+      "n": 11,
+      "acc": 0.45454545454545453
+     },
+     "4": {
+      "n": 8,
+      "acc": 0.75
      }
     },
-    "spread": 0.4714285714285714
+    "spread": 0.43006993006993005
    },
    {
-    "family": "pie_chart",
-    "knob": "labels",
+    "family": "receipt",
+    "knob": "blur",
     "values": {
-     "\"legend\"": {
-      "n": 15,
-      "acc": 0.6
-     },
-     "\"name\"": {
+     "0.0": {
       "n": 15,
       "acc": 1.0
      },
-     "\"pct\"": {
+     "0.3": {
+      "n": 15,
+      "acc": 0.7333333333333333
+     },
+     "0.8": {
+      "n": 15,
+      "acc": 0.6
+     }
+    },
+    "spread": 0.4
+   },
+   {
+    "family": "receipt",
+    "knob": "dropout",
+    "values": {
+     "0.0": {
+      "n": 15,
+      "acc": 1.0
+     },
+     "0.015": {
+      "n": 15,
+      "acc": 0.7333333333333333
+     },
+     "0.035": {
+      "n": 15,
+      "acc": 0.6
+     }
+    },
+    "spread": 0.4
+   },
+   {
+    "family": "receipt",
+    "knob": "font_px",
+    "values": {
+     "15": {
+      "n": 15,
+      "acc": 0.6
+     },
+     "16": {
+      "n": 15,
+      "acc": 0.7333333333333333
+     },
+     "18": {
       "n": 15,
       "acc": 1.0
      }
@@ -2838,72 +4512,175 @@
     "spread": 0.4
    },
    {
-    "family": "pie_chart",
-    "knob": "start_angle",
+    "family": "receipt",
+    "knob": "light",
     "values": {
-     "0": {
-      "n": 8,
-      "acc": 0.625
-     },
-     "135": {
-      "n": 6,
+     "0.1": {
+      "n": 15,
       "acc": 1.0
      },
-     "45": {
-      "n": 7,
-      "acc": 0.7142857142857143
+     "0.2": {
+      "n": 15,
+      "acc": 0.7333333333333333
      },
-     "90": {
-      "n": 24,
-      "acc": 0.9583333333333334
+     "0.32": {
+      "n": 15,
+      "acc": 0.6
+     }
+    },
+    "spread": 0.4
+   },
+   {
+    "family": "receipt",
+    "knob": "perspective",
+    "values": {
+     "0.0": {
+      "n": 15,
+      "acc": 1.0
+     },
+     "0.012": {
+      "n": 15,
+      "acc": 0.7333333333333333
+     },
+     "0.028": {
+      "n": 15,
+      "acc": 0.6
+     }
+    },
+    "spread": 0.4
+   },
+   {
+    "family": "receipt",
+    "knob": "sensor",
+    "values": {
+     "1.5": {
+      "n": 15,
+      "acc": 1.0
+     },
+     "2.5": {
+      "n": 15,
+      "acc": 0.7333333333333333
+     },
+     "3.5": {
+      "n": 15,
+      "acc": 0.6
+     }
+    },
+    "spread": 0.4
+   },
+   {
+    "family": "receipt",
+    "knob": "thermal_fade",
+    "values": {
+     "0.15": {
+      "n": 15,
+      "acc": 1.0
+     },
+     "0.28": {
+      "n": 15,
+      "acc": 0.7333333333333333
+     },
+     "0.38": {
+      "n": 15,
+      "acc": 0.6
+     }
+    },
+    "spread": 0.4
+   },
+   {
+    "family": "receipt",
+    "knob": "vignette",
+    "values": {
+     "0.1": {
+      "n": 15,
+      "acc": 1.0
+     },
+     "0.2": {
+      "n": 15,
+      "acc": 0.7333333333333333
+     },
+     "0.3": {
+      "n": 15,
+      "acc": 0.6
+     }
+    },
+    "spread": 0.4
+   },
+   {
+    "family": "line_chart",
+    "knob": "linestyles",
+    "values": {
+     "false": {
+      "n": 36,
+      "acc": 0.8333333333333334
+     },
+     "true": {
+      "n": 9,
+      "acc": 0.4444444444444444
+     }
+    },
+    "spread": 0.38888888888888895
+   },
+   {
+    "family": "bar_chart",
+    "knob": "dual_axis",
+    "values": {
+     "false": {
+      "n": 38,
+      "acc": 0.9473684210526315
+     },
+     "true": {
+      "n": 7,
+      "acc": 0.5714285714285714
+     }
+    },
+    "spread": 0.37593984962406013
+   },
+   {
+    "family": "chart_table",
+    "knob": "currency",
+    "values": {
+     "\"$\"": {
+      "n": 19,
+      "acc": 0.21052631578947367
+     },
+     "\"\\u00a3\"": {
+      "n": 16,
+      "acc": 0.125
+     },
+     "\"\\u20ac\"": {
+      "n": 10,
+      "acc": 0.5
      }
     },
     "spread": 0.375
    },
    {
     "family": "bar_chart",
-    "knob": "gridlines",
+    "knob": "label_rotation",
     "values": {
-     "false": {
-      "n": 15,
-      "acc": 0.5333333333333333
+     "0": {
+      "n": 22,
+      "acc": 0.9545454545454546
      },
-     "true": {
-      "n": 30,
-      "acc": 0.9
+     "30": {
+      "n": 8,
+      "acc": 1.0
+     },
+     "45": {
+      "n": 7,
+      "acc": 0.7142857142857143
+     },
+     "60": {
+      "n": 5,
+      "acc": 0.8
+     },
+     "90": {
+      "n": 3,
+      "acc": 0.6666666666666666
      }
     },
-    "spread": 0.3666666666666667
-   },
-   {
-    "family": "bar_chart",
-    "knob": "near_tie",
-    "values": {
-     "false": {
-      "n": 30,
-      "acc": 0.9
-     },
-     "true": {
-      "n": 15,
-      "acc": 0.5333333333333333
-     }
-    },
-    "spread": 0.3666666666666667
-   },
-   {
-    "family": "bar_chart",
-    "knob": "size",
-    "values": {
-     "[5.6, 4.2]": {
-      "n": 15,
-      "acc": 0.5333333333333333
-     },
-     "[6.4, 4.8]": {
-      "n": 30,
-      "acc": 0.9
-     }
-    },
-    "spread": 0.3666666666666667
+    "spread": 0.33333333333333337
    },
    {
     "family": "grid_path",
@@ -2944,129 +4721,68 @@
     "spread": 0.33333333333333337
    },
    {
-    "family": "receipt",
-    "knob": "font_px",
+    "family": "line_chart",
+    "knob": "band",
     "values": {
-     "14": {
-      "n": 15,
+     "false": {
+      "n": 30,
       "acc": 0.8666666666666667
      },
-     "16": {
+     "true": {
       "n": 15,
-      "acc": 0.6666666666666666
-     },
-     "18": {
-      "n": 15,
-      "acc": 1.0
+      "acc": 0.5333333333333333
      }
     },
     "spread": 0.33333333333333337
    },
    {
-    "family": "table",
-    "knob": "cols",
+    "family": "line_chart",
+    "knob": "legend",
     "values": {
-     "4": {
-      "n": 15,
-      "acc": 0.6666666666666666
+     "\"inside\"": {
+      "n": 30,
+      "acc": 0.8666666666666667
      },
-     "5": {
-      "n": 15,
-      "acc": 0.3333333333333333
-     },
-     "6": {
+     "\"outside\"": {
       "n": 15,
       "acc": 0.5333333333333333
      }
     },
-    "spread": 0.3333333333333333
+    "spread": 0.33333333333333337
    },
    {
-    "family": "table",
-    "knob": "font_px",
+    "family": "line_chart",
+    "knob": "markers",
+    "values": {
+     "false": {
+      "n": 15,
+      "acc": 0.5333333333333333
+     },
+     "true": {
+      "n": 30,
+      "acc": 0.8666666666666667
+     }
+    },
+    "spread": 0.33333333333333337
+   },
+   {
+    "family": "line_chart",
+    "knob": "n_points",
     "values": {
      "12": {
       "n": 15,
       "acc": 0.5333333333333333
      },
-     "15": {
+     "6": {
       "n": 15,
-      "acc": 0.3333333333333333
+      "acc": 0.8666666666666667
      },
-     "20": {
+     "8": {
       "n": 15,
-      "acc": 0.6666666666666666
+      "acc": 0.8666666666666667
      }
     },
-    "spread": 0.3333333333333333
-   },
-   {
-    "family": "table",
-    "knob": "zebra",
-    "values": {
-     "false": {
-      "n": 30,
-      "acc": 0.6
-     },
-     "true": {
-      "n": 15,
-      "acc": 0.3333333333333333
-     }
-    },
-    "spread": 0.26666666666666666
-   },
-   {
-    "family": "bar_chart",
-    "knob": "value_labels",
-    "values": {
-     "false": {
-      "n": 23,
-      "acc": 0.6521739130434783
-     },
-     "true": {
-      "n": 22,
-      "acc": 0.9090909090909091
-     }
-    },
-    "spread": 0.2569169960474308
-   },
-   {
-    "family": "line_chart",
-    "knob": "n_series",
-    "values": {
-     "2": {
-      "n": 22,
-      "acc": 0.9090909090909091
-     },
-     "3": {
-      "n": 15,
-      "acc": 1.0
-     },
-     "4": {
-      "n": 8,
-      "acc": 0.75
-     }
-    },
-    "spread": 0.25
-   },
-   {
-    "family": "bar_chart",
-    "knob": "colors",
-    "values": {
-     "\"distinct\"": {
-      "n": 23,
-      "acc": 0.6956521739130435
-     },
-     "\"shades\"": {
-      "n": 7,
-      "acc": 0.7142857142857143
-     },
-     "\"single\"": {
-      "n": 15,
-      "acc": 0.9333333333333333
-     }
-    },
-    "spread": 0.2376811594202899
+    "spread": 0.33333333333333337
    },
    {
     "family": "receipt",
@@ -3078,33 +4794,146 @@
      },
      "true": {
       "n": 30,
-      "acc": 0.7666666666666667
+      "acc": 0.6666666666666666
      }
     },
-    "spread": 0.23333333333333328
+    "spread": 0.33333333333333337
    },
    {
-    "family": "clock",
-    "knob": "numerals",
+    "family": "pie_chart",
+    "knob": "colors",
     "values": {
-     "\"all\"": {
+     "\"distinct\"": {
+      "n": 42,
+      "acc": 0.9761904761904762
+     },
+     "\"shades\"": {
+      "n": 3,
+      "acc": 0.6666666666666666
+     }
+    },
+    "spread": 0.30952380952380953
+   },
+   {
+    "family": "chart_table",
+    "knob": "palette",
+    "values": {
+     "\"harbour\"": {
+      "n": 15,
+      "acc": 0.13333333333333333
+     },
+     "\"ledger\"": {
       "n": 15,
       "acc": 0.2
      },
-     "\"none\"": {
+     "\"slate\"": {
       "n": 15,
-      "acc": 0.0
-     },
-     "\"quarters\"": {
-      "n": 9,
-      "acc": 0.0
-     },
-     "\"roman\"": {
-      "n": 6,
-      "acc": 0.0
+      "acc": 0.4
      }
     },
-    "spread": 0.2
+    "spread": 0.2666666666666667
+   },
+   {
+    "family": "receipt",
+    "knob": "ink",
+    "values": {
+     "\"dark\"": {
+      "n": 30,
+      "acc": 0.8666666666666667
+     },
+     "\"faded\"": {
+      "n": 15,
+      "acc": 0.6
+     }
+    },
+    "spread": 0.2666666666666667
+   },
+   {
+    "family": "line_chart",
+    "knob": "theme",
+    "values": {
+     "\"cream\"": {
+      "n": 16,
+      "acc": 0.625
+     },
+     "\"mist\"": {
+      "n": 13,
+      "acc": 0.7692307692307693
+     },
+     "\"white\"": {
+      "n": 16,
+      "acc": 0.875
+     }
+    },
+    "spread": 0.25
+   },
+   {
+    "family": "table",
+    "knob": "surface",
+    "values": {
+     "\"desk\"": {
+      "n": 12,
+      "acc": 0.5833333333333334
+     },
+     "\"linen\"": {
+      "n": 15,
+      "acc": 0.6666666666666666
+     },
+     "\"slate\"": {
+      "n": 12,
+      "acc": 0.5833333333333334
+     },
+     "\"wood\"": {
+      "n": 6,
+      "acc": 0.8333333333333334
+     }
+    },
+    "spread": 0.25
+   },
+   {
+    "family": "bar_chart",
+    "knob": "gridlines",
+    "values": {
+     "false": {
+      "n": 15,
+      "acc": 0.7333333333333333
+     },
+     "true": {
+      "n": 30,
+      "acc": 0.9666666666666667
+     }
+    },
+    "spread": 0.2333333333333334
+   },
+   {
+    "family": "bar_chart",
+    "knob": "near_tie",
+    "values": {
+     "false": {
+      "n": 30,
+      "acc": 0.9666666666666667
+     },
+     "true": {
+      "n": 15,
+      "acc": 0.7333333333333333
+     }
+    },
+    "spread": 0.2333333333333334
+   },
+   {
+    "family": "bar_chart",
+    "knob": "size",
+    "values": {
+     "[6.0, 4.6]": {
+      "n": 15,
+      "acc": 0.7333333333333333
+     },
+     "[6.4, 4.8]": {
+      "n": 30,
+      "acc": 0.9666666666666667
+     }
+    },
+    "spread": 0.2333333333333334
    },
    {
     "family": "grid_path",
@@ -3122,33 +4951,367 @@
     "spread": 0.2
    },
    {
-    "family": "bar_chart",
-    "knob": "horizontal",
+    "family": "pie_chart",
+    "knob": "n_slices",
     "values": {
-     "false": {
-      "n": 37,
-      "acc": 0.8108108108108109
+     "3": {
+      "n": 9,
+      "acc": 1.0
      },
-     "true": {
-      "n": 8,
-      "acc": 0.625
+     "4": {
+      "n": 13,
+      "acc": 1.0
+     },
+     "5": {
+      "n": 3,
+      "acc": 1.0
+     },
+     "6": {
+      "n": 13,
+      "acc": 0.9230769230769231
+     },
+     "7": {
+      "n": 5,
+      "acc": 0.8
+     },
+     "8": {
+      "n": 2,
+      "acc": 1.0
      }
     },
-    "spread": 0.18581081081081086
+    "spread": 0.19999999999999996
    },
    {
-    "family": "line_chart",
-    "knob": "n_points",
+    "family": "table",
+    "knob": "cols",
     "values": {
-     "12": {
+     "4": {
       "n": 15,
-      "acc": 0.8666666666666667
+      "acc": 0.7333333333333333
+     },
+     "5": {
+      "n": 15,
+      "acc": 0.6666666666666666
      },
      "6": {
       "n": 15,
+      "acc": 0.5333333333333333
+     }
+    },
+    "spread": 0.19999999999999996
+   },
+   {
+    "family": "table",
+    "knob": "font_px",
+    "values": {
+     "12": {
+      "n": 15,
+      "acc": 0.5333333333333333
+     },
+     "15": {
+      "n": 15,
+      "acc": 0.6666666666666666
+     },
+     "20": {
+      "n": 15,
+      "acc": 0.7333333333333333
+     }
+    },
+    "spread": 0.19999999999999996
+   },
+   {
+    "family": "table",
+    "knob": "light",
+    "values": {
+     "0.1": {
+      "n": 15,
+      "acc": 0.7333333333333333
+     },
+     "0.2": {
+      "n": 15,
+      "acc": 0.6666666666666666
+     },
+     "0.32": {
+      "n": 15,
+      "acc": 0.5333333333333333
+     }
+    },
+    "spread": 0.19999999999999996
+   },
+   {
+    "family": "table",
+    "knob": "perspective",
+    "values": {
+     "0.0": {
+      "n": 15,
+      "acc": 0.7333333333333333
+     },
+     "0.012": {
+      "n": 15,
+      "acc": 0.6666666666666666
+     },
+     "0.028": {
+      "n": 15,
+      "acc": 0.5333333333333333
+     }
+    },
+    "spread": 0.19999999999999996
+   },
+   {
+    "family": "table",
+    "knob": "sensor",
+    "values": {
+     "1.5": {
+      "n": 15,
+      "acc": 0.7333333333333333
+     },
+     "2.5": {
+      "n": 15,
+      "acc": 0.6666666666666666
+     },
+     "3.5": {
+      "n": 15,
+      "acc": 0.5333333333333333
+     }
+    },
+    "spread": 0.19999999999999996
+   },
+   {
+    "family": "table",
+    "knob": "vignette",
+    "values": {
+     "0.1": {
+      "n": 15,
+      "acc": 0.7333333333333333
+     },
+     "0.2": {
+      "n": 15,
+      "acc": 0.6666666666666666
+     },
+     "0.3": {
+      "n": 15,
+      "acc": 0.5333333333333333
+     }
+    },
+    "spread": 0.19999999999999996
+   },
+   {
+    "family": "line_chart",
+    "knob": "palette",
+    "values": {
+     "\"harbour\"": {
+      "n": 12,
+      "acc": 0.75
+     },
+     "\"ledger\"": {
+      "n": 19,
+      "acc": 0.8421052631578947
+     },
+     "\"slate\"": {
+      "n": 14,
+      "acc": 0.6428571428571429
+     }
+    },
+    "spread": 0.19924812030075179
+   },
+   {
+    "family": "receipt",
+    "knob": "face",
+    "values": {
+     "\"courier\"": {
+      "n": 27,
+      "acc": 0.8518518518518519
+     },
+     "\"mono\"": {
+      "n": 18,
+      "acc": 0.6666666666666666
+     }
+    },
+    "spread": 0.18518518518518523
+   },
+   {
+    "family": "bar_chart",
+    "knob": "callout",
+    "values": {
+     "false": {
+      "n": 26,
+      "acc": 0.9615384615384616
+     },
+     "true": {
+      "n": 19,
+      "acc": 0.7894736842105263
+     }
+    },
+    "spread": 0.17206477732793524
+   },
+   {
+    "family": "bar_chart",
+    "knob": "theme",
+    "values": {
+     "\"cream\"": {
+      "n": 18,
+      "acc": 0.8333333333333334
+     },
+     "\"mist\"": {
+      "n": 15,
       "acc": 0.8666666666666667
      },
-     "8": {
+     "\"white\"": {
+      "n": 12,
+      "acc": 1.0
+     }
+    },
+    "spread": 0.16666666666666663
+   },
+   {
+    "family": "table",
+    "knob": "blur",
+    "values": {
+     "0.5": {
+      "n": 15,
+      "acc": 0.5333333333333333
+     },
+     "null": {
+      "n": 30,
+      "acc": 0.7
+     }
+    },
+    "spread": 0.16666666666666663
+   },
+   {
+    "family": "table",
+    "knob": "dense",
+    "values": {
+     "false": {
+      "n": 30,
+      "acc": 0.7
+     },
+     "true": {
+      "n": 15,
+      "acc": 0.5333333333333333
+     }
+    },
+    "spread": 0.16666666666666663
+   },
+   {
+    "family": "table",
+    "knob": "rules",
+    "values": {
+     "false": {
+      "n": 15,
+      "acc": 0.5333333333333333
+     },
+     "true": {
+      "n": 30,
+      "acc": 0.7
+     }
+    },
+    "spread": 0.16666666666666663
+   },
+   {
+    "family": "table",
+    "knob": "thousands",
+    "values": {
+     "false": {
+      "n": 30,
+      "acc": 0.7
+     },
+     "true": {
+      "n": 15,
+      "acc": 0.5333333333333333
+     }
+    },
+    "spread": 0.16666666666666663
+   },
+   {
+    "family": "receipt",
+    "knob": "surface",
+    "values": {
+     "\"desk\"": {
+      "n": 9,
+      "acc": 0.8888888888888888
+     },
+     "\"linen\"": {
+      "n": 6,
+      "acc": 0.8333333333333334
+     },
+     "\"slate\"": {
+      "n": 19,
+      "acc": 0.7368421052631579
+     },
+     "\"wood\"": {
+      "n": 11,
+      "acc": 0.7272727272727273
+     }
+    },
+    "spread": 0.16161616161616155
+   },
+   {
+    "family": "bar_chart",
+    "knob": "colors",
+    "values": {
+     "\"distinct\"": {
+      "n": 20,
+      "acc": 0.9
+     },
+     "\"shades\"": {
+      "n": 10,
+      "acc": 0.8
+     },
+     "\"single\"": {
+      "n": 15,
+      "acc": 0.9333333333333333
+     }
+    },
+    "spread": 0.1333333333333333
+   },
+   {
+    "family": "chart_table",
+    "knob": "font_px",
+    "values": {
+     "14": {
+      "n": 15,
+      "acc": 0.2
+     },
+     "15": {
+      "n": 15,
+      "acc": 0.2
+     },
+     "17": {
+      "n": 15,
+      "acc": 0.3333333333333333
+     }
+    },
+    "spread": 0.1333333333333333
+   },
+   {
+    "family": "pie_chart",
+    "knob": "donut",
+    "values": {
+     "false": {
+      "n": 30,
+      "acc": 1.0
+     },
+     "true": {
+      "n": 15,
+      "acc": 0.8666666666666667
+     }
+    },
+    "spread": 0.1333333333333333
+   },
+   {
+    "family": "pie_chart",
+    "knob": "labels",
+    "values": {
+     "\"legend\"": {
+      "n": 15,
+      "acc": 0.8666666666666667
+     },
+     "\"name\"": {
+      "n": 15,
+      "acc": 1.0
+     },
+     "\"pct\"": {
       "n": 15,
       "acc": 1.0
      }
@@ -3156,106 +5319,215 @@
     "spread": 0.1333333333333333
    },
    {
-    "family": "clock",
-    "knob": "minute_ticks",
+    "family": "chart_table",
+    "knob": "theme",
     "values": {
-     "false": {
-      "n": 15,
-      "acc": 0.0
+     "\"cream\"": {
+      "n": 22,
+      "acc": 0.22727272727272727
      },
-     "true": {
-      "n": 30,
-      "acc": 0.1
+     "\"mist\"": {
+      "n": 17,
+      "acc": 0.29411764705882354
+     },
+     "\"white\"": {
+      "n": 6,
+      "acc": 0.16666666666666666
      }
     },
-    "spread": 0.1
+    "spread": 0.12745098039215688
    },
    {
     "family": "clock",
-    "knob": "second_hand",
+    "knob": "dial_text",
     "values": {
-     "false": {
-      "n": 30,
-      "acc": 0.1
+     "\"AUTOMATIC\"": {
+      "n": 8,
+      "acc": 0.125
      },
-     "true": {
-      "n": 15,
+     "\"CHRONOMETER\"": {
+      "n": 8,
+      "acc": 0.0
+     },
+     "\"QUARTZ\"": {
+      "n": 12,
+      "acc": 0.0
+     },
+     "\"SELF-WINDING\"": {
+      "n": 10,
+      "acc": 0.0
+     },
+     "\"SWISS MOVEMENT\"": {
+      "n": 7,
       "acc": 0.0
      }
     },
-    "spread": 0.1
+    "spread": 0.125
    },
    {
-    "family": "clock",
-    "knob": "similar_hands",
+    "family": "pie_chart",
+    "knob": "palette",
     "values": {
-     "false": {
-      "n": 30,
-      "acc": 0.1
+     "\"harbour\"": {
+      "n": 16,
+      "acc": 0.875
      },
-     "true": {
-      "n": 15,
-      "acc": 0.0
-     }
-    },
-    "spread": 0.1
-   },
-   {
-    "family": "clock",
-    "knob": "size",
-    "values": {
-     "320": {
-      "n": 15,
-      "acc": 0.0
+     "\"ledger\"": {
+      "n": 17,
+      "acc": 1.0
      },
-     "400": {
-      "n": 30,
-      "acc": 0.1
-     }
-    },
-    "spread": 0.1
-   },
-   {
-    "family": "line_chart",
-    "knob": "linestyles",
-    "values": {
-     "false": {
-      "n": 40,
-      "acc": 0.9
-     },
-     "true": {
-      "n": 5,
+     "\"slate\"": {
+      "n": 12,
       "acc": 1.0
      }
     },
-    "spread": 0.09999999999999998
+    "spread": 0.125
    },
    {
-    "family": "line_chart",
-    "knob": "legend",
+    "family": "bar_chart",
+    "knob": "value_labels",
     "values": {
-     "\"inside\"": {
-      "n": 30,
-      "acc": 0.9333333333333333
+     "false": {
+      "n": 24,
+      "acc": 0.8333333333333334
      },
-     "\"outside\"": {
-      "n": 15,
-      "acc": 0.8666666666666667
+     "true": {
+      "n": 21,
+      "acc": 0.9523809523809523
      }
     },
-    "spread": 0.06666666666666665
+    "spread": 0.11904761904761896
    },
    {
-    "family": "line_chart",
-    "knob": "markers",
+    "family": "pie_chart",
+    "knob": "theme",
+    "values": {
+     "\"cream\"": {
+      "n": 14,
+      "acc": 1.0
+     },
+     "\"mist\"": {
+      "n": 17,
+      "acc": 0.8823529411764706
+     },
+     "\"white\"": {
+      "n": 14,
+      "acc": 1.0
+     }
+    },
+    "spread": 0.11764705882352944
+   },
+   {
+    "family": "clock",
+    "knob": "surface",
+    "values": {
+     "\"desk\"": {
+      "n": 10,
+      "acc": 0.0
+     },
+     "\"linen\"": {
+      "n": 12,
+      "acc": 0.0
+     },
+     "\"slate\"": {
+      "n": 13,
+      "acc": 0.0
+     },
+     "\"wood\"": {
+      "n": 10,
+      "acc": 0.1
+     }
+    },
+    "spread": 0.1
+   },
+   {
+    "family": "chart_table",
+    "knob": "n_products",
+    "values": {
+     "4": {
+      "n": 4,
+      "acc": 0.25
+     },
+     "5": {
+      "n": 15,
+      "acc": 0.26666666666666666
+     },
+     "6": {
+      "n": 7,
+      "acc": 0.2857142857142857
+     },
+     "7": {
+      "n": 9,
+      "acc": 0.2222222222222222
+     },
+     "8": {
+      "n": 5,
+      "acc": 0.2
+     },
+     "9": {
+      "n": 5,
+      "acc": 0.2
+     }
+    },
+    "spread": 0.08571428571428569
+   },
+   {
+    "family": "pie_chart",
+    "knob": "start_angle",
+    "values": {
+     "0": {
+      "n": 7,
+      "acc": 1.0
+     },
+     "135": {
+      "n": 5,
+      "acc": 1.0
+     },
+     "45": {
+      "n": 6,
+      "acc": 1.0
+     },
+     "90": {
+      "n": 27,
+      "acc": 0.9259259259259259
+     }
+    },
+    "spread": 0.07407407407407407
+   },
+   {
+    "family": "clock",
+    "knob": "numerals",
+    "values": {
+     "\"all\"": {
+      "n": 15,
+      "acc": 0.06666666666666667
+     },
+     "\"none\"": {
+      "n": 15,
+      "acc": 0.0
+     },
+     "\"quarters\"": {
+      "n": 8,
+      "acc": 0.0
+     },
+     "\"roman\"": {
+      "n": 7,
+      "acc": 0.0
+     }
+    },
+    "spread": 0.06666666666666667
+   },
+   {
+    "family": "chart_table",
+    "knob": "gridlines",
     "values": {
      "false": {
       "n": 15,
-      "acc": 0.8666666666666667
+      "acc": 0.2
      },
      "true": {
       "n": 30,
-      "acc": 0.9333333333333333
+      "acc": 0.26666666666666666
      }
     },
     "spread": 0.06666666666666665
@@ -3310,34 +5582,162 @@
     "spread": 0.06666666666666665
    },
    {
-    "family": "receipt",
-    "knob": "blur",
+    "family": "bar_chart",
+    "knob": "palette",
     "values": {
-     "0.0": {
-      "n": 30,
-      "acc": 0.8333333333333334
+     "\"harbour\"": {
+      "n": 14,
+      "acc": 0.9285714285714286
      },
-     "0.8": {
+     "\"ledger\"": {
+      "n": 16,
+      "acc": 0.875
+     },
+     "\"slate\"": {
       "n": 15,
       "acc": 0.8666666666666667
      }
     },
-    "spread": 0.033333333333333326
+    "spread": 0.06190476190476191
+   },
+   {
+    "family": "chart_table",
+    "knob": "value_labels",
+    "values": {
+     "false": {
+      "n": 23,
+      "acc": 0.21739130434782608
+     },
+     "true": {
+      "n": 22,
+      "acc": 0.2727272727272727
+     }
+    },
+    "spread": 0.055335968379446626
+   },
+   {
+    "family": "line_chart",
+    "knob": "gridlines",
+    "values": {
+     "false": {
+      "n": 5,
+      "acc": 0.8
+     },
+     "true": {
+      "n": 40,
+      "acc": 0.75
+     }
+    },
+    "spread": 0.050000000000000044
+   },
+   {
+    "family": "clock",
+    "knob": "dial",
+    "values": {
+     "\"classic\"": {
+      "n": 14,
+      "acc": 0.0
+     },
+     "\"dress\"": {
+      "n": 20,
+      "acc": 0.05
+     },
+     "\"sport\"": {
+      "n": 11,
+      "acc": 0.0
+     }
+    },
+    "spread": 0.05
+   },
+   {
+    "family": "clock",
+    "knob": "subdial",
+    "values": {
+     "false": {
+      "n": 26,
+      "acc": 0.038461538461538464
+     },
+     "true": {
+      "n": 19,
+      "acc": 0.0
+     }
+    },
+    "spread": 0.038461538461538464
    },
    {
     "family": "receipt",
-    "knob": "ink",
+    "knob": "layout",
     "values": {
-     "\"dark\"": {
-      "n": 30,
-      "acc": 0.8333333333333334
+     "\"inline\"": {
+      "n": 37,
+      "acc": 0.7837837837837838
      },
-     "\"faded\"": {
-      "n": 15,
-      "acc": 0.8666666666666667
+     "\"twoline\"": {
+      "n": 8,
+      "acc": 0.75
      }
     },
-    "spread": 0.033333333333333326
+    "spread": 0.03378378378378377
+   },
+   {
+    "family": "clock",
+    "knob": "minute_ticks",
+    "values": {
+     "false": {
+      "n": 15,
+      "acc": 0.0
+     },
+     "true": {
+      "n": 30,
+      "acc": 0.03333333333333333
+     }
+    },
+    "spread": 0.03333333333333333
+   },
+   {
+    "family": "clock",
+    "knob": "second_hand",
+    "values": {
+     "false": {
+      "n": 30,
+      "acc": 0.03333333333333333
+     },
+     "true": {
+      "n": 15,
+      "acc": 0.0
+     }
+    },
+    "spread": 0.03333333333333333
+   },
+   {
+    "family": "clock",
+    "knob": "similar_hands",
+    "values": {
+     "false": {
+      "n": 30,
+      "acc": 0.03333333333333333
+     },
+     "true": {
+      "n": 15,
+      "acc": 0.0
+     }
+    },
+    "spread": 0.03333333333333333
+   },
+   {
+    "family": "clock",
+    "knob": "size",
+    "values": {
+     "320": {
+      "n": 15,
+      "acc": 0.0
+     },
+     "400": {
+      "n": 30,
+      "acc": 0.03333333333333333
+     }
+    },
+    "spread": 0.03333333333333333
    },
    {
     "family": "shapes",
@@ -3356,123 +5756,108 @@
    },
    {
     "family": "table",
-    "knob": "dense",
+    "knob": "zebra",
     "values": {
      "false": {
       "n": 30,
-      "acc": 0.5
+      "acc": 0.6333333333333333
      },
      "true": {
       "n": 15,
-      "acc": 0.5333333333333333
+      "acc": 0.6666666666666666
      }
     },
     "spread": 0.033333333333333326
    },
    {
-    "family": "table",
-    "knob": "rules",
+    "family": "clock",
+    "knob": "date_window",
     "values": {
      "false": {
-      "n": 15,
-      "acc": 0.5333333333333333
+      "n": 39,
+      "acc": 0.02564102564102564
      },
      "true": {
-      "n": 30,
-      "acc": 0.5
-     }
-    },
-    "spread": 0.033333333333333326
-   },
-   {
-    "family": "line_chart",
-    "knob": "gridlines",
-    "values": {
-     "false": {
-      "n": 21,
-      "acc": 0.9047619047619048
-     },
-     "true": {
-      "n": 24,
-      "acc": 0.9166666666666666
-     }
-    },
-    "spread": 0.011904761904761862
-   }
-  ],
-  "gemma3-4b": [
-   {
-    "family": "pie_chart",
-    "knob": "start_angle",
-    "values": {
-     "0": {
-      "n": 8,
-      "acc": 0.125
-     },
-     "135": {
       "n": 6,
-      "acc": 0.8333333333333334
+      "acc": 0.0
+     }
+    },
+    "spread": 0.02564102564102564
+   },
+   {
+    "family": "bar_chart",
+    "knob": "horizontal",
+    "values": {
+     "false": {
+      "n": 37,
+      "acc": 0.8918918918918919
      },
-     "45": {
-      "n": 7,
-      "acc": 0.2857142857142857
-     },
-     "90": {
-      "n": 24,
+     "true": {
+      "n": 8,
       "acc": 0.875
      }
     },
-    "spread": 0.75
-   },
-   {
-    "family": "pie_chart",
-    "knob": "labels",
-    "values": {
-     "\"legend\"": {
-      "n": 15,
-      "acc": 0.3333333333333333
-     },
-     "\"name\"": {
-      "n": 15,
-      "acc": 0.6
-     },
-     "\"pct\"": {
-      "n": 15,
-      "acc": 1.0
-     }
-    },
-    "spread": 0.6666666666666667
-   },
+    "spread": 0.016891891891891886
+   }
+  ],
+  "gemma3-4b": [
    {
     "family": "pie_chart",
     "knob": "n_slices",
     "values": {
      "3": {
       "n": 9,
-      "acc": 1.0
+      "acc": 0.8888888888888888
      },
      "4": {
       "n": 13,
-      "acc": 0.7692307692307693
+      "acc": 0.8461538461538461
      },
      "5": {
-      "n": 4,
-      "acc": 0.5
+      "n": 3,
+      "acc": 0.6666666666666666
      },
      "6": {
-      "n": 10,
-      "acc": 0.4
+      "n": 13,
+      "acc": 0.6153846153846154
      },
      "7": {
-      "n": 8,
-      "acc": 0.5
+      "n": 5,
+      "acc": 0.2
      },
      "8": {
-      "n": 1,
+      "n": 2,
+      "acc": 0.5
+     }
+    },
+    "spread": 0.6888888888888889
+   },
+   {
+    "family": "bar_chart",
+    "knob": "label_rotation",
+    "values": {
+     "0": {
+      "n": 22,
+      "acc": 0.6818181818181818
+     },
+     "30": {
+      "n": 8,
+      "acc": 0.625
+     },
+     "45": {
+      "n": 7,
+      "acc": 0.14285714285714285
+     },
+     "60": {
+      "n": 5,
+      "acc": 0.6
+     },
+     "90": {
+      "n": 3,
       "acc": 0.0
      }
     },
-    "spread": 0.6
+    "spread": 0.6818181818181818
    },
    {
     "family": "shapes",
@@ -3494,19 +5879,103 @@
     "spread": 0.5333333333333332
    },
    {
+    "family": "table",
+    "knob": "face",
+    "values": {
+     "\"dejavu\"": {
+      "n": 18,
+      "acc": 0.5555555555555556
+     },
+     "\"narrow\"": {
+      "n": 8,
+      "acc": 0.5
+     },
+     "\"sans\"": {
+      "n": 5,
+      "acc": 1.0
+     },
+     "\"serif\"": {
+      "n": 14,
+      "acc": 0.5
+     }
+    },
+    "spread": 0.5
+   },
+   {
     "family": "pie_chart",
+    "knob": "start_angle",
+    "values": {
+     "0": {
+      "n": 7,
+      "acc": 0.5714285714285714
+     },
+     "135": {
+      "n": 5,
+      "acc": 0.8
+     },
+     "45": {
+      "n": 6,
+      "acc": 0.3333333333333333
+     },
+     "90": {
+      "n": 27,
+      "acc": 0.7777777777777778
+     }
+    },
+    "spread": 0.46666666666666673
+   },
+   {
+    "family": "pie_chart",
+    "knob": "labels",
+    "values": {
+     "\"legend\"": {
+      "n": 15,
+      "acc": 0.4666666666666667
+     },
+     "\"name\"": {
+      "n": 15,
+      "acc": 0.6666666666666666
+     },
+     "\"pct\"": {
+      "n": 15,
+      "acc": 0.9333333333333333
+     }
+    },
+    "spread": 0.4666666666666667
+   },
+   {
+    "family": "bar_chart",
     "knob": "colors",
     "values": {
      "\"distinct\"": {
-      "n": 35,
-      "acc": 0.7428571428571429
+      "n": 20,
+      "acc": 0.6
      },
      "\"shades\"": {
       "n": 10,
-      "acc": 0.3
+      "acc": 0.2
+     },
+     "\"single\"": {
+      "n": 15,
+      "acc": 0.6666666666666666
      }
     },
-    "spread": 0.4428571428571429
+    "spread": 0.4666666666666666
+   },
+   {
+    "family": "bar_chart",
+    "knob": "dual_axis",
+    "values": {
+     "false": {
+      "n": 38,
+      "acc": 0.6052631578947368
+     },
+     "true": {
+      "n": 7,
+      "acc": 0.14285714285714285
+     }
+    },
+    "spread": 0.462406015037594
    },
    {
     "family": "shapes",
@@ -3539,23 +6008,246 @@
     "spread": 0.4333333333333333
    },
    {
-    "family": "bar_chart",
-    "knob": "colors",
+    "family": "receipt",
+    "knob": "blur",
     "values": {
-     "\"distinct\"": {
-      "n": 23,
-      "acc": 0.6956521739130435
-     },
-     "\"shades\"": {
-      "n": 7,
-      "acc": 0.2857142857142857
-     },
-     "\"single\"": {
+     "0.0": {
       "n": 15,
+      "acc": 0.9333333333333333
+     },
+     "0.3": {
+      "n": 15,
+      "acc": 0.8
+     },
+     "0.8": {
+      "n": 15,
+      "acc": 0.5333333333333333
+     }
+    },
+    "spread": 0.4
+   },
+   {
+    "family": "receipt",
+    "knob": "dropout",
+    "values": {
+     "0.0": {
+      "n": 15,
+      "acc": 0.9333333333333333
+     },
+     "0.015": {
+      "n": 15,
+      "acc": 0.8
+     },
+     "0.035": {
+      "n": 15,
+      "acc": 0.5333333333333333
+     }
+    },
+    "spread": 0.4
+   },
+   {
+    "family": "receipt",
+    "knob": "font_px",
+    "values": {
+     "15": {
+      "n": 15,
+      "acc": 0.5333333333333333
+     },
+     "16": {
+      "n": 15,
+      "acc": 0.8
+     },
+     "18": {
+      "n": 15,
+      "acc": 0.9333333333333333
+     }
+    },
+    "spread": 0.4
+   },
+   {
+    "family": "receipt",
+    "knob": "light",
+    "values": {
+     "0.1": {
+      "n": 15,
+      "acc": 0.9333333333333333
+     },
+     "0.2": {
+      "n": 15,
+      "acc": 0.8
+     },
+     "0.32": {
+      "n": 15,
+      "acc": 0.5333333333333333
+     }
+    },
+    "spread": 0.4
+   },
+   {
+    "family": "receipt",
+    "knob": "perspective",
+    "values": {
+     "0.0": {
+      "n": 15,
+      "acc": 0.9333333333333333
+     },
+     "0.012": {
+      "n": 15,
+      "acc": 0.8
+     },
+     "0.028": {
+      "n": 15,
+      "acc": 0.5333333333333333
+     }
+    },
+    "spread": 0.4
+   },
+   {
+    "family": "receipt",
+    "knob": "sensor",
+    "values": {
+     "1.5": {
+      "n": 15,
+      "acc": 0.9333333333333333
+     },
+     "2.5": {
+      "n": 15,
+      "acc": 0.8
+     },
+     "3.5": {
+      "n": 15,
+      "acc": 0.5333333333333333
+     }
+    },
+    "spread": 0.4
+   },
+   {
+    "family": "receipt",
+    "knob": "thermal_fade",
+    "values": {
+     "0.15": {
+      "n": 15,
+      "acc": 0.9333333333333333
+     },
+     "0.28": {
+      "n": 15,
+      "acc": 0.8
+     },
+     "0.38": {
+      "n": 15,
+      "acc": 0.5333333333333333
+     }
+    },
+    "spread": 0.4
+   },
+   {
+    "family": "receipt",
+    "knob": "vignette",
+    "values": {
+     "0.1": {
+      "n": 15,
+      "acc": 0.9333333333333333
+     },
+     "0.2": {
+      "n": 15,
+      "acc": 0.8
+     },
+     "0.3": {
+      "n": 15,
+      "acc": 0.5333333333333333
+     }
+    },
+    "spread": 0.4
+   },
+   {
+    "family": "bar_chart",
+    "knob": "gridlines",
+    "values": {
+     "false": {
+      "n": 15,
+      "acc": 0.26666666666666666
+     },
+     "true": {
+      "n": 30,
       "acc": 0.6666666666666666
      }
     },
-    "spread": 0.40993788819875776
+    "spread": 0.39999999999999997
+   },
+   {
+    "family": "bar_chart",
+    "knob": "near_tie",
+    "values": {
+     "false": {
+      "n": 30,
+      "acc": 0.6666666666666666
+     },
+     "true": {
+      "n": 15,
+      "acc": 0.26666666666666666
+     }
+    },
+    "spread": 0.39999999999999997
+   },
+   {
+    "family": "bar_chart",
+    "knob": "size",
+    "values": {
+     "[6.0, 4.6]": {
+      "n": 15,
+      "acc": 0.26666666666666666
+     },
+     "[6.4, 4.8]": {
+      "n": 30,
+      "acc": 0.6666666666666666
+     }
+    },
+    "spread": 0.39999999999999997
+   },
+   {
+    "family": "pie_chart",
+    "knob": "colors",
+    "values": {
+     "\"distinct\"": {
+      "n": 42,
+      "acc": 0.7142857142857143
+     },
+     "\"shades\"": {
+      "n": 3,
+      "acc": 0.3333333333333333
+     }
+    },
+    "spread": 0.380952380952381
+   },
+   {
+    "family": "bar_chart",
+    "knob": "callout",
+    "values": {
+     "false": {
+      "n": 26,
+      "acc": 0.6923076923076923
+     },
+     "true": {
+      "n": 19,
+      "acc": 0.3157894736842105
+     }
+    },
+    "spread": 0.3765182186234818
+   },
+   {
+    "family": "line_chart",
+    "knob": "gridlines",
+    "values": {
+     "false": {
+      "n": 5,
+      "acc": 0.8
+     },
+     "true": {
+      "n": 40,
+      "acc": 0.425
+     }
+    },
+    "spread": 0.37500000000000006
    },
    {
     "family": "shapes",
@@ -3574,49 +6266,18 @@
    },
    {
     "family": "bar_chart",
-    "knob": "label_rotation",
+    "knob": "value_labels",
     "values": {
-     "0": {
-      "n": 22,
-      "acc": 0.6363636363636364
+     "false": {
+      "n": 24,
+      "acc": 0.375
      },
-     "30": {
-      "n": 8,
-      "acc": 0.75
-     },
-     "45": {
-      "n": 3,
-      "acc": 0.6666666666666666
-     },
-     "60": {
-      "n": 5,
-      "acc": 0.4
-     },
-     "90": {
-      "n": 7,
-      "acc": 0.5714285714285714
+     "true": {
+      "n": 21,
+      "acc": 0.7142857142857143
      }
     },
-    "spread": 0.35
-   },
-   {
-    "family": "line_chart",
-    "knob": "n_series",
-    "values": {
-     "2": {
-      "n": 22,
-      "acc": 0.5
-     },
-     "3": {
-      "n": 15,
-      "acc": 0.6
-     },
-     "4": {
-      "n": 8,
-      "acc": 0.25
-     }
-    },
-    "spread": 0.35
+    "spread": 0.3392857142857143
    },
    {
     "family": "grid_path",
@@ -3655,6 +6316,112 @@
      }
     },
     "spread": 0.33333333333333337
+   },
+   {
+    "family": "pie_chart",
+    "knob": "donut",
+    "values": {
+     "false": {
+      "n": 30,
+      "acc": 0.8
+     },
+     "true": {
+      "n": 15,
+      "acc": 0.4666666666666667
+     }
+    },
+    "spread": 0.33333333333333337
+   },
+   {
+    "family": "receipt",
+    "knob": "ink",
+    "values": {
+     "\"dark\"": {
+      "n": 30,
+      "acc": 0.8666666666666667
+     },
+     "\"faded\"": {
+      "n": 15,
+      "acc": 0.5333333333333333
+     }
+    },
+    "spread": 0.33333333333333337
+   },
+   {
+    "family": "receipt",
+    "knob": "face",
+    "values": {
+     "\"courier\"": {
+      "n": 27,
+      "acc": 0.8888888888888888
+     },
+     "\"mono\"": {
+      "n": 18,
+      "acc": 0.5555555555555556
+     }
+    },
+    "spread": 0.33333333333333326
+   },
+   {
+    "family": "receipt",
+    "knob": "surface",
+    "values": {
+     "\"desk\"": {
+      "n": 9,
+      "acc": 0.7777777777777778
+     },
+     "\"linen\"": {
+      "n": 6,
+      "acc": 0.5
+     },
+     "\"slate\"": {
+      "n": 19,
+      "acc": 0.7894736842105263
+     },
+     "\"wood\"": {
+      "n": 11,
+      "acc": 0.8181818181818182
+     }
+    },
+    "spread": 0.31818181818181823
+   },
+   {
+    "family": "line_chart",
+    "knob": "n_series",
+    "values": {
+     "2": {
+      "n": 26,
+      "acc": 0.5769230769230769
+     },
+     "3": {
+      "n": 11,
+      "acc": 0.2727272727272727
+     },
+     "4": {
+      "n": 8,
+      "acc": 0.375
+     }
+    },
+    "spread": 0.30419580419580416
+   },
+   {
+    "family": "pie_chart",
+    "knob": "theme",
+    "values": {
+     "\"cream\"": {
+      "n": 14,
+      "acc": 0.6428571428571429
+     },
+     "\"mist\"": {
+      "n": 17,
+      "acc": 0.5882352941176471
+     },
+     "\"white\"": {
+      "n": 14,
+      "acc": 0.8571428571428571
+     }
+    },
+    "spread": 0.26890756302521
    },
    {
     "family": "grid_path",
@@ -3672,74 +6439,6 @@
     "spread": 0.2666666666666667
    },
    {
-    "family": "table",
-    "knob": "cols",
-    "values": {
-     "4": {
-      "n": 15,
-      "acc": 0.4666666666666667
-     },
-     "5": {
-      "n": 15,
-      "acc": 0.4
-     },
-     "6": {
-      "n": 15,
-      "acc": 0.6666666666666666
-     }
-    },
-    "spread": 0.2666666666666666
-   },
-   {
-    "family": "table",
-    "knob": "font_px",
-    "values": {
-     "12": {
-      "n": 15,
-      "acc": 0.6666666666666666
-     },
-     "15": {
-      "n": 15,
-      "acc": 0.4
-     },
-     "20": {
-      "n": 15,
-      "acc": 0.4666666666666667
-     }
-    },
-    "spread": 0.2666666666666666
-   },
-   {
-    "family": "table",
-    "knob": "dense",
-    "values": {
-     "false": {
-      "n": 30,
-      "acc": 0.43333333333333335
-     },
-     "true": {
-      "n": 15,
-      "acc": 0.6666666666666666
-     }
-    },
-    "spread": 0.23333333333333328
-   },
-   {
-    "family": "table",
-    "knob": "rules",
-    "values": {
-     "false": {
-      "n": 15,
-      "acc": 0.6666666666666666
-     },
-     "true": {
-      "n": 30,
-      "acc": 0.43333333333333335
-     }
-    },
-    "spread": 0.23333333333333328
-   },
-   {
     "family": "receipt",
     "knob": "discount",
     "values": {
@@ -3749,89 +6448,113 @@
      },
      "true": {
       "n": 30,
-      "acc": 0.7333333333333333
+      "acc": 0.6666666666666666
      }
     },
-    "spread": 0.20000000000000007
+    "spread": 0.2666666666666667
    },
    {
-    "family": "receipt",
-    "knob": "font_px",
+    "family": "chart_table",
+    "knob": "currency",
     "values": {
-     "14": {
-      "n": 15,
-      "acc": 0.7333333333333333
+     "\"$\"": {
+      "n": 19,
+      "acc": 0.3157894736842105
      },
-     "16": {
-      "n": 15,
-      "acc": 0.7333333333333333
+     "\"\\u00a3\"": {
+      "n": 16,
+      "acc": 0.25
      },
-     "18": {
-      "n": 15,
-      "acc": 0.9333333333333333
+     "\"\\u20ac\"": {
+      "n": 10,
+      "acc": 0.5
      }
     },
-    "spread": 0.20000000000000007
+    "spread": 0.25
    },
    {
-    "family": "table",
-    "knob": "zebra",
+    "family": "chart_table",
+    "knob": "n_products",
     "values": {
-     "false": {
-      "n": 30,
-      "acc": 0.5666666666666667
+     "4": {
+      "n": 4,
+      "acc": 0.25
      },
-     "true": {
+     "5": {
       "n": 15,
+      "acc": 0.4
+     },
+     "6": {
+      "n": 7,
+      "acc": 0.42857142857142855
+     },
+     "7": {
+      "n": 9,
+      "acc": 0.2222222222222222
+     },
+     "8": {
+      "n": 5,
+      "acc": 0.2
+     },
+     "9": {
+      "n": 5,
       "acc": 0.4
      }
     },
-    "spread": 0.16666666666666663
+    "spread": 0.22857142857142854
+   },
+   {
+    "family": "line_chart",
+    "knob": "palette",
+    "values": {
+     "\"harbour\"": {
+      "n": 12,
+      "acc": 0.4166666666666667
+     },
+     "\"ledger\"": {
+      "n": 19,
+      "acc": 0.5789473684210527
+     },
+     "\"slate\"": {
+      "n": 14,
+      "acc": 0.35714285714285715
+     }
+    },
+    "spread": 0.2218045112781955
    },
    {
     "family": "bar_chart",
-    "knob": "gridlines",
+    "knob": "palette",
+    "values": {
+     "\"harbour\"": {
+      "n": 14,
+      "acc": 0.6428571428571429
+     },
+     "\"ledger\"": {
+      "n": 16,
+      "acc": 0.4375
+     },
+     "\"slate\"": {
+      "n": 15,
+      "acc": 0.5333333333333333
+     }
+    },
+    "spread": 0.2053571428571429
+   },
+   {
+    "family": "line_chart",
+    "knob": "band",
     "values": {
      "false": {
-      "n": 15,
+      "n": 30,
       "acc": 0.5333333333333333
      },
      "true": {
-      "n": 30,
-      "acc": 0.6666666666666666
-     }
-    },
-    "spread": 0.1333333333333333
-   },
-   {
-    "family": "bar_chart",
-    "knob": "near_tie",
-    "values": {
-     "false": {
-      "n": 30,
-      "acc": 0.6666666666666666
-     },
-     "true": {
       "n": 15,
-      "acc": 0.5333333333333333
+      "acc": 0.3333333333333333
      }
     },
-    "spread": 0.1333333333333333
-   },
-   {
-    "family": "bar_chart",
-    "knob": "size",
-    "values": {
-     "[5.6, 4.2]": {
-      "n": 15,
-      "acc": 0.5333333333333333
-     },
-     "[6.4, 4.8]": {
-      "n": 30,
-      "acc": 0.6666666666666666
-     }
-    },
-    "spread": 0.1333333333333333
+    "spread": 0.2
    },
    {
     "family": "line_chart",
@@ -3843,10 +6566,10 @@
      },
      "\"outside\"": {
       "n": 15,
-      "acc": 0.4
+      "acc": 0.3333333333333333
      }
     },
-    "spread": 0.1333333333333333
+    "spread": 0.2
    },
    {
     "family": "line_chart",
@@ -3854,14 +6577,14 @@
     "values": {
      "false": {
       "n": 15,
-      "acc": 0.4
+      "acc": 0.3333333333333333
      },
      "true": {
       "n": 30,
       "acc": 0.5333333333333333
      }
     },
-    "spread": 0.1333333333333333
+    "spread": 0.2
    },
    {
     "family": "line_chart",
@@ -3869,7 +6592,7 @@
     "values": {
      "12": {
       "n": 15,
-      "acc": 0.4
+      "acc": 0.3333333333333333
      },
      "6": {
       "n": 15,
@@ -3880,82 +6603,7 @@
       "acc": 0.5333333333333333
      }
     },
-    "spread": 0.1333333333333333
-   },
-   {
-    "family": "bar_chart",
-    "knob": "value_labels",
-    "values": {
-     "false": {
-      "n": 23,
-      "acc": 0.5652173913043478
-     },
-     "true": {
-      "n": 22,
-      "acc": 0.6818181818181818
-     }
-    },
-    "spread": 0.11660079051383399
-   },
-   {
-    "family": "receipt",
-    "knob": "blur",
-    "values": {
-     "0.0": {
-      "n": 30,
-      "acc": 0.8333333333333334
-     },
-     "0.8": {
-      "n": 15,
-      "acc": 0.7333333333333333
-     }
-    },
-    "spread": 0.10000000000000009
-   },
-   {
-    "family": "receipt",
-    "knob": "ink",
-    "values": {
-     "\"dark\"": {
-      "n": 30,
-      "acc": 0.8333333333333334
-     },
-     "\"faded\"": {
-      "n": 15,
-      "acc": 0.7333333333333333
-     }
-    },
-    "spread": 0.10000000000000009
-   },
-   {
-    "family": "line_chart",
-    "knob": "linestyles",
-    "values": {
-     "false": {
-      "n": 40,
-      "acc": 0.5
-     },
-     "true": {
-      "n": 5,
-      "acc": 0.4
-     }
-    },
-    "spread": 0.09999999999999998
-   },
-   {
-    "family": "line_chart",
-    "knob": "gridlines",
-    "values": {
-     "false": {
-      "n": 21,
-      "acc": 0.47619047619047616
-     },
-     "true": {
-      "n": 24,
-      "acc": 0.5
-     }
-    },
-    "spread": 0.023809523809523836
+    "spread": 0.2
    },
    {
     "family": "bar_chart",
@@ -3963,29 +6611,227 @@
     "values": {
      "false": {
       "n": 37,
-      "acc": 0.6216216216216216
+      "acc": 0.5675675675675675
      },
      "true": {
+      "n": 8,
+      "acc": 0.375
+     }
+    },
+    "spread": 0.19256756756756754
+   },
+   {
+    "family": "table",
+    "knob": "surface",
+    "values": {
+     "\"desk\"": {
+      "n": 12,
+      "acc": 0.5833333333333334
+     },
+     "\"linen\"": {
+      "n": 15,
+      "acc": 0.6
+     },
+     "\"slate\"": {
+      "n": 12,
+      "acc": 0.5
+     },
+     "\"wood\"": {
+      "n": 6,
+      "acc": 0.6666666666666666
+     }
+    },
+    "spread": 0.16666666666666663
+   },
+   {
+    "family": "receipt",
+    "knob": "layout",
+    "values": {
+     "\"inline\"": {
+      "n": 37,
+      "acc": 0.7837837837837838
+     },
+     "\"twoline\"": {
       "n": 8,
       "acc": 0.625
      }
     },
-    "spread": 0.0033783783783783994
+    "spread": 0.15878378378378377
+   },
+   {
+    "family": "chart_table",
+    "knob": "value_labels",
+    "values": {
+     "false": {
+      "n": 23,
+      "acc": 0.2608695652173913
+     },
+     "true": {
+      "n": 22,
+      "acc": 0.4090909090909091
+     }
+    },
+    "spread": 0.14822134387351782
    },
    {
     "family": "clock",
-    "knob": "minute_ticks",
+    "knob": "dial_text",
+    "values": {
+     "\"AUTOMATIC\"": {
+      "n": 8,
+      "acc": 0.0
+     },
+     "\"CHRONOMETER\"": {
+      "n": 8,
+      "acc": 0.0
+     },
+     "\"QUARTZ\"": {
+      "n": 12,
+      "acc": 0.0
+     },
+     "\"SELF-WINDING\"": {
+      "n": 10,
+      "acc": 0.0
+     },
+     "\"SWISS MOVEMENT\"": {
+      "n": 7,
+      "acc": 0.14285714285714285
+     }
+    },
+    "spread": 0.14285714285714285
+   },
+   {
+    "family": "chart_table",
+    "knob": "font_px",
+    "values": {
+     "14": {
+      "n": 15,
+      "acc": 0.26666666666666666
+     },
+     "15": {
+      "n": 15,
+      "acc": 0.3333333333333333
+     },
+     "17": {
+      "n": 15,
+      "acc": 0.4
+     }
+    },
+    "spread": 0.13333333333333336
+   },
+   {
+    "family": "chart_table",
+    "knob": "palette",
+    "values": {
+     "\"harbour\"": {
+      "n": 15,
+      "acc": 0.3333333333333333
+     },
+     "\"ledger\"": {
+      "n": 15,
+      "acc": 0.26666666666666666
+     },
+     "\"slate\"": {
+      "n": 15,
+      "acc": 0.4
+     }
+    },
+    "spread": 0.13333333333333336
+   },
+   {
+    "family": "pie_chart",
+    "knob": "palette",
+    "values": {
+     "\"harbour\"": {
+      "n": 16,
+      "acc": 0.625
+     },
+     "\"ledger\"": {
+      "n": 17,
+      "acc": 0.7058823529411765
+     },
+     "\"slate\"": {
+      "n": 12,
+      "acc": 0.75
+     }
+    },
+    "spread": 0.125
+   },
+   {
+    "family": "chart_table",
+    "knob": "gridlines",
     "values": {
      "false": {
       "n": 15,
-      "acc": 0.0
+      "acc": 0.26666666666666666
      },
      "true": {
       "n": 30,
+      "acc": 0.36666666666666664
+     }
+    },
+    "spread": 0.09999999999999998
+   },
+   {
+    "family": "bar_chart",
+    "knob": "theme",
+    "values": {
+     "\"cream\"": {
+      "n": 18,
+      "acc": 0.5
+     },
+     "\"mist\"": {
+      "n": 15,
+      "acc": 0.5333333333333333
+     },
+     "\"white\"": {
+      "n": 12,
+      "acc": 0.5833333333333334
+     }
+    },
+    "spread": 0.08333333333333337
+   },
+   {
+    "family": "clock",
+    "knob": "surface",
+    "values": {
+     "\"desk\"": {
+      "n": 10,
+      "acc": 0.0
+     },
+     "\"linen\"": {
+      "n": 12,
+      "acc": 0.08333333333333333
+     },
+     "\"slate\"": {
+      "n": 13,
+      "acc": 0.0
+     },
+     "\"wood\"": {
+      "n": 10,
       "acc": 0.0
      }
     },
-    "spread": 0.0
+    "spread": 0.08333333333333333
+   },
+   {
+    "family": "clock",
+    "knob": "dial",
+    "values": {
+     "\"classic\"": {
+      "n": 14,
+      "acc": 0.07142857142857142
+     },
+     "\"dress\"": {
+      "n": 20,
+      "acc": 0.0
+     },
+     "\"sport\"": {
+      "n": 11,
+      "acc": 0.0
+     }
+    },
+    "spread": 0.07142857142857142
    },
    {
     "family": "clock",
@@ -3997,18 +6843,18 @@
      },
      "\"none\"": {
       "n": 15,
-      "acc": 0.0
+      "acc": 0.06666666666666667
      },
      "\"quarters\"": {
-      "n": 9,
+      "n": 8,
       "acc": 0.0
      },
      "\"roman\"": {
-      "n": 6,
+      "n": 7,
       "acc": 0.0
      }
     },
-    "spread": 0.0
+    "spread": 0.06666666666666667
    },
    {
     "family": "clock",
@@ -4020,10 +6866,10 @@
      },
      "true": {
       "n": 15,
-      "acc": 0.0
+      "acc": 0.06666666666666667
      }
     },
-    "spread": 0.0
+    "spread": 0.06666666666666667
    },
    {
     "family": "clock",
@@ -4035,10 +6881,10 @@
      },
      "true": {
       "n": 15,
-      "acc": 0.0
+      "acc": 0.06666666666666667
      }
     },
-    "spread": 0.0
+    "spread": 0.06666666666666667
    },
    {
     "family": "clock",
@@ -4046,47 +6892,524 @@
     "values": {
      "320": {
       "n": 15,
-      "acc": 0.0
+      "acc": 0.06666666666666667
      },
      "400": {
       "n": 30,
       "acc": 0.0
      }
     },
-    "spread": 0.0
+    "spread": 0.06666666666666667
+   },
+   {
+    "family": "table",
+    "knob": "cols",
+    "values": {
+     "4": {
+      "n": 15,
+      "acc": 0.6
+     },
+     "5": {
+      "n": 15,
+      "acc": 0.5333333333333333
+     },
+     "6": {
+      "n": 15,
+      "acc": 0.6
+     }
+    },
+    "spread": 0.06666666666666665
+   },
+   {
+    "family": "table",
+    "knob": "font_px",
+    "values": {
+     "12": {
+      "n": 15,
+      "acc": 0.6
+     },
+     "15": {
+      "n": 15,
+      "acc": 0.5333333333333333
+     },
+     "20": {
+      "n": 15,
+      "acc": 0.6
+     }
+    },
+    "spread": 0.06666666666666665
+   },
+   {
+    "family": "table",
+    "knob": "light",
+    "values": {
+     "0.1": {
+      "n": 15,
+      "acc": 0.6
+     },
+     "0.2": {
+      "n": 15,
+      "acc": 0.5333333333333333
+     },
+     "0.32": {
+      "n": 15,
+      "acc": 0.6
+     }
+    },
+    "spread": 0.06666666666666665
+   },
+   {
+    "family": "table",
+    "knob": "perspective",
+    "values": {
+     "0.0": {
+      "n": 15,
+      "acc": 0.6
+     },
+     "0.012": {
+      "n": 15,
+      "acc": 0.5333333333333333
+     },
+     "0.028": {
+      "n": 15,
+      "acc": 0.6
+     }
+    },
+    "spread": 0.06666666666666665
+   },
+   {
+    "family": "table",
+    "knob": "sensor",
+    "values": {
+     "1.5": {
+      "n": 15,
+      "acc": 0.6
+     },
+     "2.5": {
+      "n": 15,
+      "acc": 0.5333333333333333
+     },
+     "3.5": {
+      "n": 15,
+      "acc": 0.6
+     }
+    },
+    "spread": 0.06666666666666665
+   },
+   {
+    "family": "table",
+    "knob": "vignette",
+    "values": {
+     "0.1": {
+      "n": 15,
+      "acc": 0.6
+     },
+     "0.2": {
+      "n": 15,
+      "acc": 0.5333333333333333
+     },
+     "0.3": {
+      "n": 15,
+      "acc": 0.6
+     }
+    },
+    "spread": 0.06666666666666665
+   },
+   {
+    "family": "table",
+    "knob": "zebra",
+    "values": {
+     "false": {
+      "n": 30,
+      "acc": 0.6
+     },
+     "true": {
+      "n": 15,
+      "acc": 0.5333333333333333
+     }
+    },
+    "spread": 0.06666666666666665
+   },
+   {
+    "family": "line_chart",
+    "knob": "theme",
+    "values": {
+     "\"cream\"": {
+      "n": 16,
+      "acc": 0.4375
+     },
+     "\"mist\"": {
+      "n": 13,
+      "acc": 0.46153846153846156
+     },
+     "\"white\"": {
+      "n": 16,
+      "acc": 0.5
+     }
+    },
+    "spread": 0.0625
+   },
+   {
+    "family": "clock",
+    "knob": "subdial",
+    "values": {
+     "false": {
+      "n": 26,
+      "acc": 0.0
+     },
+     "true": {
+      "n": 19,
+      "acc": 0.05263157894736842
+     }
+    },
+    "spread": 0.05263157894736842
+   },
+   {
+    "family": "chart_table",
+    "knob": "theme",
+    "values": {
+     "\"cream\"": {
+      "n": 22,
+      "acc": 0.3181818181818182
+     },
+     "\"mist\"": {
+      "n": 17,
+      "acc": 0.35294117647058826
+     },
+     "\"white\"": {
+      "n": 6,
+      "acc": 0.3333333333333333
+     }
+    },
+    "spread": 0.03475935828877008
+   },
+   {
+    "family": "clock",
+    "knob": "minute_ticks",
+    "values": {
+     "false": {
+      "n": 15,
+      "acc": 0.0
+     },
+     "true": {
+      "n": 30,
+      "acc": 0.03333333333333333
+     }
+    },
+    "spread": 0.03333333333333333
+   },
+   {
+    "family": "table",
+    "knob": "blur",
+    "values": {
+     "0.5": {
+      "n": 15,
+      "acc": 0.6
+     },
+     "null": {
+      "n": 30,
+      "acc": 0.5666666666666667
+     }
+    },
+    "spread": 0.033333333333333326
+   },
+   {
+    "family": "table",
+    "knob": "dense",
+    "values": {
+     "false": {
+      "n": 30,
+      "acc": 0.5666666666666667
+     },
+     "true": {
+      "n": 15,
+      "acc": 0.6
+     }
+    },
+    "spread": 0.033333333333333326
+   },
+   {
+    "family": "table",
+    "knob": "rules",
+    "values": {
+     "false": {
+      "n": 15,
+      "acc": 0.6
+     },
+     "true": {
+      "n": 30,
+      "acc": 0.5666666666666667
+     }
+    },
+    "spread": 0.033333333333333326
+   },
+   {
+    "family": "table",
+    "knob": "thousands",
+    "values": {
+     "false": {
+      "n": 30,
+      "acc": 0.5666666666666667
+     },
+     "true": {
+      "n": 15,
+      "acc": 0.6
+     }
+    },
+    "spread": 0.033333333333333326
+   },
+   {
+    "family": "line_chart",
+    "knob": "linestyles",
+    "values": {
+     "false": {
+      "n": 36,
+      "acc": 0.4722222222222222
+     },
+     "true": {
+      "n": 9,
+      "acc": 0.4444444444444444
+     }
+    },
+    "spread": 0.02777777777777779
+   },
+   {
+    "family": "clock",
+    "knob": "date_window",
+    "values": {
+     "false": {
+      "n": 39,
+      "acc": 0.02564102564102564
+     },
+     "true": {
+      "n": 6,
+      "acc": 0.0
+     }
+    },
+    "spread": 0.02564102564102564
    }
   ],
   "smolvlm2-2.2b": [
+   {
+    "family": "receipt",
+    "knob": "blur",
+    "values": {
+     "0.0": {
+      "n": 15,
+      "acc": 0.8
+     },
+     "0.3": {
+      "n": 15,
+      "acc": 0.2
+     },
+     "0.8": {
+      "n": 15,
+      "acc": 0.4
+     }
+    },
+    "spread": 0.6000000000000001
+   },
+   {
+    "family": "receipt",
+    "knob": "dropout",
+    "values": {
+     "0.0": {
+      "n": 15,
+      "acc": 0.8
+     },
+     "0.015": {
+      "n": 15,
+      "acc": 0.2
+     },
+     "0.035": {
+      "n": 15,
+      "acc": 0.4
+     }
+    },
+    "spread": 0.6000000000000001
+   },
+   {
+    "family": "receipt",
+    "knob": "font_px",
+    "values": {
+     "15": {
+      "n": 15,
+      "acc": 0.4
+     },
+     "16": {
+      "n": 15,
+      "acc": 0.2
+     },
+     "18": {
+      "n": 15,
+      "acc": 0.8
+     }
+    },
+    "spread": 0.6000000000000001
+   },
+   {
+    "family": "receipt",
+    "knob": "light",
+    "values": {
+     "0.1": {
+      "n": 15,
+      "acc": 0.8
+     },
+     "0.2": {
+      "n": 15,
+      "acc": 0.2
+     },
+     "0.32": {
+      "n": 15,
+      "acc": 0.4
+     }
+    },
+    "spread": 0.6000000000000001
+   },
+   {
+    "family": "receipt",
+    "knob": "perspective",
+    "values": {
+     "0.0": {
+      "n": 15,
+      "acc": 0.8
+     },
+     "0.012": {
+      "n": 15,
+      "acc": 0.2
+     },
+     "0.028": {
+      "n": 15,
+      "acc": 0.4
+     }
+    },
+    "spread": 0.6000000000000001
+   },
+   {
+    "family": "receipt",
+    "knob": "sensor",
+    "values": {
+     "1.5": {
+      "n": 15,
+      "acc": 0.8
+     },
+     "2.5": {
+      "n": 15,
+      "acc": 0.2
+     },
+     "3.5": {
+      "n": 15,
+      "acc": 0.4
+     }
+    },
+    "spread": 0.6000000000000001
+   },
+   {
+    "family": "receipt",
+    "knob": "thermal_fade",
+    "values": {
+     "0.15": {
+      "n": 15,
+      "acc": 0.8
+     },
+     "0.28": {
+      "n": 15,
+      "acc": 0.2
+     },
+     "0.38": {
+      "n": 15,
+      "acc": 0.4
+     }
+    },
+    "spread": 0.6000000000000001
+   },
+   {
+    "family": "receipt",
+    "knob": "vignette",
+    "values": {
+     "0.1": {
+      "n": 15,
+      "acc": 0.8
+     },
+     "0.2": {
+      "n": 15,
+      "acc": 0.2
+     },
+     "0.3": {
+      "n": 15,
+      "acc": 0.4
+     }
+    },
+    "spread": 0.6000000000000001
+   },
    {
     "family": "pie_chart",
     "knob": "n_slices",
     "values": {
      "3": {
       "n": 9,
-      "acc": 1.0
+      "acc": 0.7777777777777778
      },
      "4": {
       "n": 13,
-      "acc": 0.9230769230769231
+      "acc": 0.7692307692307693
      },
      "5": {
-      "n": 4,
-      "acc": 0.75
+      "n": 3,
+      "acc": 0.6666666666666666
      },
      "6": {
-      "n": 10,
-      "acc": 0.2
+      "n": 13,
+      "acc": 0.6153846153846154
      },
      "7": {
-      "n": 8,
-      "acc": 0.25
+      "n": 5,
+      "acc": 0.2
      },
      "8": {
-      "n": 1,
+      "n": 2,
       "acc": 0.0
      }
     },
-    "spread": 0.8
+    "spread": 0.5777777777777777
+   },
+   {
+    "family": "pie_chart",
+    "knob": "start_angle",
+    "values": {
+     "0": {
+      "n": 7,
+      "acc": 0.5714285714285714
+     },
+     "135": {
+      "n": 5,
+      "acc": 0.6
+     },
+     "45": {
+      "n": 6,
+      "acc": 0.16666666666666666
+     },
+     "90": {
+      "n": 27,
+      "acc": 0.7407407407407407
+     }
+    },
+    "spread": 0.5740740740740741
+   },
+   {
+    "family": "receipt",
+    "knob": "discount",
+    "values": {
+     "false": {
+      "n": 15,
+      "acc": 0.8
+     },
+     "true": {
+      "n": 30,
+      "acc": 0.3
+     }
+    },
+    "spread": 0.5
    },
    {
     "family": "pie_chart",
@@ -4094,121 +7417,18 @@
     "values": {
      "\"legend\"": {
       "n": 15,
-      "acc": 0.2
+      "acc": 0.4
      },
      "\"name\"": {
       "n": 15,
-      "acc": 0.7333333333333333
+      "acc": 0.6
      },
      "\"pct\"": {
       "n": 15,
-      "acc": 0.9333333333333333
+      "acc": 0.8666666666666667
      }
     },
-    "spread": 0.7333333333333334
-   },
-   {
-    "family": "pie_chart",
-    "knob": "colors",
-    "values": {
-     "\"distinct\"": {
-      "n": 35,
-      "acc": 0.7714285714285715
-     },
-     "\"shades\"": {
-      "n": 10,
-      "acc": 0.1
-     }
-    },
-    "spread": 0.6714285714285715
-   },
-   {
-    "family": "bar_chart",
-    "knob": "label_rotation",
-    "values": {
-     "0": {
-      "n": 22,
-      "acc": 0.5909090909090909
-     },
-     "30": {
-      "n": 8,
-      "acc": 0.625
-     },
-     "45": {
-      "n": 3,
-      "acc": 0.0
-     },
-     "60": {
-      "n": 5,
-      "acc": 0.6
-     },
-     "90": {
-      "n": 7,
-      "acc": 0.5714285714285714
-     }
-    },
-    "spread": 0.625
-   },
-   {
-    "family": "line_chart",
-    "knob": "n_series",
-    "values": {
-     "2": {
-      "n": 22,
-      "acc": 0.5909090909090909
-     },
-     "3": {
-      "n": 15,
-      "acc": 0.5333333333333333
-     },
-     "4": {
-      "n": 8,
-      "acc": 0.0
-     }
-    },
-    "spread": 0.5909090909090909
-   },
-   {
-    "family": "bar_chart",
-    "knob": "colors",
-    "values": {
-     "\"distinct\"": {
-      "n": 23,
-      "acc": 0.6086956521739131
-     },
-     "\"shades\"": {
-      "n": 7,
-      "acc": 0.14285714285714285
-     },
-     "\"single\"": {
-      "n": 15,
-      "acc": 0.6666666666666666
-     }
-    },
-    "spread": 0.5238095238095237
-   },
-   {
-    "family": "pie_chart",
-    "knob": "start_angle",
-    "values": {
-     "0": {
-      "n": 8,
-      "acc": 0.375
-     },
-     "135": {
-      "n": 6,
-      "acc": 0.6666666666666666
-     },
-     "45": {
-      "n": 7,
-      "acc": 0.2857142857142857
-     },
-     "90": {
-      "n": 24,
-      "acc": 0.7916666666666666
-     }
-    },
-    "spread": 0.5059523809523809
+    "spread": 0.4666666666666667
    },
    {
     "family": "grid_path",
@@ -4249,83 +7469,186 @@
     "spread": 0.4666666666666666
    },
    {
-    "family": "line_chart",
-    "knob": "n_points",
+    "family": "receipt",
+    "knob": "surface",
     "values": {
-     "12": {
-      "n": 15,
-      "acc": 0.26666666666666666
+     "\"desk\"": {
+      "n": 9,
+      "acc": 0.4444444444444444
      },
-     "6": {
-      "n": 15,
+     "\"linen\"": {
+      "n": 6,
+      "acc": 0.6666666666666666
+     },
+     "\"slate\"": {
+      "n": 19,
+      "acc": 0.5263157894736842
+     },
+     "\"wood\"": {
+      "n": 11,
+      "acc": 0.2727272727272727
+     }
+    },
+    "spread": 0.3939393939393939
+   },
+   {
+    "family": "table",
+    "knob": "face",
+    "values": {
+     "\"dejavu\"": {
+      "n": 18,
+      "acc": 0.2777777777777778
+     },
+     "\"narrow\"": {
+      "n": 8,
+      "acc": 0.25
+     },
+     "\"sans\"": {
+      "n": 5,
       "acc": 0.6
      },
-     "8": {
-      "n": 15,
-      "acc": 0.5333333333333333
+     "\"serif\"": {
+      "n": 14,
+      "acc": 0.21428571428571427
      }
     },
-    "spread": 0.3333333333333333
-   },
-   {
-    "family": "line_chart",
-    "knob": "legend",
-    "values": {
-     "\"inside\"": {
-      "n": 30,
-      "acc": 0.5666666666666667
-     },
-     "\"outside\"": {
-      "n": 15,
-      "acc": 0.26666666666666666
-     }
-    },
-    "spread": 0.3
-   },
-   {
-    "family": "line_chart",
-    "knob": "markers",
-    "values": {
-     "false": {
-      "n": 15,
-      "acc": 0.26666666666666666
-     },
-     "true": {
-      "n": 30,
-      "acc": 0.5666666666666667
-     }
-    },
-    "spread": 0.3
+    "spread": 0.3857142857142857
    },
    {
     "family": "bar_chart",
-    "knob": "value_labels",
+    "knob": "label_rotation",
     "values": {
-     "false": {
-      "n": 23,
-      "acc": 0.43478260869565216
-     },
-     "true": {
+     "0": {
       "n": 22,
-      "acc": 0.6818181818181818
+      "acc": 0.6363636363636364
+     },
+     "30": {
+      "n": 8,
+      "acc": 0.625
+     },
+     "45": {
+      "n": 7,
+      "acc": 0.2857142857142857
+     },
+     "60": {
+      "n": 5,
+      "acc": 0.4
+     },
+     "90": {
+      "n": 3,
+      "acc": 0.3333333333333333
      }
     },
-    "spread": 0.2470355731225296
+    "spread": 0.35064935064935066
+   },
+   {
+    "family": "pie_chart",
+    "knob": "donut",
+    "values": {
+     "false": {
+      "n": 30,
+      "acc": 0.7333333333333333
+     },
+     "true": {
+      "n": 15,
+      "acc": 0.4
+     }
+    },
+    "spread": 0.33333333333333326
    },
    {
     "family": "bar_chart",
-    "knob": "horizontal",
+    "knob": "gridlines",
     "values": {
      "false": {
-      "n": 37,
-      "acc": 0.5945945945945946
+      "n": 15,
+      "acc": 0.3333333333333333
      },
      "true": {
-      "n": 8,
-      "acc": 0.375
+      "n": 30,
+      "acc": 0.6333333333333333
      }
     },
-    "spread": 0.21959459459459463
+    "spread": 0.3
+   },
+   {
+    "family": "bar_chart",
+    "knob": "near_tie",
+    "values": {
+     "false": {
+      "n": 30,
+      "acc": 0.6333333333333333
+     },
+     "true": {
+      "n": 15,
+      "acc": 0.3333333333333333
+     }
+    },
+    "spread": 0.3
+   },
+   {
+    "family": "bar_chart",
+    "knob": "size",
+    "values": {
+     "[6.0, 4.6]": {
+      "n": 15,
+      "acc": 0.3333333333333333
+     },
+     "[6.4, 4.8]": {
+      "n": 30,
+      "acc": 0.6333333333333333
+     }
+    },
+    "spread": 0.3
+   },
+   {
+    "family": "bar_chart",
+    "knob": "dual_axis",
+    "values": {
+     "false": {
+      "n": 38,
+      "acc": 0.5789473684210527
+     },
+     "true": {
+      "n": 7,
+      "acc": 0.2857142857142857
+     }
+    },
+    "spread": 0.29323308270676696
+   },
+   {
+    "family": "bar_chart",
+    "knob": "callout",
+    "values": {
+     "false": {
+      "n": 26,
+      "acc": 0.6538461538461539
+     },
+     "true": {
+      "n": 19,
+      "acc": 0.3684210526315789
+     }
+    },
+    "spread": 0.28542510121457493
+   },
+   {
+    "family": "line_chart",
+    "knob": "palette",
+    "values": {
+     "\"harbour\"": {
+      "n": 12,
+      "acc": 0.3333333333333333
+     },
+     "\"ledger\"": {
+      "n": 19,
+      "acc": 0.42105263157894735
+     },
+     "\"slate\"": {
+      "n": 14,
+      "acc": 0.14285714285714285
+     }
+    },
+    "spread": 0.2781954887218045
    },
    {
     "family": "table",
@@ -4333,18 +7656,18 @@
     "values": {
      "4": {
       "n": 15,
-      "acc": 0.4666666666666667
+      "acc": 0.4
      },
      "5": {
       "n": 15,
-      "acc": 0.26666666666666666
+      "acc": 0.3333333333333333
      },
      "6": {
       "n": 15,
-      "acc": 0.26666666666666666
+      "acc": 0.13333333333333333
      }
     },
-    "spread": 0.2
+    "spread": 0.2666666666666667
    },
    {
     "family": "table",
@@ -4352,18 +7675,344 @@
     "values": {
      "12": {
       "n": 15,
-      "acc": 0.26666666666666666
+      "acc": 0.13333333333333333
      },
      "15": {
       "n": 15,
-      "acc": 0.26666666666666666
+      "acc": 0.3333333333333333
      },
      "20": {
+      "n": 15,
+      "acc": 0.4
+     }
+    },
+    "spread": 0.2666666666666667
+   },
+   {
+    "family": "table",
+    "knob": "light",
+    "values": {
+     "0.1": {
+      "n": 15,
+      "acc": 0.4
+     },
+     "0.2": {
+      "n": 15,
+      "acc": 0.3333333333333333
+     },
+     "0.32": {
+      "n": 15,
+      "acc": 0.13333333333333333
+     }
+    },
+    "spread": 0.2666666666666667
+   },
+   {
+    "family": "table",
+    "knob": "perspective",
+    "values": {
+     "0.0": {
+      "n": 15,
+      "acc": 0.4
+     },
+     "0.012": {
+      "n": 15,
+      "acc": 0.3333333333333333
+     },
+     "0.028": {
+      "n": 15,
+      "acc": 0.13333333333333333
+     }
+    },
+    "spread": 0.2666666666666667
+   },
+   {
+    "family": "table",
+    "knob": "sensor",
+    "values": {
+     "1.5": {
+      "n": 15,
+      "acc": 0.4
+     },
+     "2.5": {
+      "n": 15,
+      "acc": 0.3333333333333333
+     },
+     "3.5": {
+      "n": 15,
+      "acc": 0.13333333333333333
+     }
+    },
+    "spread": 0.2666666666666667
+   },
+   {
+    "family": "table",
+    "knob": "vignette",
+    "values": {
+     "0.1": {
+      "n": 15,
+      "acc": 0.4
+     },
+     "0.2": {
+      "n": 15,
+      "acc": 0.3333333333333333
+     },
+     "0.3": {
+      "n": 15,
+      "acc": 0.13333333333333333
+     }
+    },
+    "spread": 0.2666666666666667
+   },
+   {
+    "family": "line_chart",
+    "knob": "n_points",
+    "values": {
+     "12": {
+      "n": 15,
+      "acc": 0.2
+     },
+     "6": {
+      "n": 15,
+      "acc": 0.4666666666666667
+     },
+     "8": {
+      "n": 15,
+      "acc": 0.26666666666666666
+     }
+    },
+    "spread": 0.26666666666666666
+   },
+   {
+    "family": "pie_chart",
+    "knob": "palette",
+    "values": {
+     "\"harbour\"": {
+      "n": 16,
+      "acc": 0.5
+     },
+     "\"ledger\"": {
+      "n": 17,
+      "acc": 0.6470588235294118
+     },
+     "\"slate\"": {
+      "n": 12,
+      "acc": 0.75
+     }
+    },
+    "spread": 0.25
+   },
+   {
+    "family": "table",
+    "knob": "surface",
+    "values": {
+     "\"desk\"": {
+      "n": 12,
+      "acc": 0.16666666666666666
+     },
+     "\"linen\"": {
+      "n": 15,
+      "acc": 0.26666666666666666
+     },
+     "\"slate\"": {
+      "n": 12,
+      "acc": 0.4166666666666667
+     },
+     "\"wood\"": {
+      "n": 6,
+      "acc": 0.3333333333333333
+     }
+    },
+    "spread": 0.25
+   },
+   {
+    "family": "line_chart",
+    "knob": "n_series",
+    "values": {
+     "2": {
+      "n": 26,
+      "acc": 0.34615384615384615
+     },
+     "3": {
+      "n": 11,
+      "acc": 0.36363636363636365
+     },
+     "4": {
+      "n": 8,
+      "acc": 0.125
+     }
+    },
+    "spread": 0.23863636363636365
+   },
+   {
+    "family": "table",
+    "knob": "blur",
+    "values": {
+     "0.5": {
+      "n": 15,
+      "acc": 0.13333333333333333
+     },
+     "null": {
+      "n": 30,
+      "acc": 0.36666666666666664
+     }
+    },
+    "spread": 0.2333333333333333
+   },
+   {
+    "family": "table",
+    "knob": "dense",
+    "values": {
+     "false": {
+      "n": 30,
+      "acc": 0.36666666666666664
+     },
+     "true": {
+      "n": 15,
+      "acc": 0.13333333333333333
+     }
+    },
+    "spread": 0.2333333333333333
+   },
+   {
+    "family": "table",
+    "knob": "rules",
+    "values": {
+     "false": {
+      "n": 15,
+      "acc": 0.13333333333333333
+     },
+     "true": {
+      "n": 30,
+      "acc": 0.36666666666666664
+     }
+    },
+    "spread": 0.2333333333333333
+   },
+   {
+    "family": "table",
+    "knob": "thousands",
+    "values": {
+     "false": {
+      "n": 30,
+      "acc": 0.36666666666666664
+     },
+     "true": {
+      "n": 15,
+      "acc": 0.13333333333333333
+     }
+    },
+    "spread": 0.2333333333333333
+   },
+   {
+    "family": "bar_chart",
+    "knob": "colors",
+    "values": {
+     "\"distinct\"": {
+      "n": 20,
+      "acc": 0.55
+     },
+     "\"shades\"": {
+      "n": 10,
+      "acc": 0.4
+     },
+     "\"single\"": {
+      "n": 15,
+      "acc": 0.6
+     }
+    },
+    "spread": 0.19999999999999996
+   },
+   {
+    "family": "bar_chart",
+    "knob": "theme",
+    "values": {
+     "\"cream\"": {
+      "n": 18,
+      "acc": 0.5
+     },
+     "\"mist\"": {
+      "n": 15,
+      "acc": 0.4666666666666667
+     },
+     "\"white\"": {
+      "n": 12,
+      "acc": 0.6666666666666666
+     }
+    },
+    "spread": 0.19999999999999996
+   },
+   {
+    "family": "shapes",
+    "knob": "n_colors",
+    "values": {
+     "3": {
+      "n": 15,
+      "acc": 0.6666666666666666
+     },
+     "5": {
+      "n": 15,
+      "acc": 0.5333333333333333
+     },
+     "8": {
       "n": 15,
       "acc": 0.4666666666666667
      }
     },
-    "spread": 0.2
+    "spread": 0.19999999999999996
+   },
+   {
+    "family": "line_chart",
+    "knob": "theme",
+    "values": {
+     "\"cream\"": {
+      "n": 16,
+      "acc": 0.375
+     },
+     "\"mist\"": {
+      "n": 13,
+      "acc": 0.38461538461538464
+     },
+     "\"white\"": {
+      "n": 16,
+      "acc": 0.1875
+     }
+    },
+    "spread": 0.19711538461538464
+   },
+   {
+    "family": "bar_chart",
+    "knob": "horizontal",
+    "values": {
+     "false": {
+      "n": 37,
+      "acc": 0.5675675675675675
+     },
+     "true": {
+      "n": 8,
+      "acc": 0.375
+     }
+    },
+    "spread": 0.19256756756756754
+   },
+   {
+    "family": "bar_chart",
+    "knob": "palette",
+    "values": {
+     "\"harbour\"": {
+      "n": 14,
+      "acc": 0.6428571428571429
+     },
+     "\"ledger\"": {
+      "n": 16,
+      "acc": 0.5
+     },
+     "\"slate\"": {
+      "n": 15,
+      "acc": 0.4666666666666667
+     }
+    },
+    "spread": 0.17619047619047623
    },
    {
     "family": "grid_path",
@@ -4381,87 +8030,492 @@
     "spread": 0.16666666666666669
    },
    {
-    "family": "clock",
-    "knob": "numerals",
+    "family": "line_chart",
+    "knob": "band",
     "values": {
-     "\"all\"": {
+     "false": {
+      "n": 30,
+      "acc": 0.36666666666666664
+     },
+     "true": {
+      "n": 15,
+      "acc": 0.2
+     }
+    },
+    "spread": 0.16666666666666663
+   },
+   {
+    "family": "line_chart",
+    "knob": "legend",
+    "values": {
+     "\"inside\"": {
+      "n": 30,
+      "acc": 0.36666666666666664
+     },
+     "\"outside\"": {
+      "n": 15,
+      "acc": 0.2
+     }
+    },
+    "spread": 0.16666666666666663
+   },
+   {
+    "family": "line_chart",
+    "knob": "markers",
+    "values": {
+     "false": {
+      "n": 15,
+      "acc": 0.2
+     },
+     "true": {
+      "n": 30,
+      "acc": 0.36666666666666664
+     }
+    },
+    "spread": 0.16666666666666663
+   },
+   {
+    "family": "shapes",
+    "knob": "kinds",
+    "values": {
+     "3": {
+      "n": 15,
+      "acc": 0.6666666666666666
+     },
+     "4": {
+      "n": 30,
+      "acc": 0.5
+     }
+    },
+    "spread": 0.16666666666666663
+   },
+   {
+    "family": "chart_table",
+    "knob": "value_labels",
+    "values": {
+     "false": {
+      "n": 23,
+      "acc": 0.0
+     },
+     "true": {
+      "n": 22,
+      "acc": 0.13636363636363635
+     }
+    },
+    "spread": 0.13636363636363635
+   },
+   {
+    "family": "chart_table",
+    "knob": "font_px",
+    "values": {
+     "14": {
+      "n": 15,
+      "acc": 0.0
+     },
+     "15": {
+      "n": 15,
+      "acc": 0.06666666666666667
+     },
+     "17": {
+      "n": 15,
+      "acc": 0.13333333333333333
+     }
+    },
+    "spread": 0.13333333333333333
+   },
+   {
+    "family": "chart_table",
+    "knob": "n_products",
+    "values": {
+     "4": {
+      "n": 4,
+      "acc": 0.0
+     },
+     "5": {
       "n": 15,
       "acc": 0.13333333333333333
      },
-     "\"none\"": {
+     "6": {
+      "n": 7,
+      "acc": 0.0
+     },
+     "7": {
+      "n": 9,
+      "acc": 0.1111111111111111
+     },
+     "8": {
+      "n": 5,
+      "acc": 0.0
+     },
+     "9": {
+      "n": 5,
+      "acc": 0.0
+     }
+    },
+    "spread": 0.13333333333333333
+   },
+   {
+    "family": "chart_table",
+    "knob": "palette",
+    "values": {
+     "\"harbour\"": {
       "n": 15,
       "acc": 0.0
      },
-     "\"quarters\"": {
-      "n": 9,
-      "acc": 0.0
+     "\"ledger\"": {
+      "n": 15,
+      "acc": 0.06666666666666667
      },
-     "\"roman\"": {
-      "n": 6,
-      "acc": 0.16666666666666666
+     "\"slate\"": {
+      "n": 15,
+      "acc": 0.13333333333333333
      }
     },
-    "spread": 0.16666666666666666
+    "spread": 0.13333333333333333
+   },
+   {
+    "family": "shapes",
+    "knob": "background",
+    "values": {
+     "\"noise\"": {
+      "n": 15,
+      "acc": 0.4666666666666667
+     },
+     "\"plain\"": {
+      "n": 30,
+      "acc": 0.6
+     }
+    },
+    "spread": 0.1333333333333333
+   },
+   {
+    "family": "shapes",
+    "knob": "overlap",
+    "values": {
+     "false": {
+      "n": 30,
+      "acc": 0.6
+     },
+     "true": {
+      "n": 15,
+      "acc": 0.4666666666666667
+     }
+    },
+    "spread": 0.1333333333333333
    },
    {
     "family": "line_chart",
     "knob": "gridlines",
     "values": {
      "false": {
-      "n": 21,
-      "acc": 0.38095238095238093
+      "n": 5,
+      "acc": 0.2
      },
      "true": {
-      "n": 24,
-      "acc": 0.5416666666666666
+      "n": 40,
+      "acc": 0.325
      }
     },
-    "spread": 0.1607142857142857
+    "spread": 0.125
    },
    {
-    "family": "bar_chart",
+    "family": "chart_table",
+    "knob": "theme",
+    "values": {
+     "\"cream\"": {
+      "n": 22,
+      "acc": 0.045454545454545456
+     },
+     "\"mist\"": {
+      "n": 17,
+      "acc": 0.11764705882352941
+     },
+     "\"white\"": {
+      "n": 6,
+      "acc": 0.0
+     }
+    },
+    "spread": 0.11764705882352941
+   },
+   {
+    "family": "line_chart",
+    "knob": "linestyles",
+    "values": {
+     "false": {
+      "n": 36,
+      "acc": 0.3333333333333333
+     },
+     "true": {
+      "n": 9,
+      "acc": 0.2222222222222222
+     }
+    },
+    "spread": 0.1111111111111111
+   },
+   {
+    "family": "chart_table",
+    "knob": "currency",
+    "values": {
+     "\"$\"": {
+      "n": 19,
+      "acc": 0.10526315789473684
+     },
+     "\"\\u00a3\"": {
+      "n": 16,
+      "acc": 0.0625
+     },
+     "\"\\u20ac\"": {
+      "n": 10,
+      "acc": 0.0
+     }
+    },
+    "spread": 0.10526315789473684
+   },
+   {
+    "family": "chart_table",
     "knob": "gridlines",
     "values": {
      "false": {
       "n": 15,
-      "acc": 0.4666666666666667
+      "acc": 0.0
      },
      "true": {
       "n": 30,
-      "acc": 0.6
+      "acc": 0.1
      }
     },
-    "spread": 0.1333333333333333
+    "spread": 0.1
+   },
+   {
+    "family": "receipt",
+    "knob": "ink",
+    "values": {
+     "\"dark\"": {
+      "n": 30,
+      "acc": 0.5
+     },
+     "\"faded\"": {
+      "n": 15,
+      "acc": 0.4
+     }
+    },
+    "spread": 0.09999999999999998
+   },
+   {
+    "family": "clock",
+    "knob": "dial_text",
+    "values": {
+     "\"AUTOMATIC\"": {
+      "n": 8,
+      "acc": 0.0
+     },
+     "\"CHRONOMETER\"": {
+      "n": 8,
+      "acc": 0.0
+     },
+     "\"QUARTZ\"": {
+      "n": 12,
+      "acc": 0.08333333333333333
+     },
+     "\"SELF-WINDING\"": {
+      "n": 10,
+      "acc": 0.0
+     },
+     "\"SWISS MOVEMENT\"": {
+      "n": 7,
+      "acc": 0.0
+     }
+    },
+    "spread": 0.08333333333333333
+   },
+   {
+    "family": "clock",
+    "knob": "surface",
+    "values": {
+     "\"desk\"": {
+      "n": 10,
+      "acc": 0.0
+     },
+     "\"linen\"": {
+      "n": 12,
+      "acc": 0.08333333333333333
+     },
+     "\"slate\"": {
+      "n": 13,
+      "acc": 0.0
+     },
+     "\"wood\"": {
+      "n": 10,
+      "acc": 0.0
+     }
+    },
+    "spread": 0.08333333333333333
+   },
+   {
+    "family": "pie_chart",
+    "knob": "theme",
+    "values": {
+     "\"cream\"": {
+      "n": 14,
+      "acc": 0.5714285714285714
+     },
+     "\"mist\"": {
+      "n": 17,
+      "acc": 0.6470588235294118
+     },
+     "\"white\"": {
+      "n": 14,
+      "acc": 0.6428571428571429
+     }
+    },
+    "spread": 0.0756302521008404
    },
    {
     "family": "bar_chart",
-    "knob": "near_tie",
+    "knob": "value_labels",
+    "values": {
+     "false": {
+      "n": 24,
+      "acc": 0.5
+     },
+     "true": {
+      "n": 21,
+      "acc": 0.5714285714285714
+     }
+    },
+    "spread": 0.0714285714285714
+   },
+   {
+    "family": "clock",
+    "knob": "numerals",
+    "values": {
+     "\"all\"": {
+      "n": 15,
+      "acc": 0.06666666666666667
+     },
+     "\"none\"": {
+      "n": 15,
+      "acc": 0.0
+     },
+     "\"quarters\"": {
+      "n": 8,
+      "acc": 0.0
+     },
+     "\"roman\"": {
+      "n": 7,
+      "acc": 0.0
+     }
+    },
+    "spread": 0.06666666666666667
+   },
+   {
+    "family": "table",
+    "knob": "zebra",
     "values": {
      "false": {
       "n": 30,
-      "acc": 0.6
+      "acc": 0.26666666666666666
      },
      "true": {
       "n": 15,
-      "acc": 0.4666666666666667
+      "acc": 0.3333333333333333
      }
     },
-    "spread": 0.1333333333333333
+    "spread": 0.06666666666666665
    },
    {
-    "family": "bar_chart",
-    "knob": "size",
+    "family": "clock",
+    "knob": "dial",
     "values": {
-     "[5.6, 4.2]": {
-      "n": 15,
-      "acc": 0.4666666666666667
+     "\"classic\"": {
+      "n": 14,
+      "acc": 0.0
      },
-     "[6.4, 4.8]": {
-      "n": 30,
-      "acc": 0.6
+     "\"dress\"": {
+      "n": 20,
+      "acc": 0.05
+     },
+     "\"sport\"": {
+      "n": 11,
+      "acc": 0.0
      }
     },
-    "spread": 0.1333333333333333
+    "spread": 0.05
+   },
+   {
+    "family": "pie_chart",
+    "knob": "colors",
+    "values": {
+     "\"distinct\"": {
+      "n": 42,
+      "acc": 0.6190476190476191
+     },
+     "\"shades\"": {
+      "n": 3,
+      "acc": 0.6666666666666666
+     }
+    },
+    "spread": 0.04761904761904756
+   },
+   {
+    "family": "receipt",
+    "knob": "layout",
+    "values": {
+     "\"inline\"": {
+      "n": 37,
+      "acc": 0.4594594594594595
+     },
+     "\"twoline\"": {
+      "n": 8,
+      "acc": 0.5
+     }
+    },
+    "spread": 0.040540540540540515
+   },
+   {
+    "family": "clock",
+    "knob": "subdial",
+    "values": {
+     "false": {
+      "n": 26,
+      "acc": 0.038461538461538464
+     },
+     "true": {
+      "n": 19,
+      "acc": 0.0
+     }
+    },
+    "spread": 0.038461538461538464
+   },
+   {
+    "family": "receipt",
+    "knob": "face",
+    "values": {
+     "\"courier\"": {
+      "n": 27,
+      "acc": 0.48148148148148145
+     },
+     "\"mono\"": {
+      "n": 18,
+      "acc": 0.4444444444444444
+     }
+    },
+    "spread": 0.037037037037037035
+   },
+   {
+    "family": "clock",
+    "knob": "minute_ticks",
+    "values": {
+     "false": {
+      "n": 15,
+      "acc": 0.0
+     },
+     "true": {
+      "n": 30,
+      "acc": 0.03333333333333333
+     }
+    },
+    "spread": 0.03333333333333333
    },
    {
     "family": "clock",
@@ -4469,14 +8523,14 @@
     "values": {
      "false": {
       "n": 30,
-      "acc": 0.1
+      "acc": 0.03333333333333333
      },
      "true": {
       "n": 15,
       "acc": 0.0
      }
     },
-    "spread": 0.1
+    "spread": 0.03333333333333333
    },
    {
     "family": "clock",
@@ -4484,14 +8538,14 @@
     "values": {
      "false": {
       "n": 30,
-      "acc": 0.1
+      "acc": 0.03333333333333333
      },
      "true": {
       "n": 15,
       "acc": 0.0
      }
     },
-    "spread": 0.1
+    "spread": 0.03333333333333333
    },
    {
     "family": "clock",
@@ -4503,221 +8557,34 @@
      },
      "400": {
       "n": 30,
-      "acc": 0.1
+      "acc": 0.03333333333333333
      }
     },
-    "spread": 0.1
-   },
-   {
-    "family": "table",
-    "knob": "dense",
-    "values": {
-     "false": {
-      "n": 30,
-      "acc": 0.36666666666666664
-     },
-     "true": {
-      "n": 15,
-      "acc": 0.26666666666666666
-     }
-    },
-    "spread": 0.09999999999999998
-   },
-   {
-    "family": "table",
-    "knob": "rules",
-    "values": {
-     "false": {
-      "n": 15,
-      "acc": 0.26666666666666666
-     },
-     "true": {
-      "n": 30,
-      "acc": 0.36666666666666664
-     }
-    },
-    "spread": 0.09999999999999998
-   },
-   {
-    "family": "table",
-    "knob": "zebra",
-    "values": {
-     "false": {
-      "n": 30,
-      "acc": 0.36666666666666664
-     },
-     "true": {
-      "n": 15,
-      "acc": 0.26666666666666666
-     }
-    },
-    "spread": 0.09999999999999998
-   },
-   {
-    "family": "line_chart",
-    "knob": "linestyles",
-    "values": {
-     "false": {
-      "n": 40,
-      "acc": 0.475
-     },
-     "true": {
-      "n": 5,
-      "acc": 0.4
-     }
-    },
-    "spread": 0.07499999999999996
-   },
-   {
-    "family": "shapes",
-    "knob": "kinds",
-    "values": {
-     "3": {
-      "n": 15,
-      "acc": 0.6
-     },
-     "4": {
-      "n": 30,
-      "acc": 0.5333333333333333
-     }
-    },
-    "spread": 0.06666666666666665
-   },
-   {
-    "family": "shapes",
-    "knob": "n_colors",
-    "values": {
-     "3": {
-      "n": 15,
-      "acc": 0.6
-     },
-     "5": {
-      "n": 15,
-      "acc": 0.5333333333333333
-     },
-     "8": {
-      "n": 15,
-      "acc": 0.5333333333333333
-     }
-    },
-    "spread": 0.06666666666666665
-   },
-   {
-    "family": "shapes",
-    "knob": "background",
-    "values": {
-     "\"noise\"": {
-      "n": 15,
-      "acc": 0.5333333333333333
-     },
-     "\"plain\"": {
-      "n": 30,
-      "acc": 0.5666666666666667
-     }
-    },
-    "spread": 0.033333333333333326
-   },
-   {
-    "family": "shapes",
-    "knob": "overlap",
-    "values": {
-     "false": {
-      "n": 30,
-      "acc": 0.5666666666666667
-     },
-     "true": {
-      "n": 15,
-      "acc": 0.5333333333333333
-     }
-    },
-    "spread": 0.033333333333333326
+    "spread": 0.03333333333333333
    },
    {
     "family": "clock",
-    "knob": "minute_ticks",
+    "knob": "date_window",
     "values": {
      "false": {
-      "n": 15,
-      "acc": 0.06666666666666667
+      "n": 39,
+      "acc": 0.02564102564102564
      },
      "true": {
-      "n": 30,
-      "acc": 0.06666666666666667
+      "n": 6,
+      "acc": 0.0
      }
     },
-    "spread": 0.0
-   },
-   {
-    "family": "receipt",
-    "knob": "blur",
-    "values": {
-     "0.0": {
-      "n": 30,
-      "acc": 0.6
-     },
-     "0.8": {
-      "n": 15,
-      "acc": 0.6
-     }
-    },
-    "spread": 0.0
-   },
-   {
-    "family": "receipt",
-    "knob": "discount",
-    "values": {
-     "false": {
-      "n": 15,
-      "acc": 0.6
-     },
-     "true": {
-      "n": 30,
-      "acc": 0.6
-     }
-    },
-    "spread": 0.0
-   },
-   {
-    "family": "receipt",
-    "knob": "font_px",
-    "values": {
-     "14": {
-      "n": 15,
-      "acc": 0.6
-     },
-     "16": {
-      "n": 15,
-      "acc": 0.6
-     },
-     "18": {
-      "n": 15,
-      "acc": 0.6
-     }
-    },
-    "spread": 0.0
-   },
-   {
-    "family": "receipt",
-    "knob": "ink",
-    "values": {
-     "\"dark\"": {
-      "n": 30,
-      "acc": 0.6
-     },
-     "\"faded\"": {
-      "n": 15,
-      "acc": 0.6
-     }
-    },
-    "spread": 0.0
+    "spread": 0.02564102564102564
    }
   ]
  },
  "generation": {
   "master_seed": 7,
-  "items": 360,
+  "items": 405,
   "families": [
    "bar_chart",
+   "chart_table",
    "clock",
    "grid_path",
    "line_chart",
@@ -4727,25 +8594,50 @@
    "table"
   ],
   "per_cell": 15,
-  "attempts_total": 418,
+  "attempts_total": 523,
   "probe_reject": {
-   "bar_chart": 5,
-   "pie_chart": 2,
-   "shapes": 1
+   "bar_chart": 2,
+   "clock": 1,
+   "line_chart": 17,
+   "pie_chart": 18,
+   "receipt": 12,
+   "shapes": 1,
+   "table": 17
   },
   "ambiguity_reject": {
-   "bar_chart": 8,
+   "bar_chart": 5,
+   "chart_table": 7,
    "clock": 6,
    "grid_path": 7,
-   "line_chart": 9,
-   "pie_chart": 8,
+   "line_chart": 8,
+   "pie_chart": 10,
    "receipt": 1,
    "shapes": 5,
-   "table": 6
+   "table": 1
   },
   "top_reject_reasons": [
    [
-    "bar_chart: probe: tick labels overlap",
+    "pie_chart: probe: wedges #,# colours too similar",
+    18
+   ],
+   [
+    "table: probe: cell #,# contrast #",
+    17
+   ],
+   [
+    "line_chart: probe: series # point under the legend",
+    12
+   ],
+   [
+    "receipt: probe: row # drifts # across",
+    10
+   ],
+   [
+    "pie_chart: near tie smallest",
+    8
+   ],
+   [
+    "chart_table: revenue leader not robust to chart reading error",
     5
    ],
    [
@@ -4753,7 +8645,7 @@
     5
    ],
    [
-    "pie_chart: near tie smallest",
+    "line_chart: probe: series # point under the band label",
     5
    ],
    [
@@ -4761,15 +8653,7 @@
     5
    ],
    [
-    "table: column too long to sum fairly",
-    5
-   ],
-   [
-    "bar_chart: bottom two bars within 3px",
-    4
-   ],
-   [
-    "clock: second hand covers another hand",
+    "bar_chart: top-3 ordering within 3px",
     4
    ],
    [
@@ -4777,7 +8661,11 @@
     4
    ],
    [
-    "bar_chart: top-3 ordering within 3px",
+    "clock: hour and minute hands overlap",
+    3
+   ],
+   [
+    "clock: second hand covers another hand",
     3
    ],
    [
@@ -4785,23 +8673,31 @@
     3
    ],
    [
-    "line_chart: series too close at some x",
-    3
-   ],
-   [
-    "pie_chart: near tie largest",
-    3
-   ],
-   [
-    "clock: hour and minute hands overlap",
+    "bar_chart: probe: tick labels overlap",
     2
    ],
    [
-    "pie_chart: probe: wedges #,# colours too similar",
+    "chart_table: top two bars within 4px",
+    2
+   ],
+   [
+    "line_chart: series too close at some x",
+    2
+   ],
+   [
+    "pie_chart: near tie largest",
+    2
+   ],
+   [
+    "receipt: probe: token # keeps #% of its ink",
     2
    ],
    [
     "bar_chart: top two bars within 3px",
+    1
+   ],
+   [
+    "clock: probe: minute hand hidden by another hand",
     1
    ],
    [
@@ -4823,13 +8719,13 @@
   ]
  },
  "validation": {
-  "items_checked": 360,
-  "identical_spec": 360,
-  "identical_images": 360,
-  "rederive_agree": 360,
-  "probe_pass": 360,
-  "grader_accepts_truth": 360,
-  "grader_rejects_corrupt": 360,
+  "items_checked": 405,
+  "identical_spec": 405,
+  "identical_images": 405,
+  "rederive_agree": 405,
+  "probe_pass": 405,
+  "grader_accepts_truth": 405,
+  "grader_rejects_corrupt": 405,
   "problems": []
  }
 }
